@@ -9,6 +9,29 @@ import math, re
 
 RES_MODE = "full-budget alternatives"
 BLOCK_MODE = "at most one complete block"
+DISQUALIFIED_DEFS = ("Operational dashboard export", "Dashboard placeholder", "planning attribution")
+MIN_OUTCOMES = re.compile(r"at least (\d+) confirmed outcomes")
+SHARED_CAP_ADS = re.compile(r"shared cap covers (ad_\d+) and (ad_\d+)")
+SHARED_CAP_VAL = re.compile(r"shared cap published and effective on (\d{4}-\d{2}-\d{2}) (?:was|is) \$(\d+(?:\.\d+)?)")
+
+
+def shared_cap(req):
+    """(set_of_ads, cap) from 'The shared cap covers ad_X and ad_Y together ...', latest effective <= as_of."""
+    q = req["question"]
+    m = SHARED_CAP_ADS.search(q)
+    if not m:
+        return None
+    vals = [(d, float(v)) for d, v in SHARED_CAP_VAL.findall(q) if d <= req["as_of"]]
+    if not vals:
+        return None
+    return {m.group(1), m.group(2)}, max(vals)[1]
+
+
+def min_outcomes(req):
+    m = MIN_OUTCOMES.search(req["question"])
+    return int(m.group(1)) if m else 0
+
+
 CONTRIB = re.compile(r"[Cc]ontribution (?:is )?\$(\d+(?:\.\d+)?)")
 
 
@@ -42,7 +65,9 @@ def build_candidates(req, store):
     dels = [d for d in dels if ads.get(d["ad_id"], {}).get("campaign_id") == req["campaign_id"]
             and ads[d["ad_id"]]["ad_source"] == "campaign"]
     ids = [d["delivery_id"] for d in dels]
-    outs = latest([o for o in store.get_outcomes(ids) if o["stage"] == "outcome"],
+    outs = latest([o for o in store.get_outcomes(ids) if o["stage"] == "outcome"
+                   and o["event"] == req.get("success_event", o["event"])
+                   and not any(x in (o["measurement_definition"] or "") for x in DISQUALIFIED_DEFS)],
                   lambda r: (r["delivery_id"], r["event"]), as_of)
     secs = latest([s for s in store.get_secondary(ids) if s["metric"] == req["secondary_metric"]],
                   lambda r: (r["delivery_id"], r["metric"]), as_of)
@@ -95,6 +120,7 @@ def build_candidates(req, store):
                           eligible=bool(scopes[sc]["eligible"]), scope_cap=scopes[sc]["max_spend_usd"],
                           limit=limits.get((sc, ad)),
                           sec_reports=[s["report_id"] for s in sec_rows if s],
+                          sec_rows=[s for s in sec_rows if s],
                           out_reports=[o["report_id"] for o in oc_rows]))
     return scopes, cands
 
@@ -117,6 +143,8 @@ def ad_cap(c):
     if not lim:
         return None
     cap = lim["max_spend_usd"]
+    if lim["remaining_capacity"] == 0:
+        return 0.0
     if lim["remaining_capacity"] is not None and c["cpo"]:
         cap = min(cap if cap is not None else 1e18, lim["remaining_capacity"] * c["cpo"])
     return cap
@@ -158,12 +186,18 @@ def allocate(req, cands, scopes):
     budget = float(req["budget_usd"])
     left = budget
     scope_left = {s: (v["max_spend_usd"] if v["max_spend_usd"] is not None else 1e18) for s, v in scopes.items()}
-    ok = [c for c in cands if c["eligible"] and c["meets"] is True and score(req, c) is not None]
+    need = min_outcomes(req)
+    ok = [c for c in cands if c["eligible"] and c["meets"] is True and score(req, c) is not None
+          and c["outcomes"] >= need]
+    sc_cap = shared_cap(req)
+    shared_left = sc_cap[1] if sc_cap else None
     ok.sort(key=lambda c: -score(req, c))
     allocs = []
     for c in ok:
         cap = ad_cap(c)
         amt = min(left, scope_left[c["scope_id"]], cap if cap is not None else 1e18)
+        if sc_cap and c["ad_id"] in sc_cap[0]:
+            amt = min(amt, shared_left)
         amt = float(int(amt + 1e-9))  # whole dollars
         lim = c["limit"]
         if lim and re.search(r"indivisible|No partial", lim["reason"]) and amt < lim["max_spend_usd"]:
@@ -173,4 +207,6 @@ def allocate(req, cands, scopes):
         allocs.append(dict(c=c, amount=amt))
         left -= amt
         scope_left[c["scope_id"]] -= amt
+        if sc_cap and c["ad_id"] in sc_cap[0]:
+            shared_left -= amt
     return allocs, round(left, 2)
