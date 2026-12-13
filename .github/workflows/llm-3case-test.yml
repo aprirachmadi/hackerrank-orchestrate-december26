@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 30
     env:
       # Orvix (OpenAI-compatible gateway). The key may be saved under any of these secret names.
-      CAMPAIGN_API_KEY: ${{ secrets.ORVIX_API_KEY || secrets.CAMPAIGN_API_KEY || secrets.ANTHROPIC_API_KEY }}
+      CAMPAIGN_API_KEY: ${{ secrets.LLM_API_KEY || secrets.ORVIX_API_KEY || secrets.CAMPAIGN_API_KEY || secrets.ANTHROPIC_API_KEY }}
       CAMPAIGN_BASE_URL: https://api.orvix.id/v1
       CAMPAIGN_MODEL: orvix/claude-haiku-5.5
     steps:
@@ -30,7 +30,7 @@ jobs:
         id: key
         run: |
           if [ -z "$CAMPAIGN_API_KEY" ]; then
-            echo "::error title=No key secret::No secret named ORVIX_API_KEY, CAMPAIGN_API_KEY or ANTHROPIC_API_KEY was found. Add one under Settings > Secrets and variables > Actions > New repository secret, then re-run this workflow."
+            echo "::error title=No key secret::No secret named LLM_API_KEY, ORVIX_API_KEY, CAMPAIGN_API_KEY or ANTHROPIC_API_KEY was found. Add one under Settings > Secrets and variables > Actions > New repository secret, then re-run this workflow."
             exit 1
           fi
           echo "::notice title=Key secret::A key secret is set (its value is hidden)."

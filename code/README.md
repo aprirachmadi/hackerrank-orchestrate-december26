@@ -115,7 +115,7 @@ sent as `image_url` data URLs. The gateway's price is not known to the code, so 
 says where to look for the real charge (`CAMPAIGN_PRICE_IN` / `CAMPAIGN_PRICE_OUT` add an estimate).
 
 On GitHub, `.github/workflows/llm-3case-test.yml` runs exactly these three cases with the key from a repository
-secret (`ORVIX_API_KEY`, `CAMPAIGN_API_KEY` or `ANTHROPIC_API_KEY`) and shows the results as notes on the run.
+secret (`LLM_API_KEY`, `ORVIX_API_KEY`, `CAMPAIGN_API_KEY` or `ANTHROPIC_API_KEY`) and shows the results as notes on the run.
 
 ## Model use, cost and reproducibility
 Without a key, no model is called (0 calls, 0 tokens, $0) and the same inputs give a byte-identical
