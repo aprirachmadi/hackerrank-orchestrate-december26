@@ -82,6 +82,31 @@ class Store:
         m = ",".join("?" * len(ad_ids))
         return {r["ad_id"]: r for r in self._q("ads", f"select * from ads where ad_id in ({m})", *ad_ids)}
 
+    def get_peer_ads(self, campaign_id):
+        """Competitor ('peer') ads filed under the client's campaign, for benchmarks and ideas only."""
+        self._log("get_peer_ads", campaign_id=campaign_id)
+        return self._q("ads", "select * from ads where campaign_id=? and ad_source='peer' order by ad_id", campaign_id)
+
+    def get_scopes_by_id(self, scope_ids):
+        if not scope_ids:
+            return {}
+        m = ",".join("?" * len(scope_ids))
+        return {r["scope_id"]: r for r in self._q("case_scopes", f"select * from case_scopes where scope_id in ({m})", *scope_ids)}
+
+    def get_deliveries_by_id(self, delivery_ids):
+        self._log("get_deliveries_by_id", delivery_ids=list(delivery_ids))
+        if not delivery_ids:
+            return []
+        m = ",".join("?" * len(delivery_ids))
+        return self._q("delivery_report", f"select * from delivery_report where delivery_id in ({m})", *delivery_ids)
+
+    def get_deliveries_for_ads(self, ad_ids):
+        self._log("get_deliveries_for_ads", ad_ids=list(ad_ids))
+        if not ad_ids:
+            return []
+        m = ",".join("?" * len(ad_ids))
+        return self._q("delivery_report", f"select * from delivery_report where ad_id in ({m}) order by delivery_id", *ad_ids)
+
 
 def load_requests(path):
     with open(path, newline="", encoding="utf-8") as f:

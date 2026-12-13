@@ -64,7 +64,8 @@ def ts(ms):
 
 
 def money(x):
-    return f"${x:,.2f}".replace(".00", "")
+    """$67, $292.90, $1,387.82 (whole dollars drop the cents)."""
+    return f"${x:,.0f}" if float(x) == int(x) else f"${x:,.2f}"
 
 
 # ---------------------------------------------------------------- decision metrics
@@ -244,8 +245,13 @@ def slot_terms(reason, year):
     return slots
 
 
-def best_segment(store, deliveries):
-    segs = store.get_video_segments(deliveries)
+def seg_span_s(s):
+    f = lambda ms: f"{ms / 1000:g}"
+    return f"{f(s['segment_start_ms'])}–{f(s['segment_end_ms'])}s"
+
+
+def best_segment(store, deliveries, as_of=None):
+    segs = [s for s in store.get_video_segments(deliveries) if as_of is None or s["reported_on"] <= as_of]
     best = None
     for s in segs:
         if s["playbacks_at_start"] and s["segment_start_ms"] > 0:
@@ -259,7 +265,10 @@ def best_segment(store, deliveries):
 def proposed_test(req, store, base, left, limits_for_base):
     q = req["question"]
     ad = store.get_ads([base["ad_id"]]).get(base["ad_id"], {}) if base else {}
-    best, opening = best_segment(store, base["deliveries"]) if base else (None, None)
+    best, opening = best_segment(store, base["deliveries"], req["as_of"]) if base else (None, None)
+    if re.search(r"\b(copy|sentence|wording|message|headline)\b", q, re.I) and \
+            not re.search(r"timestamp|opening|video|segment|shot|playback", q, re.I):
+        best = None  # the ask is about words, not the cut
     outcome = event_phrase(req["success_event"])
     op_word = {"<=": "at or below", ">=": "at or above", "<": "below", ">": "above"}[req["secondary_operator"]]
     sec = metric_phrase(req["secondary_metric"]).lower()
@@ -277,9 +286,16 @@ def proposed_test(req, store, base, left, limits_for_base):
                               f"({rate:.2f} per 100) versus "
                               f"{100 * (opening['cta_clicks'] or 0) / opening['playbacks_at_start']:.2f} in the current opening.",
                     "source_id": s["segment_report_id"]}
+        refs.append({"source_id": base["ad_id"], "detail": f"{ad.get('brand', '')} video ad that the edit would change."})
         refs.append({"source_id": s["segment_report_id"],
                      "detail": f"{span} in {s['delivery_id']}: {s['playbacks_at_start']} playbacks at the segment start, "
                                f"{s['cta_clicks']} CTA clicks."})
+        # the segments the edit would move it ahead of (the current opening)
+        for e in sorted(store.get_video_segments([s["delivery_id"]]), key=lambda e: e["segment_start_ms"]):
+            if e["segment_start_ms"] < s["segment_start_ms"] and e["reported_on"] <= req["as_of"]:
+                refs.append({"source_id": e["segment_report_id"],
+                             "detail": f"{seg_span_s(e)} in {e['delivery_id']}: {e['playbacks_at_start']} starts, "
+                                       f"{e['playbacks_at_end']} reaching the end, {e['cta_clicks']} CTA clicks."})
     elif base:
         line = (ad.get("ad_copy") or "").split("\n")[-1].strip()
         arms = [f"Current {base['ad_id']} copy", f"{base['ad_id']} with one rewritten line"]
@@ -332,37 +348,96 @@ def proposed_test(req, store, base, left, limits_for_base):
 
 
 # ---------------------------------------------------------------- focus refs
-FOCUS_VOLUME = re.compile(r"\b(most|largest|leader|apparent winner|stronger|highest|biggest)\b", re.I)
-FOCUS_PENDING = re.compile(r"\b(pending|unfinished|blank|tomorrow|still open|awaiting)\b", re.I)
+FOCUS_VOLUME = re.compile(r"\b(most|largest|leaders?|apparent winner|stronger|highest|biggest)\b", re.I)
+FOCUS_PENDING = re.compile(r"\b(pending|unfinished|blank|(?:arrives?|arriving|due|lands?) tomorrow|tomorrow's|still open|awaiting)\b", re.I)
+ARCHIVE = re.compile(r"\b(archive|archived|historic|past campaign)\b", re.I)
+PER_MARKET = re.compile(r"\bin each\b|\beach (?:approved )?market\b", re.I)
 
 
-def focus_deliveries(req, all_cands, funded_keys):
-    """Deliveries the question singles out (volume leader, ineligible archive, pending candidate)."""
+def region_pos(region, q):
+    """Position of the first mention of a region in the question, or None.
+    'designated area B' also matches 'area B'; 'US Pacific' also matches 'Pacific'."""
+    if not region:
+        return None
+    words = region.split()
+    for i in range(len(words)):
+        tail = " ".join(words[i:])
+        if i and (len(tail) < 4 or tail[0].islower()):
+            continue
+        m = re.search(r"\b" + re.escape(tail) + r"\b", q)
+        if m:
+            return m.start()
+    return None
+
+
+def funnel_counts(store, req, cands):
+    """Latest funnel-stage count per delivery for a funnel event the question names (e.g. installs)."""
+    q = req["question"].lower()
+    ids = [d for c in cands for d in c["deliveries"]]
+    rows = [o for o in store.get_outcomes(ids) if o["stage"] == "funnel" and o["reported_on"] <= req["as_of"]
+            and o["count"] is not None]
+    head = re.split(r"_(?:from|after|with|of|for)_", req["success_event"])[0].split("_")[-1]
+    skip = {head.rstrip("s"), "attributed", "eligible", "confirmed"}
+    vol = r"\b(?:most|largest|highest|biggest)\b(?:\W+\w+){0,3}?\W+"
+
+    def asked(w):
+        return re.search(vol + w + r"s?\b", q) or re.search(r"\b" + w + r"s?\W+leaders?\b", q)
+    named = [o for o in rows if any(len(w) > 4 and w.rstrip("s") not in skip and asked(w)
+                                    for w in o["event"].split("_"))]
+    best = {}
+    for o in named:
+        if o["delivery_id"] not in best or o["reported_on"] > best[o["delivery_id"]]["reported_on"]:
+            best[o["delivery_id"]] = o
+    return {d: o["count"] for d, o in best.items()}
+
+
+def focus_deliveries(req, all_cands, funded_keys, store=None):
+    """Deliveries the question singles out but the plan does not fund: an ineligible archive or
+    'trap' delivery, the volume leader that fails a check, a pending candidate, or a zero-cap
+    placement for an ad that is funded elsewhere."""
     q = req["question"]
     out = []
     unf = [c for c in all_cands if (c["ad_id"], c["scope_id"]) not in funded_keys]
-    named = {c["region"] for c in all_cands if c["region"] and c["region"] in q}
+    pos = {c["region"]: region_pos(c["region"], q) for c in all_cands}
+    named = sorted({r for r, p in pos.items() if p is not None}, key=lambda r: pos[r])
     in_named = lambda c: not named or c["region"] in named
-    nums = {int(n) for n in re.findall(r"\b(\d+)\b", q)}
+    open_cap = lambda c: c["eligible"] and c.get("scope_cap") != 0 and not (c.get("limit") and c["limit"].get("max_spend_usd") == 0)
+    nums = {int(n) for n in re.findall(r"(?<![$\w])(\d+)\b(?!%)", q)}
+    # 1. ineligible delivery whose outcome count the question quotes, or the archive's best delivery
     trap = [c for c in all_cands if not c["eligible"] and not c["outcome_pending"] and c["outcomes"] in nums and in_named(c)]
-    if re.search(r"archive|historic|past campaign", q, re.I):
-        inel = [c for c in all_cands if not c["eligible"] and not c["outcome_pending"]]
+    archive = bool(ARCHIVE.search(q))
+    if archive and not trap and not re.search(r"delivery_\d+", q):
+        inel = [c for c in all_cands if not c["eligible"] and not c["outcome_pending"] and in_named(c)] or \
+               [c for c in all_cands if not c["eligible"] and not c["outcome_pending"]]
         if inel:
             trap.append(max(inel, key=lambda c: c["outcomes"]))
     out += trap
-    if FOCUS_VOLUME.search(q):
-        vol = [c for c in unf if c["eligible"] and not c["outcome_pending"] and in_named(c)]
-        if vol:
-            out.append(max(vol, key=lambda c: (c["outcomes"], c["deliveries"][0])))
+    # 2. volume leader that is not funded (the volume word belongs to the archive when one is named)
+    if FOCUS_VOLUME.search(q) and not archive:
+        funnel = funnel_counts(store, req, all_cands) if store else {}
+        vol_of = (lambda c: sum(funnel.get(d, 0) for d in c["deliveries"])) if funnel else (lambda c: c["outcomes"])
+        pool = [c for c in all_cands if c["eligible"] and not c["outcome_pending"] and open_cap(c)]
+        regions = named if PER_MARKET.search(q) else [r for r in named if any(c["region"] == r for c in pool)][:1]
+        for r in (regions or [None]):
+            vs = [c for c in pool if r is None or c["region"] == r]
+            if vs:
+                lead = max(vs, key=lambda c: (vol_of(c), c["outcomes"]))
+                if (lead["ad_id"], lead["scope_id"]) not in funded_keys:
+                    out.append(lead)
+    # 3. pending candidate: one in the first-named open market, plus one in every open market with nothing funded
     if FOCUS_PENDING.search(q):
-        best = {}
-        for c in unf:
-            if c["eligible"] and (c["sec_pending"] or c["outcome_pending"]) and in_named(c):
-                k = c["region"]
-                sc = -c["cpo"] if c["cpo"] else -1e9
-                if k not in best or sc > best[k][0]:
-                    best[k] = (sc, c)
-        out += [v[1] for v in best.values()]
+        pend = [c for c in unf if open_cap(c) and (c["sec_pending"] or c["outcome_pending"]) and in_named(c)]
+        funded_regions = {c["region"] for c in all_cands if (c["ad_id"], c["scope_id"]) in funded_keys}
+        first = next((r for r in named if any(c["region"] == r for c in pend)), None)
+        for r in sorted({c["region"] for c in pend}, key=lambda r: (pos.get(r) is None, pos.get(r) or 0)):
+            if r == first or r not in funded_regions:
+                cs = [c for c in pend if c["region"] == r]
+                out.append(min(cs, key=lambda c: (c["cpo"] is None, c["cpo"] or 0, c["deliveries"][0])))
+    # 4. hard stop: a zero-cap placement for an ad that is funded in another market
+    if re.search(r"hard stop|cannot travel|can travel", q, re.I):
+        funded_ads = {a for a, _ in funded_keys}
+        out += [c for c in unf if c["eligible"] and c["ad_id"] in funded_ads
+                and c.get("limit") and c["limit"].get("max_spend_usd") == 0]
     for d in re.findall(r"delivery_\d+", q):
         out += [c for c in all_cands if d in c["deliveries"]]
     uniq = []
@@ -370,6 +445,9 @@ def focus_deliveries(req, all_cands, funded_keys):
         if c not in uniq:
             uniq.append(c)
     return uniq
+
+
+COMPARE_ASK = re.compile(r"\bcompar\w*|\bboth ads\b|\bcontrast\w*|\bcontrolled test|\btwo-arm|\bisolate|\bfollow-up\b", re.I)
 
 
 # ---------------------------------------------------------------- rationale
@@ -453,7 +531,7 @@ def build_row(req, store):
             cap = sc["max_spend_usd"]
             refs.append({"source_id": c["scope_id"],
                          "detail": f"Eligible placement in {place(c['region'])}. " +
-                                   (f"Spend cap ${cap:g}." if cap is not None else "No scope spend cap.")})
+                                   (f"Spend cap {money(cap)}." if cap is not None else "No scope spend cap.")})
         for rid in c["out_reports"]:
             refs.append({"source_id": rid, "detail": f"{c['region']} qualifying outcome report for {c['ad_id']}"})
         for srow in c["sec_rows"]:
@@ -469,14 +547,71 @@ def build_row(req, store):
         for did in x["c"]["deliveries"]:
             d = dels[did]
             refs.append({"source_id": did, "detail": f"{d['ad_id']} ran in {place(x['c']['region'])} on {mon_d(d['delivery_date'])} "
-                                                     f"and spent ${d['spend_usd']:g}."})
+                                                     f"and spent {money(d['spend_usd'])}."})
     if re.search(r"\b(copy|wording|message|messages|emphasi[sz]e)\b", req["question"], re.I):
         ads = store.get_ads(sorted({x["c"]["ad_id"] for x in funded}))
         for aid in sorted(ads):
             if not any(r["source_id"] == aid for r in extra_refs):
                 extra_refs.insert(0, {"source_id": aid, "detail": f"{ads[aid]['brand']} ad copy, CTA, and linked creative."})
     refs += extra_refs + comp_refs
-    for c in focus_deliveries(req, cands, funded_keys):
+    focus = focus_deliveries(req, cands, funded_keys, store)
+    ad_refs = []  # (ad_id, why)
+    # the other arm of a completed comparison
+    for comp in comps:
+        if comp["status"] != "analyzed":
+            continue
+        arm_dels = {r["delivery_id"] for r in store.get_ab_test_by_id([comp["comparison_id"]])}
+        for c in cands:
+            if set(c["deliveries"]) & arm_dels and c["eligible"]:
+                ad_refs.append((c["ad_id"], "arm"))
+                if (c["ad_id"], c["scope_id"]) not in funded_keys:
+                    focus.append(c)
+    # the cheaper unfunded rival in a funded market, when the question asks to compare or test
+    if funded and COMPARE_ASK.search(req["question"]):
+        for x in funded:
+            ad_refs.append((x["c"]["ad_id"], "funded"))
+            pool = [c for c in elig if c["scope_id"] == x["c"]["scope_id"] and (c["ad_id"], c["scope_id"]) not in funded_keys
+                    and c["cpo"] is not None and c["ad_id"] != x["c"]["ad_id"]]
+            if pool:
+                rival = min(pool, key=lambda c: (c["cpo"], c["deliveries"][0]))
+                ad_refs.append((rival["ad_id"], "rival"))
+                focus.append(rival)
+    # a named peer (competitor) ad: cite the creative and its delivery as context only
+    all_peers = {p["ad_id"]: p for p in store.get_peer_ads(req["campaign_id"])}
+    named_dels = sorted(set(re.findall(r"delivery_\d+", req["question"])))
+    named_peer = {d["ad_id"] for d in store.get_deliveries_by_id(named_dels) if d["ad_id"] in all_peers}
+    if named_peer:
+        peers = [all_peers[a] for a in sorted(named_peer)]
+    else:
+        peers = [p for p in all_peers.values() if p["brand"] and re.search(r"\b" + re.escape(p["brand"]) + r"\b", req["question"])]
+        if peers:
+            qwords = set(re.findall(r"[a-z]{4,}", req["question"].lower()))
+            peers = [max(peers, key=lambda p: (len(qwords & set(re.findall(r"[a-z]{4,}", (p["ad_copy"] or "").lower()))), p["ad_id"]))]
+    for p in peers:
+        ad_refs.append((p["ad_id"], "peer"))
+    ads_all = store.get_ads(sorted({a for a, _ in ad_refs}))
+    for aid, why in ad_refs:
+        if aid in ads_all and not any(r["source_id"] == aid for r in refs):
+            a = ads_all[aid]
+            first = re.split(r"(?<=[.!?])\s", (a["ad_copy"] or "").strip())[0][:140]
+            who = {"peer": f"Peer {a['brand']} ad", "funded": f"Funded {a['brand']} ad", "rival": f"Compared {a['brand']} ad",
+                   "arm": f"{a['brand']} test-arm ad"}[why]
+            refs.append({"source_id": aid, "detail": f"{who}. Copy opens: “{first}”"})
+    pdels = [d for d in store.get_deliveries_for_ads([p["ad_id"] for p in peers]) if d["delivery_date"] <= req["as_of"]]
+    if set(named_dels) & {d["delivery_id"] for d in pdels}:
+        pdels = [d for d in pdels if d["delivery_id"] in named_dels]
+    psc = store.get_scopes_by_id(sorted({d["scope_id"] for d in pdels}))
+    for p in peers:
+        ds = [d for d in pdels if d["ad_id"] == p["ad_id"]]
+        local = [d for d in ds if region_pos(psc.get(d["scope_id"], {}).get("region"), req["question"]) is not None]
+        d = max(local or ds, key=lambda d: (d["delivery_date"], d["delivery_id"]), default=None)
+        if d and not any(r["source_id"] == d["delivery_id"] for r in refs):
+            reg = psc.get(d["scope_id"], {}).get("region")
+            refs.append({"source_id": d["delivery_id"],
+                         "detail": f"Peer {d['ad_id']} ran{' in ' + place(reg) if reg else ''} on {mon_d(d['delivery_date'])}: "
+                                   f"{money(d['spend_usd'])} spent, {d['impressions']:,} impressions, {d['clicks']} clicks. "
+                                   f"A different flight and offer, so it is context, not a benchmark."})
+    for c in focus:
         for did in c["deliveries"]:
             if any(r["source_id"] == did for r in refs):
                 continue
@@ -484,7 +619,7 @@ def build_row(req, store):
             if d:
                 tag = "" if c["eligible"] else " This scope is not eligible for this buy."
                 refs.append({"source_id": did, "detail": f"{d['ad_id']} ran in {place(c['region'])} on {mon_d(d['delivery_date'])}. "
-                                                         f"${d['spend_usd']:g} spent, {d['impressions']:,} impressions, {d['clicks']} clicks.{tag}"})
+                                                         f"{money(d['spend_usd'])} spent, {d['impressions']:,} impressions, {d['clicks']} clicks.{tag}"})
 
     return {
         "case_id": req["case_id"],

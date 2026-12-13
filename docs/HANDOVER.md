@@ -1,7 +1,7 @@
 # Handover brief: HackerRank Orchestrate Dec 2026, "Are the Campaigns Working?"
 
 **Repo:** `aprirachmadi/hackerrank-orchestrate-december26`
-**Branch:** `claude/campaign-agent`. It's pushed; the last commit is `34e314f` (WIP).
+**Branch:** `claude/campaign-agent`. It's pushed after each work session.
 
 **Read first:** `problem_statement.md`, `SUBMISSION.md`, `AGENTS.md`, `docs/APPROACH.md` (the decided plan) and `docs/research/` (`taxonomy.md`, `sample_rules.md`, `traps_media.md`).
 
@@ -31,15 +31,19 @@ Run:
 python3 code/main.py && python3 code/evaluation/main.py
 ```
 
-Sample checks: run `/tmp/claude-0/s/817726826738/scratchpad/cmp.py` (allocation diff) and `cmp2.py -v` (field diff). The scratchpad may have been cleared, so recreate them if they're missing. Last results:
+Sample check (committed, no scratchpad needed): `python3 code/evaluation/sample_check.py [-v] [case_id ...]`.
+It runs the agent on the 37 sample requests in memory and compares each field with `dataset/sample_output.csv`.
+Results on Dec 13:
 
 | Check | Score |
 |---|---|
-| Allocations | 37/37. `cmp2` shows 36 only because case_01's sample lists allocations in a hand-written order |
-| Metric rows | 36/37 (case_01 is hand-written) |
+| Allocations and unallocated | 37/37 |
+| Metric rows | 37/37 |
 | Comparison types | 37/37 |
 | Creative-rec count | 37/37 |
-| Evidence-ref ID sets | 20/37 |
+| Evidence-ref ID sets | 31/37. No sample ref is missing any more; the 6 differences are extra refs (case_01 is hand-written; case_23, 30, 31, 636, 637 add the compared ad) |
+
+The full 500-row run takes about a second, does not crash, and passes all 9 built-in evaluator checks on every case.
 
 **What the engine handles:**
 - the `as_of` cutoff
@@ -58,10 +62,10 @@ Sample checks: run `/tmp/claude-0/s/817726826738/scratchpad/cmp.py` (allocation 
 `planner.py` was just rewritten to the sample templates; `docs/research/sample_rules.md` has the rules. Its edits are unverified on the full 500: run it and check that nothing crashes.
 
 ## Next steps (in order)
-1. Run on all 500 and fix crashes. Then finish evidence-ref matching using the remaining `cmp2 -v` diffs:
-   - focus deliveries (volume leader, ineligible archive, pending candidate)
-   - ad/peer refs
-   - the video-segment refs case_34 expects
+1. ~~Run on all 500, fix crashes, finish evidence-ref matching~~ Done Dec 13: focus deliveries (archive/trap,
+   volume leader incl. funnel "install leaders", pending candidate, hard-stop zero-cap pair), the other arm of a
+   completed comparison, the cheaper compared rival, named peer ads and their delivery (the delivery named in the
+   question wins), and the opening video segments behind an edit. Named `delivery_N` refs are cited in 500/500.
 2. Per-family sub-asks (`docs/research/taxonomy.md`, 28 families):
    - test-slot pricing and result dates parsed from the `ad_limits.reason` text (`slot_terms` in `planner.py`)
    - A/B pooling rules: never pool refill deliveries from ineligible scopes
