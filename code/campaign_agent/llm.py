@@ -19,7 +19,7 @@ import hashlib, json, os, re, threading, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.environ.get("CAMPAIGN_CACHE_DIR") or os.path.join(HERE, "..", "cache", "llm")
-PROMPT_VERSION = "v1"  # bump when a prompt or schema changes, so old cached answers are not reused
+PROMPT_VERSION = "v2"  # bump when a prompt or schema changes, so old cached answers are not reused
 
 # $ per million tokens (input, output). Used only for the usage report.
 PRICES = {
@@ -199,10 +199,32 @@ def _save(path, kind, used_model, payload, result):
     os.replace(tmp, path)
 
 
+IMAGE_BUDGET = int(os.environ.get("CAMPAIGN_IMAGE_BUDGET", "600000"))  # base64 chars of images per gateway call
+
+
+def _thin(content):
+    """Drop evenly spaced video frames (with their label line) until the images fit IMAGE_BUDGET. Some gateways
+    estimate a prompt's size from its raw characters and refuse large ones before the model sees them."""
+    imgs = [i for i, b in enumerate(content) if b.get("type") == "image"]
+    total = sum(len(content[i]["source"]["data"]) for i in imgs)
+    if total <= IMAGE_BUDGET or len(imgs) < 2:
+        return content
+    keep_n = max(1, int(len(imgs) * IMAGE_BUDGET / total))
+    keep = {imgs[round(k * (len(imgs) - 1) / max(1, keep_n - 1))] for k in range(keep_n)} if keep_n > 1 else {imgs[0]}
+    out = []
+    for i, b in enumerate(content):
+        if b.get("type") == "image" and i not in keep:
+            if out and out[-1].get("type") == "text" and out[-1]["text"].startswith("Frame at"):
+                out.pop()
+            continue
+        out.append(b)
+    return out
+
+
 def _to_openai(content):
     """Anthropic-style content blocks -> OpenAI chat content parts (images become data URLs)."""
     parts = []
-    for b in content:
+    for b in _thin(content):
         if b.get("type") == "text":
             parts.append({"type": "text", "text": b["text"]})
         elif b.get("type") == "image":

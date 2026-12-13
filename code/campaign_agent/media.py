@@ -28,8 +28,19 @@ SYSTEM_CHECK = (
     "must not show. Ignore budget, dates and booking terms in the note. Judge by the pixels, not the file name. "
     "Answer pass only if the required content is clearly visible in what played; fail if it is clearly missing, "
     "outside the played window, or something the note forbids is visible; unclear if you cannot tell. "
+    "A 'caption' in the note means text burned into the frames, not the ad copy given below it. When the note asks "
+    "for one kind of footage and rules out another (for example front-facing versus side profile), decide which kind "
+    "the played frames mainly show, and fail if it is the ruled-out kind or the required caption is not on screen. "
     "Evidence must be one short sentence quoting on-screen text or describing the exact visual detail, and the "
     "timestamp (mm:ss.s) where it shows, or an empty string for a still image.")
+
+SYSTEM_NAMED = (
+    "You review served ad creatives for a marketing team. A placement approval names the creative package the "
+    "shipped ad must use. You get the still image(s) or video frames, the ad copy, the CTA and the media file name. "
+    "Decide whether this served ad is that named creative package. Use the visuals, the ad copy and the file name "
+    "together: a creative package is often identified by its theme and file name, and its explanation may live in "
+    "the ad copy rather than on the image. Answer pass if this ad is clearly the named package, fail if it is clearly "
+    "a different package or theme, unclear if you cannot tell. Evidence is one short sentence naming what decided it.")
 
 SYSTEM_DESCRIBE = (
     "You describe a served ad creative for a marketing team: transcribe the on-screen text exactly (including small "
@@ -156,8 +167,9 @@ def _content(store, ad, window):
     return blocks, ident, copy
 
 
-def check(store, ad, window, requirement):
-    """{'verdict','evidence','timestamp'} or None when no model is available."""
+def check(store, ad, window, requirement, named=False):
+    """{'verdict','evidence','timestamp'} or None when no model is available. `named`: the requirement is the
+    name of a creative package (from the question), not a description of what must be on screen."""
     if not llm.enabled():
         return None
     blocks, ident, copy = _content(store, ad, window)
@@ -165,11 +177,17 @@ def check(store, ad, window, requirement):
         return None  # a video with no frames: nothing to judge
     played = (f"The frames cover {ts(window[0])}–{ts(window[1])}, the part that played in this placement."
               if window else "")
-    blocks.append({"type": "text", "text": f"{copy}\n{played}\n\nSigned placement note:\n{requirement}\n\n"
-                                           "Does the served creative meet the note's creative requirement?"})
+    if named:
+        files = ", ".join(i["file"].split("/")[-1] for i in ident) or "(none)"
+        blocks.append({"type": "text", "text": f"{copy}\nMedia file: {files}\n{played}\n\nPlacement approval requires "
+                                               f"the shipped creative to use: {requirement}\n\nIs this ad that creative?"})
+        system, kind = SYSTEM_NAMED, "media_named"
+    else:
+        blocks.append({"type": "text", "text": f"{copy}\n{played}\n\nSigned placement note:\n{requirement}\n\n"
+                                               "Does the served creative meet the note's creative requirement?"})
+        system, kind = SYSTEM_CHECK, "media_check"
     payload = {"media": ident, "copy": copy, "requirement": requirement}
-    return llm.call_json("media_check", payload, SYSTEM_CHECK, blocks, CHECK_SCHEMA, use_model=llm.vision_model(),
-                         max_tokens=4000)
+    return llm.call_json(kind, payload, system, blocks, CHECK_SCHEMA, use_model=llm.vision_model(), max_tokens=4000)
 
 
 def describe(store, ad, window=None):
@@ -211,7 +229,7 @@ def gate(req, store, cands, requirement=None):
         if not need:
             continue
         win = played_window(store, c["deliveries"], req["as_of"])
-        r = check(store, ads[c["ad_id"]], win, need)
+        r = check(store, ads[c["ad_id"]], win, need, named=bool(requirement))
         if r:
             results[(c["ad_id"], c["scope_id"])] = dict(r, requirement=need, window=win)
     if not any(r["verdict"] in ("pass", "fail") for r in results.values()):

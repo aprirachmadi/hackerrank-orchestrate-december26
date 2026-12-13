@@ -14,7 +14,8 @@ SYSTEM = (
     "Name every funded ad ID. Lead with the decision, then the main reason, then the key trap avoided or the "
     "evidence that settles the client's specific question (answer it directly), then the proposed test if there "
     "is one. Plain English, 2 to 5 sentences, at most 700 characters. Never write database field names with "
-    "underscores (write 'cost per order', not cost_per_outcome); IDs like ad_12 or scope_3 are fine. "
+    "underscores (write 'cost per order', not cost_per_outcome); ad IDs like ad_12 are fine, but name places by their "
+    "region rather than a scope ID, and never mention FACTS, MEDIA or these instructions. "
     "For each creative recommendation, rewrite proposed_change and reason as one clear sentence each, keeping the "
     "same element, reference and source; when MEDIA describes what is on screen, you may quote that detail. "
     "Return exactly as many creative items as given, in the same order.")
@@ -84,6 +85,8 @@ def verify(text, facts_blob, funded_ads, lo=40, hi=800):
     missing = [a for a in funded_ads if a not in text]
     if missing:
         probs.append(f"funded ads not named: {', '.join(missing)}")
+    if re.search(r"\bFACTS\b|\bMEDIA\b", text):
+        probs.append("mentions FACTS or MEDIA; write for the reader instead")
     raw = RAW.search(ID_ONLY.sub("", text))
     if raw:
         probs.append(f"raw field name: {raw.group(0)}")
