@@ -40,6 +40,13 @@ jobs:
           python-version: "3.12"
       - name: Install ffmpeg (video frames)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Check the gateway accepts the key (status code only)
+        if: steps.key.outcome == 'success'
+        run: |
+          code=$(curl -s -o models.json -w "%{http_code}" -A "campaign-agent/1.0" -H "Authorization: Bearer $CAMPAIGN_API_KEY" "$CAMPAIGN_BASE_URL/models")
+          has=$(python3 -c "import json,os;d=json.load(open('models.json'));ids=[m.get('id') for m in d.get('data',[])];print(len(ids), os.environ['CAMPAIGN_MODEL'] in ids)" 2>/dev/null || echo "not JSON")
+          echo "::notice title=Gateway check::GET /models returned HTTP $code; models listed and whether $CAMPAIGN_MODEL is among them: $has"
+          rm -f models.json
       - name: Run the agent on 3 cases
         run: python3 code/main.py --cases case_71,case_61,case_68 --workers 2 2>&1 | tee run.log
       - name: Evaluate the 3 cases

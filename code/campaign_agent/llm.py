@@ -134,6 +134,9 @@ def call_json(kind, payload, system, content, schema, use_model=None, max_tokens
     if mode() != "api":
         return None
     if provider() == "openai":
+        if _state.get("refused"):
+            _count(md, failures=1)
+            return None
         result, used = _openai_call(kind, md, system, content, schema, max_tokens)
         if result is None:
             return None
@@ -243,23 +246,28 @@ def _openai_call(kind, md, system, content, schema, max_tokens):
     reply = None
     for attempt in range(6):
         req = urllib.request.Request(url, data=data, method="POST", headers={
-            "Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("CAMPAIGN_API_KEY", "")})
+            "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "campaign-agent/1.0",
+            "Authorization": "Bearer " + os.environ.get("CAMPAIGN_API_KEY", "")})
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 reply = json.loads(r.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as e:
-            msg = ""
+            raw = e.read().decode("utf-8", "replace")
             try:
-                err = json.loads(e.read().decode("utf-8", "replace"))
+                err = json.loads(raw)
                 msg = (err.get("error") or {}).get("message", "") if isinstance(err.get("error"), dict) else str(err)[:300]
-            except ValueError:
-                pass
+            except ValueError:  # not JSON (for example a firewall page): show a short plain-text excerpt
+                msg = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw)).strip()[:200]
+            key = os.environ.get("CAMPAIGN_API_KEY", "")
+            if key and key in msg:
+                msg = msg.replace(key, "[key]")
             if e.code in (429, 500, 502, 503, 504, 529) and attempt < 5:
                 time.sleep(min(60, 2 ** attempt * 2))
                 continue
             if e.code in (401, 403):
-                print(f"error: the gateway refused the key (HTTP {e.code}). Check CAMPAIGN_API_KEY. {msg}")
+                print(f"error: the gateway refused the request (HTTP {e.code}). Check CAMPAIGN_API_KEY. {msg}")
+                _state["refused"] = True  # every later call would be refused too: stop calling
             elif e.code == 404:
                 print(f"error: HTTP 404 from the gateway. Check CAMPAIGN_BASE_URL and CAMPAIGN_MODEL ({md!r}). {msg}")
             else:
