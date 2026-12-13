@@ -129,3 +129,13 @@ of the run to `evaluation/usage_report.md`, and `--llm cache` replays the saved 
   lines, draft test questions).
 - The model steps have only been tested here with a stand-in client, because no API key was available while
   building them. Run the 3-case test above before a full run.
+
+## The submitted run (Dec 13)
+`output.csv` was produced with orvix/claude-haiku-5.5 through the Orvix gateway. The model answers came from two
+GitHub Actions runs of `.github/workflows/llm-full-run.yml` on all 500 cases: the first made 708 calls (13 failed and
+fell back to the code's answer), the second reused those saved answers and made 29 new calls for the side-by-side
+media check. The final file was then written by `python3 code/main.py --llm cache`, which reuses those saved answers
+and makes no calls, so `evaluation/usage_report.md` shows 0 new calls and 739 reused answers. Token counts of the two
+paid runs were about 3 million in total (estimate). The saved answers (`code/cache/llm/`) are on the
+`claude/campaign-agent` branch and are left out of this zip, as the submission rules ask; without them and without a
+key, `python3 code/main.py` gives the deterministic no-model output (22 funding decisions differ, all media checks).
