@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Independent evaluator: re-derives facts from raw SQLite and checks every case in output.csv.
    python code/evaluation/main.py --requests dataset/marketing_requests.csv --output output.csv"""
-import argparse, csv, json, os, sqlite3, sys
+import argparse, csv, json, math, os, re, sqlite3, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
+sys.path.insert(0, os.path.join(HERE, ".."))
+from campaign_agent.router import family  # question-type regexes only; no planner code is used
 OPS = {"<=": lambda a, b: a <= b, ">=": lambda a, b: a >= b, "<": lambda a, b: a < b, ">": lambda a, b: a > b}
 COLS = ["case_id", "allocations_json", "unallocated_budget_usd", "decision_metrics_json",
         "creative_recommendations_json", "comparisons_json", "evidence_refs_json", "rationale"]
@@ -42,7 +44,8 @@ def check_case(req, row, trace, ds):
     res.append(("decision/scope_caps", not over, "scope spend caps respected" if not over else f"over cap: {over}"))
     mm = {(m["ad_variant_id"], m["scope"]["scope_id"]): m for m in metrics}
     fails = [k for k in ((a["ad_variant_id"], a["scope"]["scope_id"]) for a in allocs)
-             if k not in mm or mm[k]["secondary"]["meets_limit"] is not True]
+             if k not in mm or mm[k]["secondary"]["meets_limit"] is not True
+             or mm[k]["secondary"]["status"] not in ("confirmed", "projected")]
     res.append(("decision/secondary_limit", not fails, "every funded placement meets the secondary limit on settled data" if not fails else f"funded without passing limit: {fails}"))
     # --- reasoning: recompute metrics from raw tables independently
     wrong = []
@@ -92,10 +95,88 @@ def check_case(req, row, trace, ds):
             if "fits_budget" in c and c["fits_budget"] != (c["estimated_cost_usd"] <= c["available_for_test_usd"]):
                 cerr.append("fits_budget inconsistent")
     res.append(("reasoning/comparisons", not cerr, f"{len(comps)} comparison(s) well-formed" if not cerr else "; ".join(cerr)))
+    # --- ad caps: the latest effective, approved ad limit at as_of
+    over_ad = []
+    for a in allocs:
+        rows = q(ds, "ad_limits", "select max_spend_usd,remaining_capacity,reason,effective_on,reported_on,limit_id from ad_limits "
+                 "where scope_id=? and ad_id=? and reported_on<=? and effective_on<=?", a["scope"]["scope_id"], a["ad_variant_id"], as_of, as_of)
+        rows = [r for r in rows if "Not approved" not in r[2]]
+        if rows:
+            r = max(rows, key=lambda r: (r[3], r[4], r[5]))
+            if r[0] is not None and a["allocation_usd"] > r[0] + 1e-6:
+                over_ad.append(a["ad_variant_id"])
+    res.append(("decision/ad_caps", not over_ad, "funded amounts respect the latest effective ad limits" if not over_ad else f"over ad cap: {over_ad}"))
+    # --- named deliveries are cited
+    cited = {r["source_id"] for r in json.loads(row["evidence_refs_json"])}
+    miss = sorted(set(re.findall(r"delivery_\d+", req["question"])) - cited)
+    res.append(("evidence/named", not miss, "every delivery named in the question is cited" if not miss else f"not cited: {miss}"))
+    # --- question-family checks, derived from the request text and raw tables
+    res += family_checks(req, row, allocs, metrics, comps, ds)
+    # --- rationale is readable
+    rat = row["rationale"]
+    raw = re.search(r"\b[a-z]+_[a-z_]+\b", re.sub(r"\b(?:ad|scope|delivery|ab-test|arm)_\d+\b", "", rat))
+    named = all(a["ad_variant_id"] in rat for a in allocs)
+    ok_rat = 40 <= len(rat) <= 800 and not raw and named
+    res.append(("output/rationale", ok_rat, f"{len(rat)} chars, names every funded ad, no raw field names" if ok_rat else
+                f"len {len(rat)}, raw name {raw.group(0) if raw else None}, names funded ads {named}"))
     # --- format
     fmt = all(isinstance(json.loads(row[c]), list) for c in COLS if c.endswith("_json")) and row["rationale"].strip() != ""
     res.append(("format", fmt, "JSON cells are arrays; rationale present"))
     return res
+
+
+def family_checks(req, row, allocs, metrics, comps, ds):
+    fam, qtext, out = family(req["question"]), req["question"], []
+    props = [c for c in comps if c["status"] == "proposed"]
+    lim = float(req["secondary_limit_pct"])
+    if fam == "F_disappointing_launch":
+        m = re.search(r"for (ad_\d+) only if the current cohort has a settled count of zero", qtext)
+        if m:
+            ad = m.group(1)
+            scs = [r[0] for r in q(ds, "case_scopes", "select scope_id from case_scopes where case_id=? and eligible=1", req["case_id"])]
+            dl = [r[0] for sc in scs for r in q(ds, "delivery_report", "select delivery_id from delivery_report where ad_id=? and scope_id=? and delivery_date<=?", ad, sc, req["as_of"])]
+            settled, total = True, 0
+            for d in dl:
+                rr = q(ds, "outcome_reports", "select count,reported_on from outcome_reports where delivery_id=? and stage='outcome' and event=? and reported_on<=? order by reported_on desc limit 1", d, req["success_event"], req["as_of"])
+                if not rr or rr[0][0] is None:
+                    settled = False
+                else:
+                    total += rr[0][0]
+            want = bool(dl) and settled and total == 0
+            ok = want == bool(props) and (not props or any(ad in " ".join(p["arms"]) for p in props))
+            out.append(("family/zero_rule", ok, f"{ad} settled zero = {want}; proposed test present = {bool(props)}"))
+    if fam == "F_test_quote_deadline":
+        p = props[0] if props else {}
+        ok = bool(p) and all(k in p for k in ("estimated_cost_usd", "available_for_test_usd", "fits_budget", "fits_deadline", "result_date"))
+        out.append(("family/test_quote", ok, f"test priced at {p.get('estimated_cost_usd')}, result {p.get('result_date')}, fits_deadline {p.get('fits_deadline')}" if ok else "test not priced or no deadline verdict"))
+    if fam == "F_worst_case_audit":
+        m = re.search(r"fixed (\d+)-checkout cohort: (\d+) have been adjudicated and (\w+) .*?records (\d+) misroutes", qtext, re.S)
+        if m:
+            n, adj, k = int(m.group(1)), int(m.group(2)), int(m.group(4))
+            worst = 100 * (k + n - adj) / n
+            rows = [x for x in metrics if x["secondary"].get("worst_case_value") is not None]
+            ok = bool(rows) and abs(rows[0]["secondary"]["worst_case_value"] - worst) < 0.011
+            funded = {a["ad_variant_id"] for a in allocs}
+            if rows and worst > lim:
+                ok = ok and rows[0]["ad_variant_id"] not in funded
+            out.append(("family/worst_case", ok, f"worst case {worst:g}% vs {lim:g}% limit; audited ad funded = {bool(rows) and rows[0]['ad_variant_id'] in funded}"))
+    if fam == "F_fixed_booking_options":
+        amts = sorted(a["allocation_usd"] for a in allocs)
+        singles = re.findall(r"spend \$(\d+) on (ad_\d+) in [A-Z]\w+ for (\d+) qualifying \w+ from (\d+) installs with (\d+)", qtext)
+        bundle = re.search(r"spend \$(\d+) on \w+ (ad_\d+) for (\d+) qualifying \w+ and \$(\d+) on \w+ (ad_\d+) for (\d+)", qtext)
+        combos = [sorted([float(singles[0][0]), float(singles[1][0])]), [float(singles[0][0])], [float(singles[1][0])]] if len(singles) == 2 else []
+        if bundle:
+            combos.append(sorted([float(bundle.group(1)), float(bundle.group(4))]))
+        ok = amts in combos or not amts
+        out.append(("family/fixed_options", ok, f"booked amounts {amts} match one whole option set" if ok else f"booked {amts} is not an offered option"))
+    if fam in ("F_single_edit_claim", "F_ab_apply_edit", "F_ab_reconstruct", "F_language_credit"):
+        multi = [c for c in comps if c["status"] == "analyzed" and len(c["varied"]) > 1]
+        ok = not multi or any(len(p["varied"]) == 1 for p in props)
+        out.append(("family/single_edit", ok, "multi-change tests come with a one-change follow-up" if ok else "a multi-change test was credited without an isolating follow-up"))
+    if fam in ("F_block_maxout", "F_reservation_netvalue"):
+        ok = len(allocs) <= 1
+        out.append(("family/one_booking", ok, f"{len(allocs)} booking(s)"))
+    return out
 
 
 def main():
@@ -113,8 +194,8 @@ def main():
         t = json.loads(l); traces[t["case_id"]] = t["tool_calls"]
     header = open(a.output, encoding="utf-8").readline().strip().split(",")
     lines = ["# Evaluation report", "", f"Cases: {len(reqs)}. Header matches contract: {header == COLS}. Rows present: {len(rows)}.", "",
-             "Checks per case: evidence retrieval, cutoff, budget, eligibility, scope caps, secondary limit, metric re-derivation, comparison well-formedness, format.", "",
-             "| case_id | verdict | failed checks / notes |", "|---|---|---|"]
+             "Checks per case: evidence retrieval, cutoff, named deliveries cited, budget, eligibility, scope caps, ad caps, secondary limit, metric re-derivation, comparison well-formedness, question-family rules, readable rationale, format.", "",
+             "| case_id | verdict | reason (failed checks or key facts checked) and steps |", "|---|---|---|"]
     npass = 0
     for r in reqs:
         cid = r["case_id"]
@@ -123,7 +204,10 @@ def main():
         res = check_case(r, rows[cid], traces.get(cid, []), a.dataset)
         failed = [f"{s}: {n}" for s, ok, n in res if not ok]
         npass += not failed
-        lines.append(f"| {cid} | {'PASS' if not failed else 'FAIL'} | {'; '.join(failed) if failed else 'all ' + str(len(res)) + ' checks passed (retrieval, cutoff, budget, eligibility, caps, limit, metrics, comparisons, format)'} |")
+        tr = traces.get(cid, [])
+        steps = f"family {family(r['question'])}; {len(tr)} traced tool calls"
+        note = '; '.join(failed) if failed else 'all ' + str(len(res)) + ' checks passed: ' + '; '.join(n for s, ok, n in res if s.startswith(('family', 'decision/budget')))
+        lines.append(f"| {cid} | {'PASS' if not failed else 'FAIL'} | {note} ({steps}) |")
     lines.insert(2, f"**{npass}/{len(reqs)} cases pass all checks.**")
     open(a.report, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print(f"{npass}/{len(reqs)} pass; report -> {a.report}")

@@ -66,17 +66,20 @@ The full 500-row run takes about a second, does not crash, and passes all 9 buil
    volume leader incl. funnel "install leaders", pending candidate, hard-stop zero-cap pair), the other arm of a
    completed comparison, the cheaper compared rival, named peer ads and their delivery (the delivery named in the
    question wins), and the opening video segments behind an edit. Named `delivery_N` refs are cited in 500/500.
-2. Per-family sub-asks (`docs/research/taxonomy.md`, 28 families):
-   - test-slot pricing and result dates parsed from the `ad_limits.reason` text (`slot_terms` in `planner.py`)
-   - A/B pooling rules: never pool refill deliveries from ineligible scopes
-   - fixed booking options (case_293/442)
-   - stress-test and percentage-point numbers in the rationale
-3. Media: about 60 cases are decided by what a creative shows (signed handoff vs actual image/video, `traps_media.md` B3–B6). The plan:
+2. ~~Per-family sub-asks~~ Done Dec 13: `router.py` (28 families), `families.py` (worst-case audit bounds,
+   fixed booking options, zero-count test rule, placement-approval creative match, A/B contamination, signed
+   note), test pricing from any visible signed limit with result dates and `fits_deadline`, largest feasible slot,
+   multi-change A/B → one-change follow-up, catalog and played-window diffs for "changed the presentation"
+   records, refill deliveries in ineligible scopes not pooled, peer-idea creative, draft-question tests,
+   and a new rationale writer (`prose.py`). Still open: stress-test and percentage-point numbers.
+3. Media (blocked: needs a vision model and an API key): about 60 cases are decided by what a creative shows (signed handoff vs actual image/video, `traps_media.md` B3–B6). The plan:
    - ffmpeg keyframes
    - one cached vision call per frame
    - judge each handoff using only frames inside the delivery's played window
 4. Optional LLM writer (1 call per case) for the rationale and creative text, with a verifier so numbers can't change. This needs the user's API key; the user has a non-top-tier model. The deterministic fallback must still work without a key.
-5. Upgrade the evaluator and write `evaluation/evaluation.md`, `usage_report.md` and the README. Then build `code.zip` and `chat_transcript.zip` per `SUBMISSION.md`.
+5. ~~Upgrade the evaluator, reports, README, code.zip~~ Done Dec 13 (evaluator has ad-cap, named-delivery, family
+   and rationale checks; 500/500 pass). Rebuild `code.zip` after any code change (see README). Still to do by the
+   user: `chat_transcript.zip` (log.txt + agent-trace.zip, after the sessions close) and the uploads.
 
 ## User
 They're a beginner: explain plainly and use real examples from the data. They prefer to confirm before big steps.

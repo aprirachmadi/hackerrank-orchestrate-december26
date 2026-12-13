@@ -9,6 +9,9 @@ import math
 import re
 
 from .engine import build_candidates, allocate, score, min_outcomes
+from .families import (apply_worst_case, plan_fixed_booking, zero_rule, contamination, placement_match, signed_note)
+from .router import family
+from .prose import rationale
 
 THE_REGIONS = {"Northeast", "West Coast", "Midwest", "United States"}
 EVENT_FIX = {"in store": "in-store", "test mode": "test-mode", "two channel": "two-channel",
@@ -92,6 +95,8 @@ def metrics_row(req, c):
         sval, sstat = None, "pending"
     elif not c["sec_den"]:
         sval, sstat = None, "unavailable"
+    elif c.get("sec_projected"):
+        sval, sstat = r2(c["sec_rate"]), "projected"
     else:
         sval, sstat = r2(c["sec_rate"]), "confirmed"
     row = {
@@ -105,6 +110,13 @@ def metrics_row(req, c):
     }
     if c.get("proj") is not None:
         row["projected_outcomes"] = c["proj"]
+    if c.get("bounds"):
+        b = c["bounds"]
+        row["secondary"]["best_case_value"] = r2(b["best"])
+        row["secondary"]["worst_case_value"] = r2(b["worst"])
+        row["secondary"]["additional_events_tolerated"] = b["tolerable"]
+        row["secondary"]["basis"] = (f"{b['misroutes']} of {b['adjudicated']} adjudicated, {b['unresolved']} unresolved, "
+                                     f"fixed cohort of {b['cohort']}")
     return row
 
 
@@ -113,26 +125,103 @@ HELD_MAP = {"CTA label": "CTA", "total arm spend": "spend", "arm spend": "spend"
 
 
 def held_tokens(text):
-    m = re.search(r"Both arms shared (.+?)\.", text)
+    pats = [r"Both arms shared (.+?)\.", r"Design controls and observed settings: (.+?)\.$",
+            r"matched conditions were (.+?)\.", r"the test kept (.+?) fixed",
+            r"^(Same .+?)\.(?:\s|$)"]
+    m = next((re.search(p, text) for p in pats if re.search(p, text)), None)
     if not m:
         return [text.split(".")[0][:120]]
-    parts = re.split(r",\s*(?:and\s+)?|\s+and\s+", m.group(1))
+    body = m.group(1)
+    if "Offer and destination held fixed" in text:
+        body += ", offer, destination"
+    parts = re.split(r",\s*(?:and\s+)?|\s+and\s+", body)
     out = []
     for p in parts:
-        p = HELD_MAP.get(p.strip(), p.strip())
+        p = re.sub(r"^(?:same|Same)\s+", "", p.strip())
+        p = HELD_MAP.get(p, p)
         if p and p != "delivery dates" and p not in out:
             out.append(p)
     return out
 
 
 def varied_tokens(text):
-    sents = [s for s in re.split(r"(?<=\.)\s+", text) if s]
-    last = sents[-1].rstrip(".") if sents else text
-    m = re.search(r"changed from (.+)", last)
-    if m:
-        return [m.group(1).replace(" to ", " versus ")]
-    m = re.search(r"changed (?:in )?(?:both )?(.+)", last)
-    return [m.group(1) if m else last]
+    """Every change an A/B record admits to, in plain words. Quoted copy is masked so a full stop
+    inside a caption does not split sentences."""
+    quotes = re.findall(r"“[^”]*”", text)
+    masked = re.sub(r"“[^”]*”", "\x00", text)
+    unq = iter(quotes)
+    sents = [x.strip() for x in re.split(r"(?<=\.)\s+|(?<=\x00)\s+(?=[A-Z])", masked) if x.strip()]
+    out = []
+    for sn in sents:
+        q = [next(unq) for _ in range(sn.count("\x00"))]
+        sn = sn.rstrip(".")
+        if re.match(r"(This is the|The caption opens|The button reads|The ad has no CTA|Use the|Arm B contains)", sn):
+            continue
+        m = re.search(r"(?:The )?(CTA|attachment|button)\s+changed from (.+?) to (.+)$", sn)
+        if m:
+            qi = iter(q)
+            a, b = [re.sub("\x00", lambda _: next(qi, ""), g) for g in (m.group(2), m.group(3))]
+            out.append(f"{a} attached versus {b}" if m.group(1) == "attachment" else f"{m.group(1)} {a} versus {b}")
+            continue
+        m = re.search(r"language from (\w+) to (\w+)", sn)
+        if m:
+            out.append(f"copy language {m.group(1)} versus {m.group(2)}")
+            continue
+        if re.search(r"Added an opening line|caption adds", sn):
+            out.append("opening line of copy")
+            continue
+        m = re.search(r"changed in both (.+?) and (.+)$", sn)
+        if m:
+            out += [m.group(1), m.group(2)]
+            continue
+        m = re.search(r"changed from (.+?) to (.+)$", sn)
+        if m:
+            out.append(f"{m.group(1)} versus {m.group(2)}")
+            continue
+        if re.search(r"changed the presentation", sn):
+            out.append("presentation (check the ad catalog)")
+        elif re.search(r"CTA difference", sn):
+            out.append("CTA")
+        elif re.search(r"different advertised PDF edition", sn):
+            out.append("advertised edition and destination")
+        elif re.search(r"different languages", sn):
+            out.append("caption language")
+    seen = []
+    for o in out:
+        if o not in seen:
+            seen.append(o)
+    return seen or [sents[-1].rstrip(".") if sents else text]
+
+
+def played_window(store, dids, as_of):
+    segs = [x for x in store.get_video_segments(dids) if x["reported_on"] <= as_of]
+    if not segs:
+        return None
+    return (min(x["segment_start_ms"] for x in segs), max(x["segment_end_ms"] for x in segs))
+
+
+def catalog_diffs(store, arm_ads, arm_dels, as_of):
+    """What actually differs between two arms, read from the ad catalog and the played video window."""
+    arms = sorted(arm_ads)
+    if len(arms) != 2:
+        return []
+    a_ids = [sorted(arm_ads[a])[0] for a in arms]
+    ads = store.get_ads(a_ids)
+    if len(ads) < 2:
+        return []
+    x, y = ads[a_ids[0]], ads[a_ids[1]]
+    out = []
+    if (x["ad_copy"] or "").strip() != (y["ad_copy"] or "").strip():
+        out.append("ad copy")
+    if (x["cta"] or "") != (y["cta"] or ""):
+        out.append(f"CTA “{x['cta'] or 'no label'}” versus “{y['cta'] or 'no label'}”")
+    if x["media_path"] != y["media_path"]:
+        out.append("media asset")
+    else:
+        w = [played_window(store, arm_dels[a], as_of) for a in arms]
+        if all(w) and w[0] != w[1]:
+            out.append(f"played video window {ts(w[0][0])}–{ts(w[0][1])} versus {ts(w[1][0])}–{ts(w[1][1])}")
+    return out
 
 
 def analyzed_comparisons(req, store, cands, all_cands):
@@ -150,6 +239,8 @@ def analyzed_comparisons(req, store, cands, all_cands):
         parts = []
         for arm, ds in sorted(arms.items()):
             cs = [c for c in all_cands if set(c["deliveries"]) & set(ds) and c["eligible"]]
+            kept = {d for c in cs for d in c["deliveries"]}
+            dropped = sorted(set(ds) - kept)
             if not cs:
                 parts.append(f"{arm} ran outside an eligible scope and is excluded")
                 continue
@@ -171,12 +262,33 @@ def analyzed_comparisons(req, store, cands, all_cands):
                     rt = 100 * n / d
                     ok = {"<=": rt <= limit, ">=": rt >= limit, "<": rt < limit, ">": rt > limit}[req["secondary_operator"]]
                     txt += f"; {n} of {d} = {round(rt, 2)}%, which {'meets' if ok else 'misses'} the {limit:g}% limit"
+            if dropped:
+                txt += f" ({', '.join(dropped)} ran outside the eligible scope and is not pooled)"
             parts.append(txt)
         r0 = sorted(rs, key=lambda r: r["arm_id"])[-1]
+        varied = varied_tokens(r0["changed_element"])
+        if any(v.startswith("presentation") for v in varied):
+            arm_ads = {}
+            for d in store.get_deliveries_by_id([r["delivery_id"] for r in rs]):
+                arm = next(r["arm_id"] for r in rs if r["delivery_id"] == d["delivery_id"])
+                arm_ads.setdefault(arm, set()).add(d["ad_id"])
+            found = catalog_diffs(store, arm_ads, arms, req["as_of"])
+            if found:
+                varied = found + [v for v in varied if not v.startswith("presentation") and not
+                                  (v == "CTA" and any(f.startswith("CTA") for f in found))]
+        if "caption language" in varied and "ad copy" in varied:
+            varied.remove("ad copy")
+        held = [h for h in held_tokens(r0["held_fixed"])
+                if not any(h.split()[0].lower() in v.lower() for v in varied)]
+        finding = ". ".join(p[0].upper() + p[1:] for p in parts) + "."
+        dirty = contamination(rs)
+        if dirty:
+            finding += " The arms are not a clean comparison: " + "; ".join(dirty) + "."
         comps.append({"status": "analyzed", "comparison_id": cid, "arms": sorted(arms),
-                      "varied": varied_tokens(r0["changed_element"]), "held_fixed": held_tokens(r0["held_fixed"]),
-                      "finding": ". ".join(p[0].upper() + p[1:] for p in parts) + "."})
-        refs.append({"source_id": cid, "detail": f"Completed comparison: {varied_tokens(r0['changed_element'])[0]}."})
+                      "varied": varied, "held_fixed": held, "finding": finding, "_dirty": dirty,
+                      "_arm_cands": {a: [c for c in all_cands if set(c["deliveries"]) & set(ds) and c["eligible"]]
+                                     for a, ds in arms.items()}})
+        refs.append({"source_id": cid, "detail": f"Completed comparison. What differed: {'; '.join(varied)}."})
     return comps, refs
 
 
@@ -211,7 +323,7 @@ def slot_terms(reason, year):
     m = re.search(r"(?:test slot is|begins|Start)\s+([A-Z][a-z]+ \d{1,2}|\d{4}-\d{2}-\d{2})", reason)
     if m:
         start = parse_date(m.group(1), year)
-    m = re.search(r"Allow (\w+) (?:more )?days", reason)
+    m = re.search(r"Allow (\w+) (?:more )?days", reason, re.I)
     review = None
     if m:
         review = WORDNUM.get(m.group(1).lower()) or (int(m.group(1)) if m.group(1).isdigit() else None)
@@ -267,7 +379,7 @@ def proposed_test(req, store, base, left, limits_for_base):
     ad = store.get_ads([base["ad_id"]]).get(base["ad_id"], {}) if base else {}
     best, opening = best_segment(store, base["deliveries"], req["as_of"]) if base else (None, None)
     if re.search(r"\b(copy|sentence|wording|message|headline)\b", q, re.I) and \
-            not re.search(r"timestamp|opening|video|segment|shot|playback", q, re.I):
+            not re.search(r"timestamp|opening|video|segment|shot|playback|footage|\bcut\b|scene|clip", q, re.I):
         best = None  # the ask is about words, not the cut
     outcome = event_phrase(req["success_event"])
     op_word = {"<=": "at or below", ">=": "at or above", "<": "below", ">": "above"}[req["secondary_operator"]]
@@ -323,15 +435,31 @@ def proposed_test(req, store, base, left, limits_for_base):
         slots = [s for l in limits_for_base for s in slot_terms(l["reason"], year)]
         if slots:
             deadline = None
-            dm = re.search(r"by ((?:" + "|".join(FULL_MONTHS) + r") \d{1,2}|\d{4}-\d{2}-\d{2})", q, re.I)
-            if dm:
-                deadline = parse_date(dm.group(1), year)
+            D = r"((?:" + "|".join(FULL_MONTHS) + r") \d{1,2}|\d{4}-\d{2}-\d{2})"
+            for pat in (r"\bby (?:the )?" + D, D + r" result deadline", r"review is on " + D, r"deadline (?:of|is) " + D,
+                        r"report by " + D, r"results? (?:by|before) " + D):
+                dm = re.search(pat, q, re.I)
+                if dm:
+                    deadline = parse_date(dm.group(1), year)
+                    break
             feas = []
             for s in slots:
                 ok_size = s["need"] is None or s["available"] is None or s["available"] >= s["need"]
                 ok_date = None if not (deadline and s.get("result_date")) else s["result_date"] <= deadline
                 feas.append((ok_size and s["cost"] <= left and ok_date is not False, s, ok_size, ok_date))
-            pick = next((f for f in feas if f[0]), feas[0])
+            notes = []
+            for ok_all, sl, ok_size, ok_date in feas:
+                nm = f"the {sl['name']} slot" if len(slots) > 1 else "the slot"
+                if not ok_size:
+                    notes.append(f"{nm} needs {sl['need']} per arm but only {sl['available']} are available")
+                elif ok_date is False:
+                    rd = sl["result_date"]
+                    notes.append(f"{nm} would report on {MONTHS[int(rd[5:7]) - 1]} {int(rd[8:])}, after the deadline")
+                elif sl["cost"] > left + 1e-9:
+                    notes.append(f"{nm} costs {money(sl['cost'])}, more than the {money(left)} left")
+            t["_slot_notes"] = notes
+            ok_slots = [f for f in feas if f[0]]
+            pick = max(ok_slots, key=lambda f: f[1]["need"] or 0) if ok_slots else feas[0]
             _, s, ok_size, ok_date = pick
             t.update(estimated_cost_usd=num(s["cost"]), available_for_test_usd=num(left),
                      fits_budget=s["cost"] <= left + 1e-9)
@@ -450,67 +578,146 @@ def focus_deliveries(req, all_cands, funded_keys, store=None):
 COMPARE_ASK = re.compile(r"\bcompar\w*|\bboth ads\b|\bcontrast\w*|\bcontrolled test|\btwo-arm|\bisolate|\bfollow-up\b", re.I)
 
 
-# ---------------------------------------------------------------- rationale
-def rationale(req, funded, left, elig, comps):
-    lim = float(req["secondary_limit_pct"])
-    op = req["secondary_operator"]
-    sec = metric_phrase(req["secondary_metric"]).lower()
-    s = []
-    if funded:
-        parts = []
-        for x in funded:
-            c = x["c"]
-            if req["objective"] == "max_confirmed_outcomes":
-                val = f"{c['outcomes']} confirmed outcomes"
-            elif req["objective"] == "net_value":
-                val = "the best net value per dollar" if c.get("net") is None else f"{money(round(c['net'], 2))} projected net value"
-            else:
-                val = f"{money(round(c['cpo'], 2))} per outcome"
-            parts.append(f"{c['ad_id']} in {place(c['region'])} gets {money(x['amount'])} ({val}, {sec} {round(c['sec_rate'], 2)}%)")
-        s.append("; ".join(parts) + ".")
-    else:
-        s.append(f"Hold the full {money(float(req['budget_usd']))}: no eligible option clears the {op}{lim:g}% {sec} limit with settled data and room to spend.")
-    funded_keys = {(x["c"]["ad_id"], x["c"]["scope_id"]) for x in funded}
-    rivals = [c for c in elig if (c["ad_id"], c["scope_id"]) not in funded_keys]
-    fails = [c for c in rivals if c["meets"] is False and c["cpo"] is not None]
-    if fails and req["objective"] == "cost_per_outcome":
-        f = min(fails, key=lambda c: c["cpo"])
-        s.append(f"{f['ad_id']} in {place(f['region'])} is cheaper at {money(round(f['cpo'], 2))} but misses the limit at {round(f['sec_rate'], 2)}%.")
-    pend = [c for c in rivals if c["sec_pending"] or c["outcome_pending"]]
-    if pend:
-        s.append(f"{pend[0]['ad_id']} in {place(pend[0]['region'])} is still pending at the cutoff, so it cannot be funded today.")
-    if funded and left > 0:
-        s.append(f"{money(left)} stays unallocated because the caps bind.")
-    prop = next((c for c in comps if c["status"] == "proposed"), None)
-    if prop and "fits_budget" in prop:
-        s.append(f"The test costs {money(prop['estimated_cost_usd'])} against {money(prop['available_for_test_usd'])} left, so it "
-                 f"{'fits' if prop['fits_budget'] else 'does not fit'} the budget"
-                 + (f" and {'reports' if prop['fits_deadline'] else 'does not report'} in time." if "fits_deadline" in prop else "."))
-    return " ".join(s[:4])
-
-
 # ---------------------------------------------------------------- row
+def visible_slot_limits(req, store, scope_ids):
+    """Latest visible ad-limit row that carries test-slot terms, searched across the case's scopes."""
+    rows = [l for l in store.get_ad_limits(scope_ids) if l["reported_on"] <= req["as_of"]
+            and slot_terms(l["reason"], int(req["as_of"][:4]))]
+    return sorted(rows, key=lambda l: (l["reported_on"], l["limit_id"]))[-1:]
+
+
+def isolation_test(req, comp, store):
+    """Proposed test that changes only the first of several things an A/B test changed together."""
+    arm_c = comp["_arm_cands"]
+    ctrl = sorted({c["ad_id"] for c in arm_c.get(comp["arms"][0], [])})
+    ctrl = ctrl[0] if ctrl else "the control ad"
+    first, rest = comp["varied"][0], comp["varied"][1:]
+    outcome = event_phrase(req["success_event"])
+    op_word = {"<=": "at or below", ">=": "at or above", "<": "below", ">": "above"}[req["secondary_operator"]]
+    keep = []
+    for r in rest:
+        m = re.match(r"CTA (“[^”]*”|no label) versus", r)
+        keep.append(f"CTA {m.group(1)}" if m else r.split(" versus ")[0])
+    return {"status": "proposed", "comparison_id": None,
+            "arms": [f"{ctrl} as it ran", f"{ctrl} with only the {first} changed"],
+            "varied": [first], "held_fixed": keep + ["audience", "placement", "offer", "spend per arm"] +
+                                              (["one assignment roster, eligible scope only"] if comp["_dirty"] else []),
+            "decision_rule": f"Credit the {first} only if it lowers cost per {outcome} with "
+                             f"{metric_phrase(req['secondary_metric']).lower()} {op_word} {float(req['secondary_limit_pct']):g}% "
+                             f"after both arms settle."}
+
+
+def peer_idea(req, store, base, peer_ad, peer_del):
+    """One creative idea borrowed from a peer ad, as a recommendation plus a proposed test."""
+    if not peer_ad:
+        return None, None
+    first = re.split(r"(?<=[.!?])\s", (peer_ad["ad_copy"] or "").strip())[0][:140]
+    ctr = f"{100 * peer_del['clicks'] / peer_del['impressions']:.2f}%" if peer_del and peer_del["impressions"] else None
+    cr = {"ad_variant_id": base["ad_id"] if base else None,
+          "element": "opening line" if base else "new still image and headline",
+          "reference": f"{peer_ad['brand']} {peer_ad['ad_id']} opens: “{first}”",
+          "proposed_change": ("Test a short, direct opening line in the style of the peer’s first line, "
+                              "keeping the offer, CTA and audience fixed.") if base else
+                             ("Brief a new still image that shows the product in the buyer’s real working setting, "
+                              "with a headline that names the qualifying step."),
+          "reason": (f"The peer ad drew a {ctr} click rate in {peer_del['delivery_id']}, " if ctr else "The peer ad ") +
+                    "but it ran a different flight and offer, so it is an idea source, not a target.",
+          "source_id": peer_ad["ad_id"]}
+    if not base:
+        return cr, None
+    outcome = event_phrase(req["success_event"])
+    op_word = {"<=": "at or below", ">=": "at or above", "<": "below", ">": "above"}[req["secondary_operator"]]
+    test = {"status": "proposed", "comparison_id": None,
+            "arms": [f"Current {base['ad_id']} opening", f"{base['ad_id']} with the peer-inspired opening line"],
+            "varied": ["opening line of copy"], "held_fixed": ["media", "offer", "CTA", "audience", "placement", "spend per arm"],
+            "decision_rule": f"Switch if the new opening lowers cost per {outcome} and "
+                             f"{metric_phrase(req['secondary_metric']).lower()} stays {op_word} "
+                             f"{float(req['secondary_limit_pct']):g}% after both arms settle. The peer’s own numbers are not the target."}
+    return cr, test
+
+
+def booked_allocs(booking, cands):
+    out = []
+    for leg in booking["pick"]["legs"]:
+        sid = booking["by_reg"][leg["region"]]
+        c = next((c for c in cands if c["ad_id"] == leg["ad"] and c["scope_id"] == sid), None)
+        if c is None:
+            continue
+        c["proj"] = (c.get("proj") or 0) + leg["outcomes"]
+        hit = next((x for x in out if x["c"] is c), None)
+        if hit:
+            hit["amount"] += leg["amount"]
+        else:
+            out.append(dict(c=c, amount=leg["amount"]))
+    return out
+
+
 def build_row(req, store):
+    q = req["question"]
+    fam = family(q)
     store.get_brief(req["campaign_id"])
     scopes, cands = build_candidates(req, store)
     for c in cands:
         c["region"] = scopes[c["scope_id"]]["region"] or scopes[c["scope_id"]]["country"]
-    funded, left = allocate(req, cands, scopes)
+    ctx = {"fam": fam, "scopes": scopes, "all_cands": cands}
+    if fam == "F_worst_case_audit":
+        ctx["bounds"] = apply_worst_case(req, store, cands)
+    if fam == "F_placement_review_visible":
+        ctx["placement"] = placement_match(req, store, cands)
+    booking = plan_fixed_booking(req, cands, scopes) if fam == "F_fixed_booking_options" else None
+    if booking:
+        ctx["booking"] = booking
+        funded = booked_allocs(booking, cands) if booking["pick"] else []
+        left = round(float(req["budget_usd"]) - sum(x["amount"] for x in funded), 2)
+    else:
+        funded, left = allocate(req, cands, scopes)
     elig = sorted([c for c in cands if c["eligible"]], key=lambda c: c["deliveries"][0])
+    if fam == "F_signoff_creative_fit" and funded:
+        ctx["note"] = signed_note(req, store, funded[0]["c"]["scope_id"], funded[0]["c"]["ad_id"])
     funded_keys = {(x["c"]["ad_id"], x["c"]["scope_id"]) for x in funded}
 
     comps, comp_refs = analyzed_comparisons(req, store, elig, cands)
     creative_list, extra_refs = [], []
-    if wants_test(req["question"]):
-        if funded:
-            base = funded[0]["c"]
-        else:
-            ranked = [c for c in elig if score(req, c) is not None]
-            base = max(ranked, key=lambda c: score(req, c)) if ranked else (elig[0] if elig else None)
-        lims = [l for l in store.get_ad_limits([base["scope_id"]]) if l["ad_id"] == base["ad_id"]
-                and l["reported_on"] <= req["as_of"]] if base else []
-        lims = sorted(lims, key=lambda l: l["reported_on"])[-1:]
+
+    # ---- which proposed test, if any, the question family calls for
+    want = wants_test(q)
+    base, lims = None, None
+    if fam == "F_disappointing_launch":
+        zr = zero_rule(req, cands)
+        if zr:
+            ctx["zero_rule"] = zr
+            want = zr[1]
+            base = zr[2]
+    elif fam == "F_test_quote_deadline":
+        want = True
+        lims = visible_slot_limits(req, store, list(scopes))
+    elif fam in ("F_single_edit_claim", "F_ab_apply_edit", "F_ab_reconstruct", "F_language_credit"):
+        multi = next((c for c in comps if c["status"] == "analyzed" and (len(c["varied"]) > 1 or c["_dirty"])), None)
+        if multi:
+            ctx["multi"] = multi
+            comps.append(isolation_test(req, multi, store))
+            want = False
+    if want:
+        if base is None:
+            if funded:
+                base = funded[0]["c"]
+            else:
+                ranked = [c for c in elig if score(req, c) is not None]
+                base = max(ranked, key=lambda c: score(req, c)) if ranked else (elig[0] if elig else None)
+        if lims is None:
+            lims = [l for l in store.get_ad_limits([base["scope_id"]]) if l["ad_id"] == base["ad_id"]
+                    and l["reported_on"] <= req["as_of"]] if base else []
+            lims = sorted(lims, key=lambda l: l["reported_on"])[-1:]
         prop, creative, prefs = proposed_test(req, store, base, left, lims)
+        dq = re.search(r"draft creative question is ‘(.+?)’", q)
+        if prop and dq and base:
+            ask = dq.group(1).rstrip("?")
+            prop.update(arms=[f"Current {base['ad_id']}", f"{base['ad_id']} with only the change the draft question asks about"],
+                        varied=[f"the change in the draft question: “{dq.group(1)}”"])
+            creative = {"ad_variant_id": base["ad_id"], "element": "draft creative change", "reference": dq.group(1),
+                        "proposed_change": f"Make only the change this question describes ({ask[0].lower() + ask[1:]}) and keep "
+                                           f"the rest of {base['ad_id']} fixed.",
+                        "reason": "It answers the draft question directly and isolates one change.", "source_id": base["ad_id"]}
         if prop:
             comps.append(prop)
             if creative:
@@ -579,6 +786,7 @@ def build_row(req, store):
     # a named peer (competitor) ad: cite the creative and its delivery as context only
     all_peers = {p["ad_id"]: p for p in store.get_peer_ads(req["campaign_id"])}
     named_dels = sorted(set(re.findall(r"delivery_\d+", req["question"])))
+    ctx["named"] = [(d, c) for d in named_dels for c in cands if d in c["deliveries"]]
     named_peer = {d["ad_id"] for d in store.get_deliveries_by_id(named_dels) if d["ad_id"] in all_peers}
     if named_peer:
         peers = [all_peers[a] for a in sorted(named_peer)]
@@ -611,6 +819,17 @@ def build_row(req, store):
                          "detail": f"Peer {d['ad_id']} ran{' in ' + place(reg) if reg else ''} on {mon_d(d['delivery_date'])}: "
                                    f"{money(d['spend_usd'])} spent, {d['impressions']:,} impressions, {d['clicks']} clicks. "
                                    f"A different flight and offer, so it is context, not a benchmark."})
+    if fam in ("F_peer_engagement_target", "F_new_creative_brief") and peers:
+        p0 = peers[0]
+        pd = [d for d in pdels if d["ad_id"] == p0["ad_id"]]
+        pd = max(pd, key=lambda d: (d["delivery_date"], d["delivery_id"]), default=None)
+        base = funded[0]["c"] if funded and fam == "F_peer_engagement_target" else None
+        cr, test = peer_idea(req, store, base, p0, pd)
+        if cr and not creative_list:
+            creative_list.append(cr)
+        if test and not any(c["status"] == "proposed" for c in comps):
+            comps.append(test)
+        ctx["peer"] = (p0, pd)
     for c in focus:
         for did in c["deliveries"]:
             if any(r["source_id"] == did for r in refs):
@@ -628,7 +847,7 @@ def build_row(req, store):
         "unallocated_budget_usd": num(left),
         "decision_metrics_json": [metrics_row(req, c) for c in elig],
         "creative_recommendations_json": creative_list,
-        "comparisons_json": comps,
+        "comparisons_json": [{k: v for k, v in c.items() if not k.startswith("_")} for c in comps],
         "evidence_refs_json": refs,
-        "rationale": rationale(req, funded, left, elig, comps),
+        "rationale": rationale(req, ctx, funded, left, elig, comps, scopes),
     }

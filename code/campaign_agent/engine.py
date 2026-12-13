@@ -188,7 +188,7 @@ def allocate(req, cands, scopes):
     scope_left = {s: (v["max_spend_usd"] if v["max_spend_usd"] is not None else 1e18) for s, v in scopes.items()}
     need = min_outcomes(req)
     ok = [c for c in cands if c["eligible"] and c["meets"] is True and score(req, c) is not None
-          and c["outcomes"] >= need]
+          and c["outcomes"] >= need and c.get("fund_ok", True)]
     sc_cap = shared_cap(req)
     shared_left = sc_cap[1] if sc_cap else None
     ok.sort(key=lambda c: -score(req, c))
