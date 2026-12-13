@@ -72,11 +72,14 @@ The full 500-row run takes about a second, does not crash, and passes all 9 buil
    multi-change A/B → one-change follow-up, catalog and played-window diffs for "changed the presentation"
    records, refill deliveries in ineligible scopes not pooled, peer-idea creative, draft-question tests,
    and a new rationale writer (`prose.py`). Still open: stress-test and percentage-point numbers.
-3. Media (blocked: needs a vision model and an API key): about 60 cases are decided by what a creative shows (signed handoff vs actual image/video, `traps_media.md` B3–B6). The plan:
-   - ffmpeg keyframes
-   - one cached vision call per frame
-   - judge each handoff using only frames inside the delivery's played window
-4. Optional LLM writer (1 call per case) for the rationale and creative text, with a verifier so numbers can't change. This needs the user's API key; the user has a non-top-tier model. The deterministic fallback must still work without a key.
+3. ~~Media~~ Coded Dec 13, not yet run with a real key: `campaign_agent/media.py` takes frames inside each
+   delivery's played window (ffmpeg) or the still image(s), and one cached vision call per (creative, window,
+   requirement) returns pass/fail/unclear with evidence. `media.gate()` runs for F_live_today_ab,
+   F_signoff_creative_fit and F_placement_review_visible; a fail blocks funding. Next: run the 3-case test in the
+   README with a key, then spot-check traps_media.md B1/B4 examples (case_71 should fund ad_200).
+4. ~~Writer~~ Coded Dec 13, not yet run with a real key: `campaign_agent/writer.py`, one call per case, verifier
+   (numbers and IDs must come from the facts, funded ads named, no raw field names, 40–800 chars), one repair
+   try, else the code's text. Modes: `--llm auto|on|cache|off`; no key = the old deterministic output, byte for byte.
 5. ~~Upgrade the evaluator, reports, README, code.zip~~ Done Dec 13 (evaluator has ad-cap, named-delivery, family
    and rationale checks; 500/500 pass). Rebuild `code.zip` after any code change (see README). Still to do by the
    user: `chat_transcript.zip` (log.txt + agent-trace.zip, after the sessions close) and the uploads.

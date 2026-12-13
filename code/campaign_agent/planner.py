@@ -12,6 +12,10 @@ from .engine import build_candidates, allocate, score, min_outcomes
 from .families import (apply_worst_case, plan_fixed_booking, zero_rule, contamination, placement_match, signed_note)
 from .router import family
 from .prose import rationale
+from . import llm, media, writer
+
+MEDIA_FAMS = ("F_live_today_ab", "F_signoff_creative_fit", "F_placement_review_visible")
+DESCRIBE_FAMS = MEDIA_FAMS + ("F_peer_engagement_target", "F_new_creative_brief")
 
 THE_REGIONS = {"Northeast", "West Coast", "Midwest", "United States"}
 EVENT_FIX = {"in store": "in-store", "test mode": "test-mode", "two channel": "two-channel",
@@ -664,6 +668,9 @@ def build_row(req, store):
         ctx["bounds"] = apply_worst_case(req, store, cands)
     if fam == "F_placement_review_visible":
         ctx["placement"] = placement_match(req, store, cands)
+    if fam in MEDIA_FAMS and llm.enabled():  # step 3: what the served creative shows (needs a model)
+        need = ctx["placement"][0] if fam == "F_placement_review_visible" and ctx.get("placement") else None
+        ctx["media"] = media.gate(req, store, cands, requirement=need)
     booking = plan_fixed_booking(req, cands, scopes) if fam == "F_fixed_booking_options" else None
     if booking:
         ctx["booking"] = booking
@@ -840,7 +847,7 @@ def build_row(req, store):
                 refs.append({"source_id": did, "detail": f"{d['ad_id']} ran in {place(c['region'])} on {mon_d(d['delivery_date'])}. "
                                                          f"{money(d['spend_usd'])} spent, {d['impressions']:,} impressions, {d['clicks']} clicks.{tag}"})
 
-    return {
+    row = {
         "case_id": req["case_id"],
         "allocations_json": [{"ad_variant_id": x["c"]["ad_id"], "scope": {"scope_id": x["c"]["scope_id"]},
                               "allocation_usd": num(x["amount"])} for x in funded],
@@ -851,3 +858,30 @@ def build_row(req, store):
         "evidence_refs_json": refs,
         "rationale": rationale(req, ctx, funded, left, elig, comps, scopes),
     }
+    if llm.enabled():  # step 4: the writer rewrites the prose from these facts; a verifier guards the numbers
+        row["rationale"], row["creative_recommendations_json"] = writer.rewrite(req, row, ctx, media_notes(req, store, ctx, row, fam))
+    return row
+
+
+def media_notes(req, store, ctx, row, fam):
+    """What the model saw in the creatives that matter for this case, for the writer."""
+    notes = [{"ad_id": aid, "scope_id": sid, "requirement": r["requirement"], "verdict": r["verdict"],
+              "evidence": r["evidence"], "timestamp": r["timestamp"]} for (aid, sid), r in sorted((ctx.get("media") or {}).items())]
+    if fam in DESCRIBE_FAMS:
+        ids = []
+        for cr in row["creative_recommendations_json"]:
+            for k in ("ad_variant_id", "source_id"):
+                v = cr.get(k) or ""
+                if re.fullmatch(r"ad_\d+", v) and v not in ids:
+                    ids.append(v)
+        for a in row["allocations_json"]:
+            if a["ad_variant_id"] not in ids:
+                ids.append(a["ad_variant_id"])
+        ads = store.get_ads(ids[:2])
+        for aid in ids[:2]:
+            if aid in ads:
+                d = media.describe(store, ads[aid])
+                if d:
+                    notes.append({"ad_id": aid, "on_screen_text": d["on_screen_text"],
+                                  "visual_details": d["visual_details"], "summary": d["summary"]})
+    return notes

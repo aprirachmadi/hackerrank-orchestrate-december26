@@ -186,9 +186,17 @@ def main():
     ap.add_argument("--dataset", default=os.path.join(ROOT, "dataset"))
     ap.add_argument("--traces", default=os.path.join(HERE, "traces.jsonl"))
     ap.add_argument("--report", default=os.path.join(HERE, "evaluation.md"))
+    ap.add_argument("--test", action="store_true",
+                    help="check output_test.csv from a test run (code/main.py --cases/--limit) and only its cases")
     a = ap.parse_args()
+    if a.test:
+        a.output = os.path.join(ROOT, "output_test.csv")
+        a.traces = os.path.join(HERE, "traces_test.jsonl")
+        a.report = os.path.join(ROOT, "evaluation_test.md")
     reqs = list(csv.DictReader(open(a.requests, newline="", encoding="utf-8")))
     rows = {r["case_id"]: r for r in csv.DictReader(open(a.output, newline="", encoding="utf-8"))}
+    if a.test:
+        reqs = [r for r in reqs if r["case_id"] in rows]
     traces = {}
     for l in open(a.traces):
         t = json.loads(l); traces[t["case_id"]] = t["tool_calls"]

@@ -1,1 +1,4 @@
-# Standard library only (Python >= 3.9). No third-party dependencies, no API keys.
+# The deterministic agent needs only the Python standard library (Python >= 3.9).
+# Optional, only for the model steps (media check and writer, used when ANTHROPIC_API_KEY is set):
+anthropic>=2.0
+# The media check also needs the ffmpeg command-line tool for video frames (not a Python package).

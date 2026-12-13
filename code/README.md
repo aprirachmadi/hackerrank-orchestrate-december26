@@ -1,7 +1,8 @@
 # Are the Campaigns Working? — solution
 
 ## Setup and the one command
-Python 3.9 or newer, standard library only (see `requirements.txt`). No API keys, no network.
+Python 3.9 or newer, standard library only. No API key is needed: without one the agent runs fully
+deterministically. The optional model steps are described in "Using Claude (optional)" below.
 Put the supplied `dataset/` folder at the repository root next to `code/`, then run from the repository root:
 
 ```bash
@@ -53,12 +54,59 @@ amounts equal an offered option set, one-change follow-up for multi-change tests
 reservation modes), a readable rationale (no raw field names, names every funded ad) and output format.
 `code/evaluation/sample_check.py` compares the agent with the 37 published sample answers.
 
+## Using Claude (optional): media check and writer
+Two steps can use a Claude model. Both are off unless an API key is set, and the code's own answer is always the
+fallback, so a failed or refused call never breaks the run.
+
+- **Media check** (`campaign_agent/media.py`). For questions where a signed placement note or a placement
+  approval says what the creative must show (about 60 cases), it takes the frames from the part of the video that
+  actually played (from `video_segment_metrics`, extracted with ffmpeg) or the still image, plus the copy and CTA,
+  and asks the model whether they meet the note: pass, fail or unclear, with a quoted detail and a timestamp. An
+  ad that fails is not funded, and the rationale cites the detail. Example: in case_71 the note needs the
+  forward-facing running footage with the training caption; ad_200 played 00:00.4–00:04.4 and ad_201 played
+  00:31.7–00:35.8, so only the frames decide which ad can be bought.
+- **Writer** (`campaign_agent/writer.py`). One call per case rewrites the rationale and the wording of creative
+  recommendations from the facts the code computed. A verifier rejects any draft that adds a number or an ID that
+  is not in the facts, leaves out a funded ad, uses a raw field name, or is too long or short. The model gets one
+  chance to fix it; otherwise the code's own text stays. The model never changes a decision or a number.
+
+Every answer is saved in `code/cache/llm/`, so a rerun reuses it instead of calling the API again.
+
+### Try it, step by step
+Run these in your own terminal, from the repository root. Never paste the key into a file or a chat.
+
+```bash
+pip install anthropic                 # once
+export ANTHROPIC_API_KEY=...          # type your key here; it lasts until you close the terminal
+                                      # Windows PowerShell: $env:ANTHROPIC_API_KEY="..."
+export CAMPAIGN_MODEL=claude-opus-5-5 # optional: the default; set your own model ID here if you use another
+
+# 1. Try 3 cases first (a few cents). Writes output_test.csv; output.csv is not touched.
+python3 code/main.py --cases case_71,case_61,case_68
+python3 code/evaluation/main.py --test          # checks only those cases -> evaluation_test.md
+
+# 2. When the test looks right, run all 500 (several hundred calls; the cost is printed at the end).
+python3 code/main.py && python3 code/evaluation/main.py
+```
+
+Other switches: `--llm off` runs without a model even when a key is set; `--llm cache` reuses saved answers and
+makes no API calls (this reproduces a model run without a key); `--workers 4` sets parallel cases;
+`CAMPAIGN_VISION_MODEL` picks a different model for the media check; `CAMPAIGN_EFFORT=low|medium|high` sets the
+effort level; `CAMPAIGN_REFRESH=1` ignores saved answers. Instead of a key you can sign in with
+`ant auth login` and add `--llm on` (if Claude Code warns that its own `/login` is expiring, run `/login` first).
+On models that support it (Claude Opus 5.5 included), a refused request is retried on a fallback model by the API;
+`CAMPAIGN_FALLBACKS=0` turns that off. With the default model, the media check and the writer
+together cost roughly $20–30 for all 500 cases at list prices; a cheaper model costs less.
+
 ## Model use, cost and reproducibility
-No language model is called in the scored run (0 calls, 0 tokens, $0; see `evaluation/usage_report.md`).
-The run is deterministic: the same inputs give a byte-identical `output.csv`.
+Without a key, no model is called (0 calls, 0 tokens, $0) and the same inputs give a byte-identical
+`output.csv`. With a key, model answers can vary between runs, so `main.py` writes the calls, tokens and cost
+of the run to `evaluation/usage_report.md`, and `--llm cache` replays the saved answers exactly.
 
 ## Known limits
-- Media files are not viewed (no vision model in this run). Where a decision depends on what an image or video
-  shows, the agent uses the ad catalog, file names and the played video window instead, and says so.
-- Creative suggestions are templates built from the data (segment CTA rates, peer ad opening lines, draft test
-  questions); they are not written by a copywriter model.
+- Without a model, media files are not viewed. Where a decision depends on what an image or video shows, the
+  agent uses the ad catalog, file names and the played video window instead, and says so.
+- Without a model, creative suggestions are templates built from the data (segment CTA rates, peer ad opening
+  lines, draft test questions).
+- The model steps have only been tested here with a stand-in client, because no API key was available while
+  building them. Run the 3-case test above before a full run.

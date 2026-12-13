@@ -81,7 +81,11 @@ def value_text(req, c):
     return f"{money(c['cpo'])} per {noun(req)}"
 
 
-def decision(req, funded, left):
+def decision(req, funded, left, ctx=None):
+    res = (ctx or {}).get("media") or {}
+    if not funded and res and all(r["verdict"] == "fail" for r in res.values()):
+        return (f"Hold the full {money(req['budget_usd'])} for now: no eligible ad's served creative meets the signed "
+                f"creative requirement.")
     if not funded:
         return f"Hold the full {money(req['budget_usd'])} for now: no eligible option clears the {sec_name(req)} limit " \
                f"({lim_text(req)}) with settled results and room to spend."
@@ -200,9 +204,30 @@ def comparison_text(req, comps):
     return f"The completed test{gap} changed only {change_phrase(a['varied'][0])}, so the difference can be credited to that change."
 
 
+def _clip(t, n=150):
+    t = (t or "").strip().rstrip(".")
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def media_text(ctx, funded):
+    """Sentences from the optional media check (step 3): what the funded creative shows, and which ad failed."""
+    res = ctx.get("media") or {}
+    out = []
+    keys = {(x["c"]["ad_id"], x["c"]["scope_id"]) for x in funded}
+    for (aid, sid), r in sorted(res.items()):
+        at = f" at {r['timestamp']}" if r.get("timestamp") else ""
+        if (aid, sid) in keys and r["verdict"] == "pass":
+            out.append(f"The {aid} creative that played meets the signed creative note: {_clip(r['evidence'])}{at}.")
+    for (aid, sid), r in sorted(res.items()):
+        at = f" at {r['timestamp']}" if r.get("timestamp") else ""
+        if (aid, sid) not in keys and r["verdict"] == "fail":
+            out.append(f"{aid} is held back because what played does not meet that note: {_clip(r['evidence'])}{at}.")
+    return out[:2]
+
+
 def family_text(req, ctx, funded, elig, comps):
     fam = ctx.get("fam")
-    out = []
+    out = media_text(ctx, funded)
     b = next((c.get("bounds") for c in elig if c.get("bounds")), None)
     if fam == "F_worst_case_audit" and b:
         out.append(f"The {b['ad_id']} audit has {b['misroutes']} misroute{'s' if b['misroutes'] != 1 else ''} in {b['adjudicated']} checked checkouts with "
@@ -248,6 +273,10 @@ def family_text(req, ctx, funded, elig, comps):
                        + (f"; {', '.join(no)} {'is' if len(no) == 1 else 'are'} not eligible." if no else "."))
         return out
     pl = ctx.get("placement")
+    decisive = any(r["verdict"] in ("pass", "fail") for r in (ctx.get("media") or {}).values())
+    if pl and decisive:  # the media check looked at the creative itself; the file-name guess is not needed
+        out.append(f"The placement approval requires the {pl[0]}; keep that creative visible as shipped.")
+        return out
     if pl:
         need, best, _ = pl
         if best:
@@ -314,7 +343,7 @@ def rationale(req, ctx, funded, left, elig, comps, scopes):
         fam_lines = []
         lo = f"The other {money(left)} stays unallocated because the options can’t be split." if left > 0.005 else None
     else:
-        s.append(decision(req, funded, left))
+        s.append(decision(req, funded, left, ctx))
         lo = leftover(req, funded, left, elig, scopes)
     if lo:
         s.append(lo)
