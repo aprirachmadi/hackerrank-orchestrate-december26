@@ -93,6 +93,9 @@ The full 500-row run takes about a second, does not crash, and passes all 9 buil
    case_71 (holds all; flipped ad_200 to fail) and case_192 (holds all; expected ad_201). Idea: when every
    candidate fails, ask once with both arms side by side. code.zip and the tracked evaluation files still hold the
    no-model build; decide which output.csv to submit before rebuilding.
+   Rules on the cache: problem_statement.md encourages caching; SUBMISSION.md says code.zip must exclude caches, so
+   leave code/cache/ out of submission-stage. usage_report.md must describe the run that made the submitted CSV, so
+   the safest final step is one fresh full run (CAMPAIGN_REFRESH=1) with the final code.
 5. ~~Upgrade the evaluator, reports, README, code.zip~~ Done Dec 13 (evaluator has ad-cap, named-delivery, family
    and rationale checks; 500/500 pass). Rebuild `code.zip` after any code change (see README). Still to do by the
    user: `chat_transcript.zip` (log.txt + agent-trace.zip, after the sessions close) and the uploads.
