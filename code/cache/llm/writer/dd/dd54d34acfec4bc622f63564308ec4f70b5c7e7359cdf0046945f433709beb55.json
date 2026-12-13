@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_492",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_124",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_967"
+     }
+    }
+   ],
+   "as_of": "2026-06-18",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-21",
+   "draft_rationale_from_code": "Fund ad_124 in Massachusetts with $77 (the best net value per dollar, coastal collection return rate 4.35%). The other $78 stays unallocated because ad_124 is capped at $77 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10648.68
+     },
+     "qualifying_outcomes": 276,
+     "scope": {
+      "scope_id": "scope_966"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 943.32
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7624.68
+     },
+     "qualifying_outcomes": 204,
+     "scope": {
+      "scope_id": "scope_967"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.35
+     },
+     "spend_usd": 943.32
+    }
+   ],
+   "objective": "net_value",
+   "question": "Which additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 78
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_124 in Massachusetts with $77 and leave the remaining $78 unallocated before the 2026-06-21 deadline. Ad_124 has the best net value per dollar among eligible options, with net value of $7624.68 from 204 qualifying outcomes and a coastal collection return rate of 4.35%, which is within the 8.0% limit. The other $78 cannot be used because ad_124 is capped at $77 by its current ad limit and no other eligible option can take the rest. Ad_123 shows a higher total net value of $10648.68, but it is not funded, so that total should not be read as usable spend."
+ }
+}

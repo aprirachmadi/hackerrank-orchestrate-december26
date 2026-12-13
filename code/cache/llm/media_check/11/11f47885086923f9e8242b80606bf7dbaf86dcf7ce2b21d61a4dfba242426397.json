@@ -1,0 +1,34 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Explore what you can do on the Galaxy Z Fold8.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "frames": [
+     7.85,
+     8.35,
+     8.85,
+     9.35,
+     9.85,
+     10.35,
+     10.85,
+     11.35,
+     11.85
+    ],
+    "md5": "61dbc0ba730689a4609d10d3d586ae75",
+    "window": [
+     7800,
+     12000
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "From 00:09.3 onward, the Fold8 home screen shows a pop-up card headed \"Quick Share\" with a photo preview and Share/Receive buttons, and the \"Quick Share\" overlay caption is also on screen.",
+  "timestamp": "00:09.3",
+  "verdict": "pass"
+ }
+}

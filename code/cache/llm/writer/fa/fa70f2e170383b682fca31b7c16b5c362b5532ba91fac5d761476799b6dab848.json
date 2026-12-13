@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_59",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_101",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_340"
+     }
+    }
+   ],
+   "as_of": "2026-07-24",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-26",
+   "draft_rationale_from_code": "Fund ad_101 in Los Angeles with $135 ($46.65 projected net value from 21 orders, paid pickup cancellation rate 6.19%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 26.0
+     },
+     "projected_outcomes": 28,
+     "qualifying_outcomes": 220,
+     "scope": {
+      "scope_id": "scope_340"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 1024.2
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 46.65
+     },
+     "projected_outcomes": 21,
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_340"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.19
+     },
+     "spend_usd": 1024.2
+    }
+   ],
+   "objective": "net_value",
+   "question": "CHAGEE has one Los Angeles pickup placement and finance now cares about contribution from the whole pickup basket. Use the signed contribution terms for each ad and choose the better economic booking inside the cancellation ceiling. Count each paid featured tiramisu drink order once, after fulfillment. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_101 in Los Angeles with the full $135 budget. It projects $46.65 in net value from 21 orders, compared with $26.0 from 28 orders for ad_102. Both ads stay under the 8% paid pickup cancellation ceiling (ad_101 at 6.19%, ad_102 at 5.88%), so ad_101 is the better economic booking within that limit. Ad_102's lower cancellation rate does not make it the better choice because it earns less net value."
+ }
+}

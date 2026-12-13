@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_461",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_97",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_560"
+     }
+    }
+   ],
+   "as_of": "2026-10-18",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-22",
+   "draft_rationale_from_code": "Fund ad_97 in Colorado with $130 ($3.69 per order, seven-day uninstall rate 10%). ad_97 in Texas looks cheaper at $3.59 per order, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.69
+     },
+     "qualifying_outcomes": 210,
+     "scope": {
+      "scope_id": "scope_560"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 775.4
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.85
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_560"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 775.4
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $130 when the client is optimizing for fulfilled first app orders and caps the seven-day uninstall rate at 10%? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_97 in Colorado with the full $130. It delivers fulfilled first app orders at $3.69 each across 210 outcomes, and its seven-day uninstall rate of 10% meets the 10% cap. ad_98 has a lower uninstall rate at 8.0%, but its cost per order is $4.85 across 160 outcomes, so it is the costlier option. The Texas ad_97 looks cheaper at $3.59, but that scope is not eligible, so it does not count toward this decision."
+ }
+}

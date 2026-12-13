@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_256",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_86",
+     "allocation_usd": 60,
+     "scope": {
+      "scope_id": "scope_800"
+     }
+    },
+    {
+     "ad_variant_id": "ad_86",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_801"
+     }
+    }
+   ],
+   "as_of": "2026-11-18",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-21",
+   "draft_rationale_from_code": "Fund ad_86 in Hyderabad with $60 ($4.08 per order, first-order delivery failure rate 7.14%) and ad_86 in Pune with $35 ($7.58 per order, first-order delivery failure rate 7.41%). The other $25 stays unallocated because ad_86 is capped at $60 by its current ad limit and Pune is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_86",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.08
+     },
+     "qualifying_outcomes": 252,
+     "scope": {
+      "scope_id": "scope_800"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 1027.56
+    },
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.71
+     },
+     "qualifying_outcomes": 180,
+     "scope": {
+      "scope_id": "scope_800"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.65
+     },
+     "spend_usd": 1027.56
+    },
+    {
+     "ad_variant_id": "ad_86",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.58
+     },
+     "qualifying_outcomes": 144,
+     "scope": {
+      "scope_id": "scope_801"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 1091.88
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for first paid delivered eligible app orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 25
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_86 with $60 in Hyderabad and $35 in Pune, and leave the remaining $25 unallocated. In Hyderabad, ad_86 has the lowest cost per order at $4.08 across 252 qualifying first paid delivered eligible app orders, and its first-order delivery failure rate of 7.14% meets the 10% limit. ad_85 costs $5.71 per order in Hyderabad and fails the comparison, so it is not funded. Pune costs more at $7.58 per order but also meets the delivery limit at 7.41%, so it gets its $35 allocation. The $25 stays unallocated because ad_86 is capped at $60 by its current ad limit, Pune is capped at $35, and no other eligible option can take the rest."
+ }
+}

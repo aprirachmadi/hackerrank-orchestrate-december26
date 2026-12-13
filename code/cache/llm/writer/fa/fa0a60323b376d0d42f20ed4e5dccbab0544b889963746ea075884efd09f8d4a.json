@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_191",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_118",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_757"
+     }
+    }
+   ],
+   "as_of": "2026-07-15",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-18",
+   "draft_rationale_from_code": "Fund ad_118 in Florida with $75 ($5.89 per order, Soundgear Clips return rate 4.76%). The other $75 stays unallocated because ad_118 is capped at $75 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.2
+     },
+     "qualifying_outcomes": 231,
+     "scope": {
+      "scope_id": "scope_756"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 971.3
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.89
+     },
+     "qualifying_outcomes": 165,
+     "scope": {
+      "scope_id": "scope_757"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 971.3
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for retained Soundgear Clips orders before the next operating cutoff? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 75
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_118 in Florida with $75 and leave the other $75 unallocated. It delivers retained Soundgear Clips orders at a $5.89 cost per order, with a 4.76% return rate well under the 10% limit, and it produced 165 qualifying outcomes. The remaining $75 cannot be used for retained orders before the 2026-07-18 deadline: ad_118 is capped at $75 by its current ad limit, and no other eligible option can absorb it."
+ }
+}

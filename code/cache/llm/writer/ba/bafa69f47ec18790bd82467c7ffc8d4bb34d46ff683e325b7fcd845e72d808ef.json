@@ -1,0 +1,117 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_188",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_34",
+     "allocation_usd": 118,
+     "scope": {
+      "scope_id": "scope_1156"
+     }
+    }
+   ],
+   "as_of": "2026-05-15",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-17",
+   "draft_rationale_from_code": "Fund ad_34 in Mumbai with $118 ($4.21 per order, case return rate 7.55%). The other $32 stays unallocated because ad_34 is capped at $118 by its current ad limit, and no other eligible option can take the rest. The ad_34 creative that played meets the signed creative note: A real hand holds a single dark-red Stack case with the rear camera cutout clearly visible, and only one colourway appears. ad_33 is held back because what played does not meet that note: The served creative is an eight-slide carousel, not the single image the unit accepts, and its opening slide (01) is the multi-colourway cover the…. The latest signed placement note (ad-limit_662) says: Show a real hand holding the dark-red case and keep the visible camera cutout. Those details must survive any refresh.",
+   "media": [
+    {
+     "ad_id": "ad_33",
+     "evidence": "The served creative is an eight-slide carousel, not the single image the unit accepts, and its opening slide (01) is the multi-colourway cover the note rejects. Slide 03 does show a real hand holding the dark-red case with the camera cutout visible, but that does not cure the carousel format or the rejected cover.",
+     "requirement": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+     "scope_id": "scope_1156",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_34",
+     "evidence": "A real hand holds a single dark-red Stack case with the rear camera cutout clearly visible, and only one colourway appears.",
+     "requirement": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.",
+     "scope_id": "scope_1156",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_34",
+     "on_screen_text": [],
+     "summary": "A studio lifestyle shot of a woman in dark tailored clothing holding a burgundy leatherette phone case that matches the phone's camera layout. The muted palette makes the case's deep red colour the focal point. The image has no visible on-screen text or call to action; the only copy is the separate ad text provided.",
+     "visual_details": [
+      "Still photo, portrait orientation, cropped at the woman's chin so her face is partly out of frame",
+      "Woman wears a black blazer over a dark brown top and dark brown trousers",
+      "She holds a burgundy/oxblood phone case, facing the back of the case toward the camera, with her head tilted down to look at it",
+      "The case has a smooth textured finish and a raised lip around the camera area",
+      "Camera cutouts show three lenses in a triangular arrangement, with a fourth small lens or sensor opening visible",
+      "Four small circular recesses in a row on the lower-left of the case back, and a small logo mark near the bottom edge (too small to read)",
+      "Silver ring on her left ring finger",
+      "Brown leather watch strap with a silver watch face on her left wrist",
+      "Plain light grey background with soft, even studio lighting"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.21
+     },
+     "qualifying_outcomes": 128,
+     "scope": {
+      "scope_id": "scope_1156"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 539.52
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.21
+     },
+     "qualifying_outcomes": 128,
+     "scope": {
+      "scope_id": "scope_1156"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.55
+     },
+     "spend_usd": 539.52
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Mumbai DailyObjects team needs a recommendation for the mobile placement before trafficking. The product and caption are shared. Check the signed render and say what should stay if design creates a new still. Count only eligible Stack Leatherette orders paid, fulfilled, and kept after returns close.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 32
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_34 in Mumbai with $118 and leave the remaining $32 unallocated, because its current ad limit caps it at $118 and no other eligible option can take the rest. It delivered $4.21 per order with an eligible case return rate of 7.55%, within the 10% limit. Ad_33 is held back because its served creative is an eight-slide carousel rather than the single image the unit accepts, and its cover shows multiple colourways. If design creates a new still, keep a real hand holding the dark-red Stack case with the rear camera cutout visible and only one colourway, as the signed placement note requires, which is what ad_34 already shows."
+ }
+}

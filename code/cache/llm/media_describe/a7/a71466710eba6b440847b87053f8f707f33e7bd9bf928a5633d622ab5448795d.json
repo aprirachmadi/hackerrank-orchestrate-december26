@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "md5": "88166080fa83af69c0f038eca33c21a9"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Cut the bull$pend.",
+   "Linkedin"
+  ],
+  "summary": "A portrait-format still ad for LinkedIn showing a man in a red sweater sprawled in a sculptural green chair while working on a laptop. The white headline 'Cut the bull$pend.' and the LinkedIn logo sit over the left side of the image. The supplied ad copy and 'Learn More' CTA are not visible in the image itself.",
+  "visual_details": [
+   "Vertical (portrait) framing, roughly 9:16",
+   "Man in a red-orange knit sweater, navy trousers, and dark shoes, with one leg raised over the chair arm",
+   "Man holds an open laptop or tablet and looks at its screen with a focused expression",
+   "Wristwatch on his left wrist",
+   "Large sculptural sage-green upholstered chair with curved, rounded forms",
+   "Small round green cushion beside him",
+   "Light wooden floor, beige wall, and a window with soft daylight in the background",
+   "White headline text in a large bold sans-serif, left-aligned over the image",
+   "White LinkedIn logo with 'in' icon in the lower left, below the headline"
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_601",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_13",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_1361"
+     }
+    }
+   ],
+   "as_of": "2026-06-06",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_13 opening",
+      "ad_13 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per first fulfilled attributed app order and seven-day uninstall rate stays at or below 10% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_13",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 3.52% click rate in delivery_2348, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Dunkin’ ad_17 opens: “Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6.”",
+     "source_id": "ad_17"
+    }
+   ],
+   "decision_deadline": "2026-06-08",
+   "draft_rationale_from_code": "Fund ad_13 in Seattle with $130 ($4.58 per order, seven-day uninstall rate 6.52%). The Dunkin’ ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and…”. Next, test the opening line of copy on its own: current ad_13 opening against ad_13 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_13",
+     "on_screen_text": [
+      "STARBUCKS® REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break? We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3-6 mins or schedule",
+      "ASAP in 3-6 mins",
+      "11:10-11:15",
+      "11:15-11:20",
+      "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+      "Download the app and join"
+     ],
+     "summary": "A vertical (9:16) Starbucks Rewards video ad in three parts: a smiling woman holding a green iced drink, a person ordering on a phone outdoors, and a coffee macro with a pickup-time picker UI. It ends on a 'Download the app and join' end card with small-print terms. The on-screen copy covers ordering ahead and choosing a pickup time at participating stores. The supplied ad copy ('On a tight break?...') and 'Install Now' CTA do not appear on screen, so they are not part of the transcribed text.",
+     "visual_details": [
+      "00:00.1: Smiling woman with shoulder-length reddish hair in a dark green knit sweater, holding up a green iced drink with a clear lid and Starbucks siren logo; green nail polish; blurred warm indoor background; dark frame edges.",
+      "00:01.1: Same woman and cup shot; headline 'Coffee break? We've got you.' added in white serif type over the dark upper area.",
+      "00:02.0: Close-up of a person in a light-wash denim jacket holding a phone in one hand with green-painted nails and a key ring with keys; outdoor setting with blurred trees and sky.",
+      "00:03.0: Same phone/keys shot with headline 'Order ahead in the app' in white serif type.",
+      "00:04.0: Macro shot of a latte-style drink with brown and cream swirls, coffee grounds and dark bubbles on the surface; warm amber tones.",
+      "00:05.0: Coffee macro background with headline 'Pick the time that works for you'; white UI card with 'Pickup time' label, dark green dropdown showing clock icon and '3-6 mins or schedule', and a 'ASAP in 3-6 mins' option below.",
+      "00:05.5: Dropdown list expands showing 'ASAP in 3-6 mins' and '11:10-11:15' options.",
+      "00:06.5: Time picker wheel with '11:10-11:15' highlighted in the centre, faded options above and below ('ASAP in 3-6 mins', '11:15-11:20').",
+      "00:07.5: Coffee macro with no headline; small-print legal line appears at the bottom.",
+      "00:08.6: Coffee macro with headline 'Download the app and join' in white serif type over a darkened, blurred background.",
+      "00:09.6: Same end card as 00:08.6, with the Starbucks Rewards wordmark and legal line still visible."
+     ]
+    },
+    {
+     "ad_id": "ad_17",
+     "on_screen_text": [
+      "trying Dunkin's",
+      "$6 Meal Deal"
+     ],
+     "summary": "A casual vertical social video still of a man reviewing Dunkin's $6 Meal Deal, showing a pastry sandwich in Dunkin' packaging and an iced coffee. The only on-screen text is the overlay 'trying Dunkin's $6 Meal Deal'. The bundle details in the supplied ad copy (bacon, egg & cheese, medium coffee, six hash browns) are not visible in the image, and no CTA appears.",
+     "visual_details": [
+      "Vertical close-up still of a young man with short, textured dark hair and light stubble, wearing a blue t-shirt and a silver chain necklace with a small pendant.",
+      "He looks down at a golden, flaky pastry with white filling visible inside, held in his left hand.",
+      "The pastry is wrapped in a white paper sleeve printed with Dunkin' logos and icons, with the 'DUNKIN' wordmark partially visible.",
+      "In his right hand is a clear plastic cup of iced coffee with a Dunkin' logo in orange and white and an orange straw.",
+      "Warm beige door and building background, with a glass panel and metal handle visible on the right.",
+      "White bold serif overlay text sits centrally across his face and the straw.",
+      "Casual, handheld, first-person review style framing with no visible UI elements or call-to-action button."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.58
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_1361"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.52
+     },
+     "spend_usd": 732.72
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.72
+     },
+     "qualifying_outcomes": 128,
+     "scope": {
+      "scope_id": "scope_1361"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 732.72
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Dunkin’ to set an engagement target for the next creative test? Which client spend still makes sense for first fulfilled orders? Use delivery_2348 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line for ad_13 in the style of Dunkin’s first line, keeping the offer, CTA and audience fixed.",
+    "reason": "Dunkin’ ad_17 opens with “Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6.”, a direct bundle-led hook, but its different flight and offer make it an idea source rather than a target."
+   }
+  ],
+  "rationale": "Fund ad_13 in Seattle with $130. It delivered a $4.58 cost per first fulfilled attributed app order, against $5.72 for ad_12, and its 6.52% seven-day uninstall rate is under the 10% limit. Dunkin’ cannot set an engagement target because its ad ran a different flight and offer, so its 3.52% click rate in delivery_2348 is only an idea source. Test the opening line alone, current ad_13 opening against the peer-inspired line, and switch only if cost per order falls and uninstalls stay at or below 10% after both arms settle, with the decision due 2026-06-08."
+ }
+}

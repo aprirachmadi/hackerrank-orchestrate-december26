@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\nCTA: Request a demo",
+  "media": [
+   {
+    "file": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "md5": "5785af5d14eab3388f088b7af82b733e"
+   }
+  ],
+  "requirement": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+ },
+ "result": {
+  "evidence": "On-screen subhead reads \"Trace changes by provider and model.\", explicitly using provider and model as the tracing dimensions.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

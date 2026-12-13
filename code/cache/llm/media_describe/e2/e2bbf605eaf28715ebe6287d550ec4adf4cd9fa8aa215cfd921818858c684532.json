@@ -1,0 +1,45 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\nCTA: Request a demo",
+  "media": [
+   {
+    "file": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "md5": "5785af5d14eab3388f088b7af82b733e"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "ramp",
+   "AI spend changed. Know why.",
+   "Trace changes by provider and model.",
+   "Insights",
+   "AI token spend",
+   "Overview",
+   "Briefing",
+   "API keys",
+   "People",
+   "Total spend",
+   "$106K →",
+   "Price per million tokens",
+   "$9.51 →",
+   "Cursor",
+   "$1,090",
+   "2.46B",
+   "Output tokens"
+  ],
+  "summary": "A static 4:5 social ad for Ramp's AI token spend management feature. It uses a blurred green background, a bold headline ('AI spend changed. Know why.'), and a mock dashboard with spend and per-million-token price tiles, a Cursor spend callout, and an output-token count. The supplied ad copy and 'Request a demo' CTA do not appear in the image itself; they come from the brief.",
+  "visual_details": [
+   "Portrait 4:5 image with a blurred sage-green and olive gradient background.",
+   "Ramp logo in white at the top left.",
+   "Large white headline in the upper third, with a lighter grey subheadline below it.",
+   "Main white dashboard card in the lower half, titled 'AI token spend', with a tab row (Overview is underlined).",
+   "Two metric tiles inside the dashboard, each with a small green percentage badge (roughly ↑32% and ↑11%, hard to read at this size).",
+   "Floating white card overlapping the dashboard's top edge showing 'Cursor $1,090' with a blue progress bar.",
+   "Floating white card on the right showing '2.46B' in large type with the label 'Output tokens'.",
+   "No people or photography; the design is entirely UI mockup and typography."
+  ]
+ }
+}

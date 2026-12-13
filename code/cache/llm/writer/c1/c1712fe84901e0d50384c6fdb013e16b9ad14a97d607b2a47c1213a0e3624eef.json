@@ -1,0 +1,160 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_68",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1092"
+     }
+    }
+   ],
+   "as_of": "2026-09-27",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_92 opening",
+      "ad_92 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per retained eligible air monarch iv order and eligible air monarch iv return rate stays at or below 10% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_92",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 2.28% click rate in delivery_1977, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "New Balance ad_95 opens: “Take up to 40% off select styles.”",
+     "source_id": "ad_95"
+    }
+   ],
+   "decision_deadline": "2026-09-30",
+   "draft_rationale_from_code": "Fund ad_92 in California with $125 ($4.54 per order, Air Monarch IV return rate 6.25%). The New Balance ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Take up to 40% off select styles.”. Next, test the opening line of copy on its own: current ad_92 opening against ad_92 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_92",
+     "on_screen_text": [
+      "AIR (on the heel air unit)",
+      "Partially visible lettering near the collar/tongue that appears to read \"onarch\", not fully legible",
+      "Tiny print on the midsole side near the forefoot, not legible at this resolution"
+     ],
+     "summary": "A studio product shot of a white and navy Nike Air Monarch IV training shoe on a plain white background. The shoe is shown in side profile with a silver-and-navy Swoosh, visible heel Air unit, and navy trim. The accompanying ad copy promotes it as a trainer for days on and off the field, with a \"Shop Now\" call to action. Note that the copy and CTA are supplied with the creative, not visible in the image itself.",
+     "visual_details": [
+      "Single white low-top training shoe shown in a side profile facing left",
+      "White leather upper with navy blue trim along the collar, heel, and sole edges",
+      "Silver Swoosh logo with navy outline on the side panel",
+      "Navy stitching and accent lines on the midsole",
+      "Thick white foam midsole with a visible navy-tinted outsole edge",
+      "Visible Air unit window in the heel",
+      "Woven white laces with navy eyelets and a padded collar",
+      "Plain white studio background with a soft shadow beneath the shoe",
+      "Product-only framing with no people, models, or lifestyle setting"
+     ]
+    },
+    {
+     "ad_id": "ad_95",
+     "on_screen_text": [
+      "Up to 40% off select styles",
+      "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer.",
+      "new balance (on each of the three shopping bags)"
+     ],
+     "summary": "A minimalist New Balance holiday promotion showing three branded shopping bags (white, red, grey) on a beige backdrop under a centered serif headline offering up to 40% off select styles. The bottom fine print gives the offer window as November 19 through December 28, 2026, valid on newbalance.com and in participating stores. The image itself does not show the 'Get Directions' CTA or the 'now through December 28, 2026' wording from the supplied ad copy, so those details differ from the on-screen text.",
+     "visual_details": [
+      "New Balance stacked-N logo in black at top center",
+      "Three paper shopping bags centered on a warm beige seamless background, with soft shadows beneath them",
+      "Left bag: white with red tissue paper spilling from the top and a red 'new balance' wordmark",
+      "Center bag: larger, solid red, with white tissue paper at the top and a white 'new balance' wordmark",
+      "Right bag: grey-taupe with white tissue paper at the top and a white 'new balance' wordmark",
+      "Headline set in large black serif type, centered, with 'Up to 40% off' above 'select styles'",
+      "Small black serif fine print block centered at the bottom",
+      "Product-free, minimalist studio composition with a neutral, muted palette apart from the red accents",
+      "No people, no product shoes shown, and no 'Get Directions' button or other CTA visible in this still"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.54
+     },
+     "qualifying_outcomes": 195,
+     "scope": {
+      "scope_id": "scope_1092"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 885.82
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.19
+     },
+     "qualifying_outcomes": 143,
+     "scope": {
+      "scope_id": "scope_1092"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.35
+     },
+     "spend_usd": 885.82
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use New Balance to set an engagement target for the next creative test? Which client spend still makes sense for retained eligible Air Monarch IV orders? Use delivery_1977 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line in the style of New Balance's first line, \"Take up to 40% off select styles.\", while keeping the offer, CTA and audience fixed.",
+    "reason": "New Balance's ad_95 drew a 2.28% click rate in delivery_1977, but it ran a different flight and offer, so it is an idea source rather than a target."
+   }
+  ],
+  "rationale": "Fund ad_92 with the full $125 in California. It delivered $4.54 per retained eligible Air Monarch IV order with a 6.25% return rate, under the 10% limit, and beat ad_93 at $6.19 with a 7.35% return rate. New Balance can't set our target, because its 2.28% click rate came from a different flight and offer and isn't comparable to our retained-order goal. Next, test the peer's short, direct opening line against the current ad_92 opening, keeping offer, CTA, audience, placement and spend fixed. Switch only if cost per retained order drops and the return rate stays at or below 10% after both arms settle, with the decision due by 2026-09-30."
+ }
+}

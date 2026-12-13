@@ -1,0 +1,37 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55
+    ],
+    "md5": "70fe72a6bd1c66d5c2642c1d7a7eaf0a",
+    "window": [
+     0,
+     6059
+    ]
+   }
+  ],
+  "requirement": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+ },
+ "result": {
+  "evidence": "Presenter holds the purple board reading \"Send a free gift secretly\" in front of the physical \"Postal Service\" booth sign.",
+  "timestamp": "00:02.0",
+  "verdict": "pass"
+ }
+}

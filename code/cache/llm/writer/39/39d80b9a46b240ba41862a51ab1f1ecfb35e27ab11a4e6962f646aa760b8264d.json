@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_386",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_107",
+     "allocation_usd": 80,
+     "scope": {
+      "scope_id": "scope_1419"
+     }
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "allocation_usd": 60,
+     "scope": {
+      "scope_id": "scope_1420"
+     }
+    }
+   ],
+   "as_of": "2026-10-21",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_107",
+      "ad_107 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed assigned test-mode checkout and live mode misrouting rate stays at or below 2% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “should test mode be shown before the first payment interaction?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_107",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (should test mode be shown before the first payment interaction) and keep the rest of ad_107 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "should test mode be shown before the first payment interaction?",
+     "source_id": "ad_107"
+    }
+   ],
+   "decision_deadline": "2026-10-24",
+   "draft_rationale_from_code": "Fund ad_107 in US Eastern with $80 ($3.47 per checkout, live-mode misrouting rate 0%) and ad_108 in US Pacific with $60 ($4.57 per checkout, live-mode misrouting rate 0%). The draft test (“should test mode be shown before the first payment interaction?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_107 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.47
+     },
+     "qualifying_outcomes": 125,
+     "scope": {
+      "scope_id": "scope_1419"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 434.05
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.57
+     },
+     "qualifying_outcomes": 95,
+     "scope": {
+      "scope_id": "scope_1420"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 434.05
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $140 left. How many dollars can go into next week’s budget to support first completed assigned test-mode checkouts, and how would you test the second variant later? The shared cap covers ad_107 and ad_108 together. The shared cap published and effective on 2026-10-14 was $148. The shared cap published and effective on 2026-10-20 is $140. The draft creative question is ‘should test mode be shown before the first payment interaction?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the element the draft question asks about by showing test mode before the first payment interaction in ad_107, and keep the rest of ad_107 fixed.",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Keep the full $140 allocation: $80 to ad_107 in US Eastern and $60 to ad_108 in US Pacific, leaving $0 unallocated, so no more than $140 can go into next week's budget under the shared cap. Ad_107 has the lower cost per first completed test-mode checkout at $3.47 versus $4.57 for ad_108, and both ads show 0% live-mode misrouting, under the 2% limit. The earlier $148 cap from October 14 is superseded by the $140 cap effective October 20, so it should not be used. Once the draft test is approved, run two arms on ad_107 that change only whether test mode is shown before the first payment interaction, and switch only if cost per first completed test-mode checkout falls while misrouting stays at or below 2%."
+ }
+}

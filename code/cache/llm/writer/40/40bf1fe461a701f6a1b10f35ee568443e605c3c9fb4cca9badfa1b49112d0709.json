@@ -1,0 +1,172 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_397",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_209",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1277"
+     }
+    }
+   ],
+   "as_of": "2026-05-07",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_397",
+     "finding": "Arm_01 (ad_208) spent $791.44 for 101 qualifying outcomes ($7.84 each); 24 of 368 = 6.52%, which meets the 10% limit. Arm_02 (ad_209) spent $791.44 for 75 qualifying outcomes ($10.55 each); 32 of 432 = 7.41%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:02.2–00:03.1 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained order with featured Creme Bar and featured bar substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_209",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:02.2–00:03.1 moment.",
+     "reason": "That segment drew 82 CTA clicks from 9724 playbacks (0.84 per 100) versus 0.39 in the current opening.",
+     "reference": "00:02.2–00:03.1",
+     "source_id": "video-segment_614"
+    }
+   ],
+   "decision_deadline": "2026-05-11",
+   "draft_rationale_from_code": "Fund ad_209 in the Northeast with $160 ($10.55 per order, featured bar substitution rate 7.41%). The ad_209 creative that played meets the signed creative note: The wrapper at 00:00.1 is clearly legible and reads \"HERSHEY'S Salted Caramel Creme\" with \"milk chocolate with salted caramel creme filling\" beneath… at 00:00.1. ad_208 is held back because what played does not meet that note: In the opening second the wrapper shows only the HERSHEY'S logo and a caramel-toned design; the flavor line is not legible at 00:00.1 or 00:00.6. The… at 00:00.6. The completed test ($7.84 versus $10.55 per order) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_208",
+     "evidence": "In the opening second the wrapper shows only the HERSHEY'S logo and a caramel-toned design; the flavor line is not legible at 00:00.1 or 00:00.6. The flavor text first becomes readable around 00:01.1, after the opening second.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1277",
+     "timestamp": "00:00.6",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_209",
+     "evidence": "The wrapper at 00:00.1 is clearly legible and reads \"HERSHEY'S Salted Caramel Creme\" with \"milk chocolate with salted caramel creme filling\" beneath it.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The flavor-first retailer placement requires a legible Salted Caramel Creme wrapper in the opening second. A lifestyle shot with an uncertain flavor label is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1277",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_209",
+     "on_screen_text": [
+      "00:00.1–00:01.1: HERSHEY'S Salted Caramel Creme; small print reads \"milk chocolate with salted caramel creme filling\"; \"KING SIZE\" on the wrapper edge",
+      "00:01.6–00:02.5: HERSHEY'S Affogato; small print reads \"milk chocolate with espresso flavored caramel and vanilla creme filling\"; \"KING SIZE\" on the wrapper",
+      "00:04.5–00:05.5: \"NEW\" / \"HERSHEY'S\" / \"Creme Bars\" title overlay"
+     ],
+     "summary": "A vertical short-form ad for HERSHEY'S Creme Bars. It opens with close-up product shots of the Salted Caramel Creme and Affogato King Size bars held by manicured hands against blurred backgrounds. It then cuts to a group of women dancing in a subway car, and from about 00:04.5 a \"NEW HERSHEY'S Creme Bars\" title appears over the dance footage. Ad copy supplied with the brief (not visible in the sampled frames): \"Check which featured HERSHEY'S Creme Bars are available at a participating retailer.\" CTA: \"Shop Now.\" Frames sampled only through 00:05.5, so any later text or end card is not captured. Wrapper small print is only partly legible and is transcribed as read.",
+     "visual_details": [
+      "00:00.1–00:01.1: A hand with long nails (pale pink with black tips) holds a Salted Caramel Creme King Size bar, gold/cream wrapper with brown caramel-coloured ends, against a blurred grey-blue background",
+      "00:01.6–00:02.5: A hand with long pale lavender/white nails holds an Affogato King Size bar in a cream wrapper with purple ends and a coffee-cup illustration; motion blur and a purple-tinted background",
+      "00:03.0–00:04.0: Four women dance inside a subway car with metal poles and fluorescent ceiling lights; outfits include a black top and skirt, a teal blouse with light trousers, a red dress, and a white top with a studded black belt",
+      "00:04.5: A blonde woman in a yellow crop top and black skirt walks through the car while a woman in a black blazer and pink top stands behind her",
+      "00:05.0: The blonde woman in a yellow crop top gestures with her arms; a woman in a black top and skirt makes a hand gesture",
+      "00:05.5: Three women dance mid-motion in the subway car, with blur effects and the title text centred over them",
+      "Overall: fast cuts, motion blur, a cool-toned grade with warm product accents, vertical 9:16 framing, and a bold white sans-serif title with a script subtitle"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_208",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.84
+     },
+     "qualifying_outcomes": 101,
+     "scope": {
+      "scope_id": "scope_1277"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.52
+     },
+     "spend_usd": 791.44
+    },
+    {
+     "ad_variant_id": "ad_209",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.55
+     },
+     "qualifying_outcomes": 75,
+     "scope": {
+      "scope_id": "scope_1277"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 791.44
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_209 video with the 00:02.2–00:03.1 moment (video-segment_614).",
+    "reason": "That segment drew 82 CTA clicks from 9724 playbacks (0.84 per 100) versus 0.39 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_209 in the Northeast with the full $160 and hold ad_208 back. ad_208 had the lower cost per order ($7.84 versus $10.55), but its flavor wrapper is not legible in the opening second (00:00.6), which fails the signed placement requirement, while ad_209 shows a legible Salted Caramel Creme wrapper at 00:00.1. Both arms met the 10% featured bar substitution limit (6.52% and 7.41%), and the finished test changed only the media asset. Next, test the 00:02.2–00:03.1 moment as the opening of ad_209 against the current opening, keeping audience, copy, CTA, offer and placement fixed; switch only if cost per order falls and substitution stays at or below 10% by 2026-05-11."
+ }
+}

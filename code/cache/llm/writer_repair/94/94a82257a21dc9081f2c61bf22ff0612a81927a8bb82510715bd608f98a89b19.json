@@ -1,0 +1,171 @@
+{
+ "kind": "writer_repair",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_131",
+  "draft": {
+   "creative": [
+    {
+     "proposed_change": "Test a short, direct opening line in the style of the Best Buy ad_10 first line, with the offer, CTA and audience held fixed.",
+     "reason": "The Best Buy ad_10 drew a 4.50% click rate in the 2024 delivery extract, but it ran a different flight and offer, so it is an idea source, not a target."
+    }
+   ],
+   "rationale": "Keep the full $125 on ad_09 in Twin Cities, since it has 200 confirmed units and a 2.7% late gift fulfillment rate, under the 6% limit. Do not use the Best Buy ad_10 click rate of 4.50% as an engagement target, because it came from a different flight and offer. Borrow only its short, direct opening line and test it against the current ad_09 opening, with the offer, CTA, audience and spend held fixed. Switch only if cost per net fulfilled featured Apple unit falls and late gift fulfillment stays at or below 6% after both arms settle, before the 2026-12-23 deadline."
+  },
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_09",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1125"
+     }
+    }
+   ],
+   "as_of": "2026-12-20",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_09 opening",
+      "ad_09 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per net fulfilled featured apple unit and late gift fulfillment rate stays at or below 6% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_09",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 4.50% click rate in delivery_2024, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Best Buy ad_10 opens: “When you give a Garmin, they get new ways to track their health and wellness.”",
+     "source_id": "ad_10"
+    }
+   ],
+   "decision_deadline": "2026-12-23",
+   "draft_rationale_from_code": "Fund ad_09 in Twin Cities with $125 (200 confirmed units so far, late gift fulfillment rate 2.7%). The Best Buy ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “When you give a Garmin, they get new ways to track their health and wellness.”. Next, test the opening line of copy on its own: current ad_09 opening against ad_09 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_09",
+     "on_screen_text": [
+      "New",
+      "The most accurate heart rate sensing in a wearable.",
+      "WATCH SERIES 12",
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug, 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+     ],
+     "summary": "A minimalist product ad for the Apple Watch Series 12 on a plain light grey background. It features a 'New' tag, the headline 'The most accurate heart rate sensing in a wearable,' and two watches with dark bronze mesh bands, one showing a heart-rate reading of 62 and the other showing the green sensor light. The bottom fine print covers device compatibility and a heart-rate accuracy study. The Target Circle Card offer and 'Shop Now' CTA you supplied do not appear in the image, so they are presumably in the surrounding placement rather than in this creative.",
+     "visual_details": [
+      "Red rectangular 'New' tag centred at the top edge of a light grey background",
+      "Bold black headline in three centred lines above the product",
+      "Two Apple Watch Series 12 units shown at an angle with dark brown/bronze mesh milanese loop bands",
+      "Front watch face displays a red heart-rate complication showing '62' with a small label and a red ECG-style waveform",
+      "Rear watch shows the green optical heart-sensor light on the case back",
+      "Apple logo followed by 'WATCH SERIES 12' wordmark centred below the product",
+      "Small grey legal footnote text centred at the bottom",
+      "Minimal layout: plain grey backdrop, no people, no lifestyle setting, no Target branding or 'Shop Now' button visible in the image"
+     ]
+    },
+    {
+     "ad_id": "ad_10",
+     "on_screen_text": [
+      "Save $250",
+      "FÉNIX",
+      "10",
+      "10",
+      "AUG",
+      "SEC 38",
+      "S M T W T F S"
+     ],
+     "summary": "A square holiday promotional ad for the Garmin fēnix 8 smartwatch on a blue background with a yellow price tag and ornaments. The headline 'Save $250' is the main offer. The supplied ad copy ('When you give a Garmin, they get new ways to track their health and wellness...') and the 'Shop Now' CTA are not visible in the image itself.",
+     "visual_details": [
+      "Solid royal blue background with a faint white line-art pattern of holiday and gift icons",
+      "Large white bold sans-serif headline 'Save $250' in the upper left",
+      "Yellow price-tag shape with a circular punch hole, placed behind the watch and angled slightly",
+      "Two glossy yellow paper-style ornaments hanging from thin cords in the upper right corner",
+      "Garmin fēnix 8 smartwatch shown at a three-quarter angle, with a dark gray/black metal bezel and a black-and-gray two-tone silicone strap",
+      "Watch face displays a colorful digital time of 10:10 in white and red, a red-to-orange arc gauge at the top, small activity and metric widgets, a date row, and a seconds dial",
+      "Product is the clear focal point, centered on the tag, with the whole composition in a square format"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 200
+     },
+     "qualifying_outcomes": 200,
+     "scope": {
+      "scope_id": "scope_1125"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.7
+     },
+     "spend_usd": 815.2
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 160
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_1125"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.0
+     },
+     "spend_usd": 815.2
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Can we use Best Buy to set an engagement target for the next creative test? Which client spend still makes sense for net fulfilled featured Apple units? Use delivery_2024 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line in the style of the Best Buy ad_10 first line, keeping the offer, CTA and audience fixed.",
+    "reason": "The Best Buy ad_10 opens with \"When you give a Garmin, they get new ways to track their health and wellness,\" and drew a 4.50% click rate, but it ran a different flight and offer, so it is an idea source, not a target."
+   }
+  ],
+  "rationale": "Fund ad_09 in Twin Cities with the full $125, since it has 200 confirmed units and a 2.7% late gift fulfillment rate, under the 6% limit. Do not use the Best Buy ad_10 click rate of 4.50% as a target, because it ran a different flight and offer. Borrow only its short, direct opening line and test it against the current ad_09 opening, with the offer, CTA, audience, placement and spend held fixed. Switch only if cost per net fulfilled featured Apple unit falls and late gift fulfillment stays at or below 6% after both arms settle, before 2026-12-23."
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_331",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_85",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1243"
+     }
+    }
+   ],
+   "as_of": "2026-11-21",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_85 opening",
+      "ad_85 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per first paid delivered eligible app order and first-order delivery failure rate stays at or below 10% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_85",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 2.66% click rate in delivery_2187, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Meesho ad_91 opens: “Another reason to try Meesho?”",
+     "source_id": "ad_91"
+    }
+   ],
+   "decision_deadline": "2026-11-24",
+   "draft_rationale_from_code": "Fund ad_85 in Hyderabad with $120 ($5.30 per order, first-order delivery failure rate 6.25%). The Meesho ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Another reason to try Meesho?”. Next, test the opening line of copy on its own: current ad_85 opening against ad_85 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_85",
+     "on_screen_text": [
+      "NIKE (small white logo on the left chest of the polo)"
+     ],
+     "summary": "A studio product photo of a man wearing a black Nike polo shirt with a small white logo on the chest, shown against a plain white background. The image itself contains no promotional text. The supplied ad copy about a first-order offer on Flipkart and the 'Shop Now' CTA are not visible in the image.",
+     "visual_details": [
+      "Model with short, dark twisted or curly hair, looking off to the side of the frame",
+      "Black short-sleeve polo shirt with a collar and a two-button placket",
+      "Small white Nike swoosh logo with 'NIKE' wordmark on the left chest",
+      "Black pants with a faint grid or windowpane pattern",
+      "One hand tucked into a pants pocket, the other arm relaxed at his side",
+      "Plain white seamless studio background with soft, even lighting",
+      "Three-quarter body framing, centered composition, product-focused styling"
+     ]
+    },
+    {
+     "ad_id": "ad_91",
+     "on_screen_text": [
+      "s-10022669"
+     ],
+     "summary": "A product image of a red-and-cream traditional children's outfit (embroidered red blouse, cream skirt with gold hem border, and matching gold-bordered dupatta) shown against a white background. The image contains only the product code 's-10022669'; the offer copy (up to 35% off first order, free delivery, cash on delivery, easy returns) and the 'Shop Now' CTA are supplied separately as ad copy and are not visible within the image.",
+     "visual_details": [
+      "Product photo of a girl's two-piece traditional outfit on a plain white background, arranged as a flat-lay with no person or model visible",
+      "Red short-sleeved blouse with a scoop neckline and a gold embroidered floral appliqué with beaded detail at the chest",
+      "Cream/off-white flared skirt with a wide gold-toned border at the hem and a thin red stripe above it",
+      "Red tassels with gold cord tie at the skirt's waistband",
+      "Cream dupatta/chunni with a gold border, folded and placed at the top left of the image",
+      "Small watermark-style product code 's-10022669' in the bottom-left corner",
+      "No Meesho logo, price, discount text, or UI elements are visible in the image itself"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.3
+     },
+     "qualifying_outcomes": 147,
+     "scope": {
+      "scope_id": "scope_1243"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 778.61
+    },
+    {
+     "ad_variant_id": "ad_86",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.54
+     },
+     "qualifying_outcomes": 119,
+     "scope": {
+      "scope_id": "scope_1243"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.9
+     },
+     "spend_usd": 778.61
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Meesho to set an engagement target for the next creative test? Which client spend still makes sense for first paid delivered eligible app orders? Use delivery_2187 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_85 opening line as a short, direct line in the style of the Meesho ad_91 first line, keeping the offer, CTA and audience fixed.",
+    "reason": "The Meesho ad drew a 2.66% click rate in delivery_2187, but it ran a different flight and offer, so it is an idea source rather than a target."
+   }
+  ],
+  "rationale": "Fund ad_85 in Hyderabad with the full $120: it delivered $5.30 per first paid delivered eligible app order versus $6.54 for ad_86, and first-order delivery failure is 6.25%, within the 10% limit. Meesho's 2.66% click rate in delivery_2187 cannot set an engagement target because its ad ran a different flight and offer, so use it only as an idea source. Borrow the short, direct opening line from Meesho ad_91, “Another reason to try Meesho?”, and test it against the current ad_85 opening with offer, CTA, audience, placement and spend held fixed. Switch only if cost per order drops and delivery failure stays at or below 10% when both arms settle, with a decision by 2026-11-24."
+ }
+}

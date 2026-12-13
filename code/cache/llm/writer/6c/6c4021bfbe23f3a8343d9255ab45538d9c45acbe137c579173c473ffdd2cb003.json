@@ -1,0 +1,120 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_242",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_97",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_1188"
+     }
+    }
+   ],
+   "as_of": "2026-10-16",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-20",
+   "draft_rationale_from_code": "Fund ad_97 in Colorado with $130 ($4.27 per order, seven-day uninstall rate 7.41%). The ad_97 creative that played meets the signed creative note: The ad copy's early-access drop wording and the file name app-early-access both match the named package, and the PUMA lifestyle visual is consistent… at 00:00. The placement approval requires the early-access drop wording and visual; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_97",
+     "evidence": "The ad copy's early-access drop wording and the file name app-early-access both match the named package, and the PUMA lifestyle visual is consistent with it.",
+     "requirement": "early-access drop wording and visual",
+     "scope_id": "scope_1188",
+     "timestamp": "00:00",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_98",
+     "evidence": "The file name and app-install theme match a drops campaign, but neither the ad copy nor the still shows early-access drop wording or a clear drop visual.",
+     "requirement": "early-access drop wording and visual",
+     "scope_id": "scope_1188",
+     "timestamp": "N/A (still image)",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_97",
+     "on_screen_text": [
+      "PUMA (logo, top left)",
+      "Looking for early-access drops? Check what's available in the PUMA app before placing your first order.",
+      "Install Now"
+     ],
+     "summary": "Lifestyle product ad for PUMA promoting early access to drops in the PUMA app. The image shows two models in retro-styled, colour-coordinated red, orange and navy outfits with red PUMA sneakers, set against a warm vintage room with a boombox, fan, and posters. The copy directs viewers to check availability in the app before a first order, with an 'Install Now' call to action.",
+     "visual_details": [
+      "White PUMA cat logo in the top-left corner",
+      "Woman standing at left in a long red-orange pleated skirt, black cropped top, and red-and-black striped jacket, with red sneakers",
+      "Man seated on a red speaker cabinet at right in a navy patterned track jacket with orange side stripes, matching navy track pants with orange stripe, navy cap, and red sneakers",
+      "Silver vintage boombox on a rustic wooden bench at left",
+      "Vintage teal-and-cream electric fan on a metal rolling cart with shelves at right",
+      "Framed posters and prints on the ochre wall in the background",
+      "Warm beige and ochre palette with a green painted shape along the left edge",
+      "Wide, full-body framing with subjects centred in a studio-like set"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.27
+     },
+     "qualifying_outcomes": 133,
+     "scope": {
+      "scope_id": "scope_1188"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 567.63
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.27
+     },
+     "qualifying_outcomes": 133,
+     "scope": {
+      "scope_id": "scope_1188"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.02
+     },
+     "spend_usd": 567.63
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Does moving the first-order cue earlier reduce low-intent installs? Placement approval requires the shipped creative to use early-access drop wording and visual. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_97 in Colorado with the full $130 and keep its PUMA early-access drops copy and lifestyle visual visible as shipped, including the Install Now button. It is the only ad that passes placement review, with a $4.27 cost per order and a 7.41% seven-day uninstall rate, under the 10% limit. Avoid ad_98: it matches the $4.27 cost per order, but its creative shows no clear early-access drop wording or visual, so it fails approval. The data cannot answer whether an earlier first-order cue cuts low-intent installs, since no comparison was run, and no test is proposed."
+ }
+}

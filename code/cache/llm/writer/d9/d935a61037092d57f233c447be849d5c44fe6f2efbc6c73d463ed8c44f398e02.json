@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_36",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_09",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1379"
+     }
+    }
+   ],
+   "as_of": "2026-12-16",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-19",
+   "draft_rationale_from_code": "Fund ad_09 in Twin Cities with $125 (the best net value per dollar, late gift fulfillment rate 3.61%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4819.36
+     },
+     "qualifying_outcomes": 280,
+     "scope": {
+      "scope_id": "scope_1379"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.61
+     },
+     "spend_usd": 1340.64
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4259.36
+     },
+     "qualifying_outcomes": 224,
+     "scope": {
+      "scope_id": "scope_1379"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.85
+     },
+     "spend_usd": 1340.64
+    }
+   ],
+   "objective": "net_value",
+   "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_09 in Twin Cities with the full $125 block for Target. Its 280 qualifying units at $22 each in signed contribution outweigh ad_11's 224 units at $25, so ad_09 leads on total contribution, which is what you asked us to maximize. The trap is the per-unit rate: ad_11 looks stronger per unit but delivers fewer units, and its net value is lower at $4259.36 versus $4819.36 for ad_09. Both ads stay within the 6% late gift fulfillment limit (3.61% for ad_09, 3.85% for ad_11), so service does not decide it."
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_409",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_212",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1281"
+     }
+    }
+   ],
+   "as_of": "2026-01-29",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_409",
+     "finding": "Arm_01 (ad_213) spent $689.43 for 49 qualifying outcomes ($14.07 each); 42 of 476 = 8.82%, which meets the 12% limit. Arm_02 (ad_212) spent $689.43 for 36 qualifying outcomes ($19.15 each); 35 of 357 = 9.8%, which meets the 12% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_212 copy",
+      "ad_212 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per confirmed eligible kit request and kit eligibility rejection rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_212",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+     "source_id": "ad_212"
+    }
+   ],
+   "decision_deadline": "2026-02-01",
+   "draft_rationale_from_code": "Fund ad_212 in New York City with $120 ($19.15 per kit request, kit eligibility rejection rate 9.8%). The ad_212 creative that played meets the signed creative note: The still shows a white dresser tilted forward on the left with its top three drawers pulled open and filled with items, as the note requires. ad_213 is held back because what played does not meet that note: The served still shows an upright white dresser with closed drawers beside a child playing, and no tilted dresser or open drawers are visible. The completed test ($14.07 versus $19.15 per kit request) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_212",
+     "evidence": "The still shows a white dresser tilted forward on the left with its top three drawers pulled open and filled with items, as the note requires.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1281",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_213",
+     "evidence": "The served still shows an upright white dresser with closed drawers beside a child playing, and no tilted dresser or open drawers are visible.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1281",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_212",
+     "on_screen_text": [
+      "No text is visible in the image itself. The ad copy and CTA were supplied separately: \"Check your dresser model before you request IKEA's free wall-anchoring kit.\" / \"Learn More\""
+     ],
+     "summary": "A vertical studio image of a white dresser tipping forward with its drawers open and household items on top, with a woman in a red cardigan gesturing toward it. It illustrates the tip-over risk that the ad copy addresses, which asks viewers to check their dresser model before requesting IKEA's free wall-anchoring kit, with a \"Learn More\" CTA. The image contains no text of its own.",
+     "visual_details": [
+      "Vertical portrait framing (about 338x600), full-body shot of a woman standing at right",
+      "Plain light-gray seamless studio backdrop with soft floor shadow",
+      "White dresser with four drawers pulled out at varying lengths, shown tilted forward as if tipping",
+      "Drawer interiors show folded clothing, a pink knit item, and striped fabric",
+      "On top of the dresser: a white table lamp, a round green object, a dried branch or plant sprig, a small framed photo, and a brown plush teddy bear sitting on the upper drawer",
+      "Woman with short gray hair, red cardigan, blue-and-pink floral blouse, maroon trousers, and dark shoes",
+      "Her left hand rests on the dresser edge while her right hand is raised with fingers extended, gesturing toward the dresser",
+      "No logos, product packaging, or UI elements are visible"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_213",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 14.07
+     },
+     "qualifying_outcomes": 49,
+     "scope": {
+      "scope_id": "scope_1281"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.82
+     },
+     "spend_usd": 689.43
+    },
+    {
+     "ad_variant_id": "ad_212",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 19.15
+     },
+     "qualifying_outcomes": 36,
+     "scope": {
+      "scope_id": "scope_1281"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.8
+     },
+     "spend_usd": 689.43
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\" in ad_212 so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change in the follow-up test."
+   }
+  ],
+  "rationale": "Fund ad_212 in New York City with the full $120 today, since its delivered still shows a white dresser tipped forward with its top three drawers pulled open, meeting the signed trafficking note. ad_213 had a lower cost per kit request ($14.07 versus $19.15), but its served image shows an upright dresser with closed drawers, so it stays off. The completed test changed only the media asset, and both arms met the 12% kit eligibility rejection rate limit. Next, test one rewritten ad_212 copy line that names the qualifying step, switching only if cost per confirmed eligible kit request drops and the rejection rate stays at or below 12%, decided before 2026-02-01."
+ }
+}

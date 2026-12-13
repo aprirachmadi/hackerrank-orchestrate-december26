@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_515",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_72",
+     "allocation_usd": 85,
+     "scope": {
+      "scope_id": "scope_1437"
+     }
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_1438"
+     }
+    }
+   ],
+   "as_of": "2026-05-19",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_72",
+      "ad_72 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per verified eligible in-store purchase and invalid campaign code rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “would showing the correct parlour name first reduce location errors?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_72",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (would showing the correct parlour name first reduce location errors) and keep the rest of ad_72 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "would showing the correct parlour name first reduce location errors?",
+     "source_id": "ad_72"
+    }
+   ],
+   "decision_deadline": "2026-05-21",
+   "draft_rationale_from_code": "Fund ad_72 in Parbhani with $85 ($5.11 per purchase, invalid campaign code rate 8%) and ad_71 in Nashik with $65 ($6.65 per purchase, invalid campaign code rate 9.09%). The draft test (“would showing the correct parlour name first reduce location errors?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_72 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_72",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.11
+     },
+     "qualifying_outcomes": 104,
+     "scope": {
+      "scope_id": "scope_1437"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 531.88
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.65
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_1438"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 531.88
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $150 left. How many dollars can go into next week’s budget to support receipt-verified eligible in-store purchases, and how would you test the second variant later? The shared cap covers ad_72 and ad_71 together. The shared cap published and effective on 2026-05-12 was $158. The shared cap published and effective on 2026-05-18 is $150. The draft creative question is ‘would showing the correct parlour name first reduce location errors?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test showing the correct parlour name first in ad_72, changing only that element and keeping the rest of ad_72 fixed.",
+    "reason": "It answers the draft question directly, \"would showing the correct parlour name first reduce location errors?\", and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_72 in Parbhani with $85 and ad_71 in Nashik with $65, using the full $150 left under the shared cap of $150 published on 2026-05-18, which replaces the earlier $158 cap. Ad_72 is the stronger buy at $5.11 per verified purchase against $6.65 for ad_71, and both keep the invalid campaign code rate at or below 10%. The parlour-name test is awaiting approval, so it does not change today's spend; once approved, run two arms on ad_72 that differ only in showing the correct parlour name first, and switch only if cost per verified eligible in-store purchase falls while the invalid campaign code rate stays at or below 10%."
+ }
+}

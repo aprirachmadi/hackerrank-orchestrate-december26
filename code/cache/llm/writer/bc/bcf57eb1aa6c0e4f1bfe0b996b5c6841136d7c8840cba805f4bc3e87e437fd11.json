@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_534",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_131",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1331"
+     }
+    }
+   ],
+   "as_of": "2026-08-29",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-01",
+   "draft_rationale_from_code": "Fund ad_131 in Texas with $120 ($7.54 per published campaign, first sandbox publish failure rate 8.33%). delivery_2308 ran in a Texas scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.54
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_1331"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 678.9
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.7
+     },
+     "qualifying_outcomes": 70,
+     "scope": {
+      "scope_id": "scope_1331"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 678.9
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first sandbox campaigns published? Use delivery_2308 as the reference extract for this review. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_131 in Texas with the full $120 budget. It has the lower cost per outcome at $7.54 across 90 qualifying outcomes, versus $9.70 for ad_132 in the same region, and its first sandbox publish failure rate of 8.33% meets the 10% limit. The stronger-looking past campaign, delivery_2308, ran in a Texas scope that is not eligible for this buy, so it is context only and not a usable benchmark for this client. No test is proposed in this review, and the decision is due by 2026-09-01."
+ }
+}

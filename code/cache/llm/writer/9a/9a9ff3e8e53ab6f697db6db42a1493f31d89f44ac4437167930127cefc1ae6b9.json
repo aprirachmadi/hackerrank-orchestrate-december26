@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_600",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_63",
+     "allocation_usd": 50,
+     "scope": {
+      "scope_id": "scope_1445"
+     }
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "allocation_usd": 80,
+     "scope": {
+      "scope_id": "scope_1446"
+     }
+    }
+   ],
+   "as_of": "2026-09-15",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_63",
+      "ad_63 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per eligible attributed first app open and install eligibility rejection rate stays at or below 5% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “would explaining the first session more plainly improve verified opens?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_63",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (would explaining the first session more plainly improve verified opens) and keep the rest of ad_63 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "would explaining the first session more plainly improve verified opens?",
+     "source_id": "ad_63"
+    }
+   ],
+   "decision_deadline": "2026-09-17",
+   "draft_rationale_from_code": "Fund ad_63 in designated area A with $50 ($3.03 per app open, install eligibility rejection rate 2.8%) and ad_64 in designated area B with $80 ($4.20 per app open, install eligibility rejection rate 2.65%). The other $10 stays unallocated because ad_63 is capped at $50 by its current ad limit and ad_64 is capped at $80 by its current ad limit, and no other eligible option can take the rest. The draft test (“would explaining the first session more plainly improve verified opens?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_63 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.03
+     },
+     "qualifying_outcomes": 325,
+     "scope": {
+      "scope_id": "scope_1445"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.8
+     },
+     "spend_usd": 983.58
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.2
+     },
+     "qualifying_outcomes": 234,
+     "scope": {
+      "scope_id": "scope_1446"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.65
+     },
+     "spend_usd": 983.58
+    },
+    {
+     "ad_variant_id": "ad_164",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.29
+     },
+     "qualifying_outcomes": 429,
+     "scope": {
+      "scope_id": "scope_1445"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": false,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.57
+     },
+     "spend_usd": 983.58
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $140 across the two approved markets for eligible attributed first app opens? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would explaining the first session more plainly improve verified opens?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 10
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test one change on ad_63: explain the first session more plainly, keeping everything else fixed, to answer “would explaining the first session more plainly improve verified opens?”",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_63 in area A with $50 and ad_64 in area B with $80, leaving $10 unallocated because no other eligible option can take it. Both funded ads are the best eligible choices: ad_63 delivers eligible attributed first app opens at $3.03 each and ad_64 at $4.20, with install eligibility rejection rates of 2.8% and 2.65%, both under the 5% limit. The cheaper ad_164 at $2.29 is excluded because its 9.57% rejection rate breaks the limit. The creative question should not change today's spend since it is still awaiting approval; once approved, run a two-arm test on ad_63 that changes only the first-session explanation, and switch only if cost per eligible first app open falls while rejection stays at or below 5%."
+ }
+}

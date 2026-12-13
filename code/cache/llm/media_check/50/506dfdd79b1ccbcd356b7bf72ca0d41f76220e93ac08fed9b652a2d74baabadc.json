@@ -1,0 +1,45 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55
+    ],
+    "md5": "4a104c2c889355e26620e2e70e449745",
+    "window": [
+     0,
+     10005
+    ]
+   }
+  ],
+  "requirement": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+ },
+ "result": {
+  "evidence": "Every played frame shows only the animated purple Secret Santa card with an illustrated Santa and 'Send a free gift secretly to someone special.' There is no physical Postal Service sign and no presenter or physical purple gift message board, which the note requires.",
+  "timestamp": "00:00.1-00:09.6",
+  "verdict": "fail"
+ }
+}

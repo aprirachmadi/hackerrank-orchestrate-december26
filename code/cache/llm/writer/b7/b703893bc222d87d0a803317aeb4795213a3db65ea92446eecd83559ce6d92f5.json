@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_118",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_38",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_376"
+     }
+    }
+   ],
+   "as_of": "2026-11-04",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-08",
+   "draft_rationale_from_code": "Fund ad_38 in California with $77 ($10.39 per trade-in estimate, invalid estimate rate 5.49%). The other $78 stays unallocated because ad_38 is capped at $77 by its current ad limit, and no other eligible option can take the rest. ad_37 in California can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_37",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_376"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.19
+     },
+     "spend_usd": 103.95
+    },
+    {
+     "ad_variant_id": "ad_38",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.39
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_376"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.49
+     },
+     "spend_usd": 103.95
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $155 today? The client needs first completed eligible trade-in estimates and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count the first completed trade-in estimate for a supported device and condition.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 78
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_38 in California with $77 today and leave the other $78 unallocated, so we cannot commit the full $155 yet. ad_38 has 10 confirmed completed trade-in estimates at $10.39 each, with an invalid estimate rate of 5.49%, under the 8% limit. ad_37 cannot be funded yet because its cost per outcome is still pending and it has no confirmed outcomes, short of the 8 required before funding an unproven option. The $78 remainder stays unallocated because ad_38 is capped at $77 by its current ad limit and no other eligible option can take it; we will revisit ad_37 before the 2026-11-08 deadline once its results confirm."
+ }
+}

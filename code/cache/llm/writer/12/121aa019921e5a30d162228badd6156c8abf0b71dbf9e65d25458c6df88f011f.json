@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_621",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_85",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_648"
+     }
+    }
+   ],
+   "as_of": "2026-11-17",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-20",
+   "draft_rationale_from_code": "Fund ad_85 in Hyderabad with $120 ($4.46 per order, first-order delivery failure rate 7.08%). ad_85 has 22 confirmed orders, above the 11 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.46
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_648"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.08
+     },
+     "spend_usd": 98.05
+    },
+    {
+     "ad_variant_id": "ad_86",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.54
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_648"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.22
+     },
+     "spend_usd": 98.05
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $120 today? The client needs first paid delivered eligible app orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the full $120 today to ad_85 in Hyderabad. It has the lower cost per order at $4.46 across 22 confirmed orders, clearing the 11-order minimum, and its first-order delivery failure rate of 7.08% is within the 10% limit. The trap avoided is ad_86, which also meets the delivery limit at 8.22% but costs $7.54 per order and has only 13 confirmed orders, so funding it would mean backing a weaker, less proven option at a higher price."
+ }
+}

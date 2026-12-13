@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_196",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_170",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_198"
+     }
+    }
+   ],
+   "as_of": "2026-07-04",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_196",
+     "finding": "Arm_01 (ad_81) spent $673.50 for 78 qualifying outcomes ($8.63 each); 60 of 678 = 8.85%, which meets the 10% limit. Arm_02 (ad_170) spent $673.50 for 132 qualifying outcomes ($5.10 each); 48 of 528 = 9.09%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_170 copy",
+      "ad_170 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled eligible first grocery order and substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_170",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+     "source_id": "ad_170"
+    }
+   ],
+   "decision_deadline": "2026-07-08",
+   "draft_rationale_from_code": "Fund ad_170 in Atlanta with $160 ($5.10 per order, substitution rate 9.09%). The completed test ($8.63 versus $5.10 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_170 copy against ad_170 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.63
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_198"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.85
+     },
+     "spend_usd": 673.5
+    },
+    {
+     "ad_variant_id": "ad_170",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.1
+     },
+     "qualifying_outcomes": 132,
+     "scope": {
+      "scope_id": "scope_198"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 673.5
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Review the A/B report for fulfilled first grocery orders. Can the team apply the proposed creative edit in Atlanta before the next flight? Count one paid and fulfilled first grocery order per eligible customer.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the opening line of the ad_170 copy to name the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, so any difference in results can be credited to the line itself."
+   }
+  ],
+  "rationale": "Fund ad_170 in Atlanta with $160, because it delivered a cost per order of $5.10 versus $8.63 for ad_81 in the completed test, with a substitution rate of 9.09%, under the 10% limit. The trap is applying the rewritten line too early: the completed test changed only the opening line, but the one-line rewrite of ad_170 has not run yet. The edit can be tested in Atlanta now, but it should become the default only if it lowers cost per fulfilled eligible first grocery order while substitution stays at or below 10% by 2026-07-08. Test the current ad_170 copy against ad_170 with one rewritten line, holding audience, placement, offer, media, CTA and spend per arm fixed."
+ }
+}

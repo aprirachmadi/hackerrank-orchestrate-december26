@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_411",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_171",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_202"
+     }
+    }
+   ],
+   "as_of": "2026-11-20",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_411",
+     "finding": "Arm_01 (ad_85) spent $640.80 for 84 qualifying outcomes ($7.63 each); 60 of 660 = 9.09%, which meets the 10% limit. Arm_02 (ad_171) spent $640.80 for 168 qualifying outcomes ($3.81 each); 66 of 726 = 9.09%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-23",
+   "draft_rationale_from_code": "Fund ad_171 in Hyderabad with $120 ($3.81 per order, first-order delivery failure rate 9.09%). The completed test ($7.63 versus $3.81 per order) changed only the opening line of copy, so the difference can be credited to that change. It can be repeated only in eligible markets (Hyderabad); Pune is not eligible.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.63
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_202"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 640.8
+    },
+    {
+     "ad_variant_id": "ad_171",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.81
+     },
+     "qualifying_outcomes": 168,
+     "scope": {
+      "scope_id": "scope_202"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 640.8
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in first paid delivered eligible app orders. What can we claim and where could we repeat it? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_171 with $120 in Hyderabad. In the completed test it delivered a cost per order of $3.81 against $7.63 for ad_85, and its first-order delivery failure rate of 9.09% meets the 10% limit. The only element that changed between the two arms was the opening line of copy, with audience, platform, placement, media asset, offer, CTA and spend held fixed, so the improvement can be credited to that single edit. Claim it only for Hyderabad, because Pune is not eligible to repeat it."
+ }
+}

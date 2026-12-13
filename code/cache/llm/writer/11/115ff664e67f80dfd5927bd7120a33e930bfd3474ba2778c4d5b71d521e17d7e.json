@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_281",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_136",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_469"
+     }
+    }
+   ],
+   "as_of": "2026-10-06",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_135 copy",
+      "ad_135 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first submitted review of passing agent change and first exercise test failure rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_135",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+     "source_id": "ad_135"
+    }
+   ],
+   "decision_deadline": "2026-10-09",
+   "draft_rationale_from_code": "Fund ad_136 in the Northeast with $62 ($11.88 per review, first exercise test failure rate 10.47%). The other $63 stays unallocated because ad_136 is capped at $62 by its current ad limit, and no other eligible option can take the rest. ad_135 has a settled count of zero, so the follow-up creative test on ad_135 should go ahead. Next, test one line of ad copy on its own: current ad_135 copy against ad_135 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_469"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.16
+     },
+     "spend_usd": 440.28
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.88
+     },
+     "qualifying_outcomes": 44,
+     "scope": {
+      "scope_id": "scope_469"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.47
+     },
+     "spend_usd": 522.84
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first submitted reviews of passing agent changes. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_135 only if the current cohort has a settled count of zero. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 63
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_135 copy line \"Review your agent's work, faster.\" to name the qualifying step directly, keeping everything else in the ad unchanged.",
+    "reason": "Isolating the copy as the only change makes the test a fair read on that one line."
+   }
+  ],
+  "rationale": "Fund ad_136 in the Northeast with $62 and leave $63 unallocated, since ad_136's current ad limit caps it at $62 and no other eligible option can absorb the rest. It delivers $11.88 per first submitted review across 44 reviews, with a first exercise test failure rate of 10.47%, under the 12% limit. ad_135 has no qualifying reviews yet, so a follow-up creative test on it is warranted. Test one line of ad copy on ad_135 against the current version, holding everything else fixed, and switch only if cost per review falls while the failure rate stays at or below 12% after both arms settle, deciding by 2026-10-09."
+ }
+}

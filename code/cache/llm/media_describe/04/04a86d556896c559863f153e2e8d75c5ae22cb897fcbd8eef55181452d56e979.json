@@ -1,0 +1,33 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "md5": "862f66401f4825242188eea4696ce7b7"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Flex a cool hue",
+   "BOSE",
+   "Sport Open Earbuds"
+  ],
+  "summary": "A two-panel Bose social ad for the Sport Open Earbuds in a navy color, styled around the 'Flex a cool hue' headline. The top panel shows a young man in a navy jacket with the earbud in place, and the bottom panel shows a close-up of the earbud on an ear. The palette is navy, teal, and cool blue-grey. The supplied ad copy and 'Shop Now' CTA do not appear in the image itself.",
+  "visual_details": [
+   "Split-frame layout: top half shows a young man, bottom half shows a close-up of an ear",
+   "Top: man with reddish-brown wavy hair and freckles, looking to the right, wearing a navy zip-up jacket with a light grey quilted lining",
+   "Top: teal-green crew-neck shirt with yellow trim visible under the jacket",
+   "Top: a hand holds the jacket collar, and a navy Bose earbud sits in the man's ear",
+   "Top: light blue-grey background",
+   "Headline 'Flex a cool hue' in large white bold condensed type over the top image",
+   "White horizontal divider line with the white italic BOSE wordmark at the right edge",
+   "Bottom: extreme close-up of an ear with a navy Bose Sport Open earbud clipped over the ear, with the BOSE logo on the earbud",
+   "Bottom: light grey quilted fabric on the left and hair on the right, with a light blue background",
+   "Bottom: 'Sport Open Earbuds' product name in white, right-aligned"
+  ]
+ }
+}

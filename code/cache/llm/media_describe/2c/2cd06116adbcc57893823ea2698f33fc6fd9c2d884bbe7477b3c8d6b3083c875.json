@@ -1,0 +1,29 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your dresser model before you request IKEA’s free wall-anchoring kit.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "md5": "0589f1918780f416a15addd948fbd7af"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "No text is visible in the image itself. The ad copy and CTA were supplied separately: \"Check your dresser model before you request IKEA's free wall-anchoring kit.\" / \"Learn More\""
+  ],
+  "summary": "A vertical studio image of a white dresser tipping forward with its drawers open and household items on top, with a woman in a red cardigan gesturing toward it. It illustrates the tip-over risk that the ad copy addresses, which asks viewers to check their dresser model before requesting IKEA's free wall-anchoring kit, with a \"Learn More\" CTA. The image contains no text of its own.",
+  "visual_details": [
+   "Vertical portrait framing (about 338x600), full-body shot of a woman standing at right",
+   "Plain light-gray seamless studio backdrop with soft floor shadow",
+   "White dresser with four drawers pulled out at varying lengths, shown tilted forward as if tipping",
+   "Drawer interiors show folded clothing, a pink knit item, and striped fabric",
+   "On top of the dresser: a white table lamp, a round green object, a dried branch or plant sprig, a small framed photo, and a brown plush teddy bear sitting on the upper drawer",
+   "Woman with short gray hair, red cardigan, blue-and-pink floral blouse, maroon trousers, and dark shoes",
+   "Her left hand rests on the dresser edge while her right hand is raised with fingers extended, gesturing toward the dresser",
+   "No logos, product packaging, or UI elements are visible"
+  ]
+ }
+}

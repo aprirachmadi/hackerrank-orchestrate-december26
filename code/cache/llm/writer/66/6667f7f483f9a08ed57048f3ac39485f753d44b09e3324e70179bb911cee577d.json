@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_617",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1066"
+     }
+    }
+   ],
+   "as_of": "2026-09-24",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-27",
+   "draft_rationale_from_code": "Fund ad_92 in California with $125 ($3.96 per order, Air Monarch IV return rate 7.41%). It beats ad_93 in New York, which also meets the limit but costs $5.95 per order.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.96
+     },
+     "qualifying_outcomes": 162,
+     "scope": {
+      "scope_id": "scope_1066"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 642.24
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.95
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_1067"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.64
+     },
+     "spend_usd": 642.24
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff? An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_92 in California with the full $125 before the September 27 deadline, since it is the only budget left to allocate. It has the lowest cost per order at $3.96 and an Air Monarch IV return rate of 7.41%, under the 10% limit. The trap is ad_93 in New York: it also passes the return limit, but its $5.95 cost per order would buy fewer retained eligible Air Monarch IV orders with the same money. No further test is proposed."
+ }
+}

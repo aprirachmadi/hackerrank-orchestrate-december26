@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_113",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_58",
+     "allocation_usd": 45,
+     "scope": {
+      "scope_id": "scope_311"
+     }
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "allocation_usd": 64,
+     "scope": {
+      "scope_id": "scope_312"
+     }
+    }
+   ],
+   "as_of": "2026-04-07",
+   "budget_usd": "174",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_58 copy",
+      "ad_58 with one rewritten line"
+     ],
+     "available_for_test_usd": 65,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first confirmed two-channel cross post and two-channel publication failure rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 48,
+     "fits_budget": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_58",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Open on the calendar",
+     "source_id": "ad_58"
+    }
+   ],
+   "decision_deadline": "2026-04-10",
+   "draft_rationale_from_code": "Fund ad_58 in US Eastern with $45 ($4.19 per cross-post, two-channel publication failure rate 9.43%) and ad_61 in US Pacific with $64 ($5.45 per cross-post, two-channel publication failure rate 10%). The other $65 stays unallocated because ad_58 is capped at $45 by its current ad limit and US Pacific is capped at $64, and no other eligible option can take the rest. The proposed test costs $48 against $65 left, so it fits the budget. ad_61 in US Eastern is cheaper at $3.30 per cross-post, but its two-channel publication failure rate is 14.75%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.19
+     },
+     "qualifying_outcomes": 26,
+     "scope": {
+      "scope_id": "scope_311"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.43
+     },
+     "spend_usd": 109.0
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.45
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_312"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 109.0
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.3
+     },
+     "qualifying_outcomes": 33,
+     "scope": {
+      "scope_id": "scope_311"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.75
+     },
+     "spend_usd": 109.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Fanout wants first-time workspaces to publish to both channels. Recommend a text-only A/B test for the workspace prompt. Use the mature evidence to fund the approved rollout placements in US Eastern and US Pacific up to their applicable caps. Assess a separate test slot in US Eastern using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 65
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_58 line \"Open on the calendar\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "Changing only this one line isolates the copy as the single variable in the test."
+   }
+  ],
+  "rationale": "Fund ad_58 in US Eastern with $45 and ad_61 in US Pacific with $64, and test a one-line copy change on ad_58 with the remaining $65. Both rollout ads meet the 12% limit on two-channel publication failure rate (9.43% and 10%), at $4.19 and $5.45 per first confirmed two-channel cross post. ad_61 in US Eastern is cheaper at $3.30, but its 14.75% failure rate breaks the limit, so it is excluded. The test runs in US Eastern at $24 per arm for $48 total, which fits the $65 left; switch only if cost per cross post drops and failure rate stays at or below 12% after both arms settle. Settlement must finish by the April 10 deadline, so confirm timing before launch."
+ }
+}

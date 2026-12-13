@@ -1,0 +1,30 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See available sizes for the Nike Air Monarch IV before ordering.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "md5": "34cfde8d05ad303164c55fa6ec89a905"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "AIR (on the heel midsole)",
+   "Partially legible small print on the heel tab, not fully readable"
+  ],
+  "summary": "A product-only image of the white and navy Nike Air Monarch IV training shoe in side profile on a plain white background. The ad copy (outside the image) reads 'See available sizes for the Nike Air Monarch IV before ordering,' with a 'Shop Now' call to action.",
+  "visual_details": [
+   "White leather low-top sneaker shown in a lateral (outer side) profile view",
+   "Navy blue accents on the swoosh outline, heel collar, lace-area trim, and bottom edge of the sole",
+   "Metallic silver swoosh logo inside a navy outline on the side panel",
+   "Visible Air cushioning unit in the heel, with 'AIR' printed on it",
+   "Perforated detailing on the toe box and side panel",
+   "Thick white midsole with navy trim",
+   "Product-only shot on a plain white background with a soft contact shadow beneath the shoe",
+   "No people, models, or UI elements visible"
+  ]
+ }
+}

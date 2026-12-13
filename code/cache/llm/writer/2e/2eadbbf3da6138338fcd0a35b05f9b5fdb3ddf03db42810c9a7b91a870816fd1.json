@@ -1,0 +1,275 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_02",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_05",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_54"
+     }
+    },
+    {
+     "ad_variant_id": "ad_04",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_40"
+     }
+    }
+   ],
+   "as_of": "2026-01-17",
+   "budget_usd": "171.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-20",
+   "draft_rationale_from_code": "Fund ad_05 in New York City with $77 ($2.74 per kit request, kit request rejection rate 5%) and ad_04 in Chicago with $77 ($3.95 per kit request, kit request rejection rate 5%). The other $17 stays unallocated because New York City is capped at $77 and Chicago is capped at $77, and no other eligible option can take the rest. ad_02 in Stockholm looks cheaper at $2.04 per kit request, but that scope isn’t eligible, so only the eligible breakdown counts. ad_04 in New York City can’t be funded yet because its kit request rejection rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_02",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.24
+     },
+     "qualifying_outcomes": 21,
+     "scope": {
+      "scope_id": "scope_54"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.23
+     },
+     "spend_usd": 68.0
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.74
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_54"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_04",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.12
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_54"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": null,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_03",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.0
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_54"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 65.0
+    },
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.88
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_54"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.11
+     },
+     "spend_usd": 79.0
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.6
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_40"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_04",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.95
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_40"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 75.0
+    },
+    {
+     "ad_variant_id": "ad_02",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.12
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_40"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": null,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.77
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_40"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 62.0
+    },
+    {
+     "ad_variant_id": "ad_03",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.8
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_40"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "kit_request_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 58.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "An IKEA reviewer copied the 30 Chicago kit requests into the approval sheet. Find the delivery those requests came from and check whether that audience can be booked. Put together the New York and Chicago allocation with the $171 on hand and show why the city name alone gives the wrong answer. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "kit_request_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 17
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_05 in New York City with $77 and ad_04 in Chicago with $77, leaving $17 unallocated because neither city can take more and no other eligible option remains. Both pass the 8% kit request rejection limit with confirmed results, at $2.74 and $3.95 per kit request. The city name alone misleads: ad_04 in New York City is still pending on rejection rate, so it is not bookable. The 30 Chicago requests on the sheet don't match the 19 confirmed eligible kit requests from ad_04's Chicago delivery, so count only those 19, each once, after fulfillment confirms them. The cheaper $2.04 option in Stockholm is ineligible and is excluded."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_491",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_132",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_964"
+     }
+    }
+   ],
+   "as_of": "2026-08-28",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-31",
+   "draft_rationale_from_code": "Fund ad_132 in Texas with $120 ($3.56 per published campaign, first sandbox publish failure rate 7.14%). It beats ad_131 in Texas, which also meets the limit but costs $7.13 per published campaign.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.13
+     },
+     "qualifying_outcomes": 91,
+     "scope": {
+      "scope_id": "scope_964"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.85
+     },
+     "spend_usd": 648.76
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.56
+     },
+     "qualifying_outcomes": 182,
+     "scope": {
+      "scope_id": "scope_964"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 648.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first sandbox campaigns published? Explain which breakdown matters. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_132 in Texas with the full $120. It has the lowest cost per outcome at $3.56, versus $7.13 for ad_131, and both pass the 10% first sandbox publish failure rate limit (7.14% and 7.85%). Texas is the breakdown that matters, and the trap avoided is choosing ad_131 for volume: ad_132 produced 182 qualifying verified first sandbox campaigns published versus 91 for ad_131, from the same $648.76 spend. Test: run ad_132 alone through 2026-08-31 and confirm its cost per outcome holds near $3.56 before scaling."
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_318",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_154",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_156"
+     }
+    }
+   ],
+   "as_of": "2026-11-07",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_318",
+     "finding": "Arm_01 (ad_37) spent $574.98 for 66 qualifying outcomes ($8.71 each); 32 of 456 = 7.02%, which meets the 8% limit. Arm_02 (ad_154) spent $574.98 for 150 qualifying outcomes ($3.83 each); 48 of 696 = 6.9%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-11",
+   "draft_rationale_from_code": "Fund ad_154 in California with $155 ($3.83 per trade-in estimate, invalid estimate rate 6.9%). The completed test ($8.71 versus $3.83 per trade-in estimate) changed only the opening line of copy, so the difference can be credited to that change. It can be repeated only in eligible markets (California); New York is not eligible.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_37",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.71
+     },
+     "qualifying_outcomes": 66,
+     "scope": {
+      "scope_id": "scope_156"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.02
+     },
+     "spend_usd": 574.98
+    },
+    {
+     "ad_variant_id": "ad_154",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.83
+     },
+     "qualifying_outcomes": 150,
+     "scope": {
+      "scope_id": "scope_156"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.9
+     },
+     "spend_usd": 574.98
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in first completed eligible trade-in estimates. What can we claim and where could we repeat it? Count the first completed trade-in estimate for a supported device and condition.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_154 in California with the full $155 budget. It delivered a $3.83 cost per first completed eligible trade-in estimate across 150 outcomes, versus $8.71 for ad_37 across 66, and both stayed under the 8% invalid estimate rate limit (6.9% and 7.02%). The only change between the two was the opening line of copy, so the improvement can be credited to that edit alone, not to audience, platform, placement, offer, or spend. The claim applies only in California, because New York is not eligible for repeating it. The data does not specify a further test, so repeat the winning opening line in California only."
+ }
+}

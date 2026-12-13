@@ -1,0 +1,73 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\nCTA: Shop now",
+  "media": [
+   {
+    "file": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "frames": [
+     0.05,
+     1.84,
+     3.64,
+     5.43,
+     7.23,
+     9.02,
+     10.82,
+     12.61,
+     14.41,
+     16.2,
+     18.0,
+     19.79,
+     21.59,
+     23.38,
+     25.18,
+     26.97,
+     28.76,
+     30.56,
+     32.35,
+     34.15,
+     35.94,
+     37.74,
+     39.53,
+     41.33
+    ],
+    "md5": "ccfa0dcd3fc6347cde21e1d1777d3654",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Being a long",
+   "So I will",
+   "Soundgear Clips because",
+   "and do a 5K",
+   "She also cooked",
+   "I'm so basic",
+   "played and quite literally",
+   "it was the 5K",
+   "a beginner",
+   "open sound technology",
+   "And then sadly",
+   "But yeah",
+   "BRAZIL (on knit sweater, 00:14.4 and 00:23.4)",
+   "JBL (on red banner, 00:37.7)"
+  ],
+  "summary": "A casual, vlog-style social video featuring several women showing JBL Soundgear Clips open-ear earbuds across an airport, a hotel room, a 5K run, and a JBL event. Lavender earbuds in a clear case are shown repeatedly, with on-screen captions narrating the product. The provided ad copy asks whether viewers want to see how open-ear clips look on, points to the fit of the Soundgear Clips, and ends with a 'Shop now' CTA.",
+  "visual_details": [
+   "00:00.1: Woman in navy tee and wide-leg jeans walking in a modern airport terminal with a white curved wall, grey speckled floor, and ceiling lights.",
+   "00:03.6: Close POV of hands holding a tan/olive bag with a red-tipped strap; beige jacket sleeve and jeans visible.",
+   "00:07.2: Hands open a translucent lavender case showing purple clip-on open-ear earbuds, with an olive bag in the background.",
+   "00:10.8: Two women running on a tree-lined road in daylight; one in a pink top and leggings, the other in a black jacket, filmed selfie-style.",
+   "00:14.4: Woman in a green-and-yellow knit crop top with 'BRAZIL' lettering sitting on a bed in a hotel room with a dark wood door.",
+   "00:18.0: Close-up of a woman in a green-and-yellow knit top fitting a lavender earbud, with a second woman in a red mesh top behind her.",
+   "00:23.4: Two women at dusk in front of a dark blue sky; one in a Brazil-style knit top, the other in a red mesh top.",
+   "00:27.0: Two women in a hotel room; one in a mauve sports top holding a blue earbud case, the other in a black zip jacket; purple earbuds visible in ears.",
+   "00:30.6: Two women running on a street in autumn light, one in a pink outfit with a hydration vest, the other in black, selfie angle.",
+   "00:34.1: Woman in a pink outfit and black hydration vest giving a high-five to the camera at a roadside event with a red gas station in the background.",
+   "00:37.7: Outdoor event with a red JBL banner, a DJ table with speakers, and people in casual clothing under a bright sky.",
+   "00:41.3: Two women hugging in an airport corridor, one in a green sweater with a brown bag, the other in a cream jacket and plaid sleeve."
+  ]
+ }
+}

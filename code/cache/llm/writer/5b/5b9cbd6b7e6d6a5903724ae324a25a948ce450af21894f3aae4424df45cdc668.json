@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_488",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_75",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_961"
+     }
+    }
+   ],
+   "as_of": "2026-04-23",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-27",
+   "draft_rationale_from_code": "Fund ad_75 in Greater London with $155 ($3.23 per test drive, dealer no-show rate 15.62%). It beats ad_76 in West Midlands, which also meets the limit but costs $4.44 per test drive.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.23
+     },
+     "qualifying_outcomes": 88,
+     "scope": {
+      "scope_id": "scope_961"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.62
+     },
+     "spend_usd": 283.92
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.44
+     },
+     "qualifying_outcomes": 64,
+     "scope": {
+      "scope_id": "scope_962"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.07
+     },
+     "spend_usd": 283.92
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_75 in Greater London with the full $155 before the 2026-04-27 deadline. It delivers attended eligible Kangoo E-Tech test drives at $3.23 each across 88 qualifying test drives, compared with $4.44 for the West Midlands alternative, and its dealer no-show rate of 15.62% stays under the 18% limit. The full $155 is the additional spend we can use, with nothing left unallocated. No test is proposed."
+ }
+}

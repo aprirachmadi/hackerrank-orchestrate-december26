@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_434",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_64",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_918"
+     }
+    }
+   ],
+   "as_of": "2026-09-18",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-20",
+   "draft_rationale_from_code": "Fund ad_64 in designated area B with $140 ($5.68 per app open, install eligibility rejection rate 2.63%). ad_63 in designated area A looks cheaper at $5.01 per app open, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.47
+     },
+     "qualifying_outcomes": 117,
+     "scope": {
+      "scope_id": "scope_916"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.38
+     },
+     "spend_usd": 1107.47
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.68
+     },
+     "qualifying_outcomes": 195,
+     "scope": {
+      "scope_id": "scope_918"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.63
+     },
+     "spend_usd": 1107.47
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for eligible attributed first app opens? Explain which breakdown matters. Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_64 in designated area B with the full $140, since none of the budget is unallocated. It delivers eligible attributed first app opens at $5.68 each across 195 outcomes, and its install eligibility rejection rate of 2.63% is within the 5% limit. Ad_63 in designated area A shows $5.01 per app open, but that breakdown isn't eligible, so it doesn't count. On eligible outcomes, ad_63 costs $9.47 each across 117 outcomes, so the eligible area B breakdown is the one that matters for this decision. No test is proposed."
+ }
+}

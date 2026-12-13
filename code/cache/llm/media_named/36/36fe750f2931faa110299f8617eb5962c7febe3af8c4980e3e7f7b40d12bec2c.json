@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "md5": "862f66401f4825242188eea4696ce7b7"
+   }
+  ],
+  "requirement": "Coastal Collection open-ear earbuds still"
+ },
+ "result": {
+  "evidence": "The ad shows Bose Sport Open Earbuds in the blue Coastal colorway, the file name and ad copy both name the Coastal Collection, matching the approved open-ear earbuds still.",
+  "timestamp": "N/A (still image)",
+  "verdict": "pass"
+ }
+}

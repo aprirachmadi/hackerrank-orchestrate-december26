@@ -1,0 +1,34 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See how JBL Soundgear Clips sit on the ear during an everyday workout.\nCTA: Shop now",
+  "media": [
+   {
+    "file": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "frames": [
+     31.75,
+     32.25,
+     32.75,
+     33.25,
+     33.75,
+     34.25,
+     34.75,
+     35.25,
+     35.75
+    ],
+    "md5": "d924b78b050b4cf9b714c551685cb7a2",
+    "window": [
+     31700,
+     35800
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames show no burned-in training caption, and most of the footage is side-profile or walking shots of the wearer (e.g., the profile close-ups with the blue earbud), not forward-facing outdoor running. Only the 00:31.8 frame shows forward-facing running.",
+  "timestamp": "00:33.8",
+  "verdict": "fail"
+ }
+}

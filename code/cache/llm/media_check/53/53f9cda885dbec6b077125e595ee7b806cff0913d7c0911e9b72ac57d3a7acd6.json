@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\nCTA: Book Now",
+  "media": [
+   {
+    "file": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "md5": "7e2a631a4903b56accc55400cf4e4b80"
+   }
+  ],
+  "requirement": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+ },
+ "result": {
+  "evidence": "The only burned-in text reads 'RENAULT KANGOO E-TECH ELECTRIC'; no caption asking how the electric trim fits a route appears.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

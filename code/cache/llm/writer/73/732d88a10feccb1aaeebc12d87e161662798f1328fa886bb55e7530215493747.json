@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_514",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_93",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_983"
+     }
+    }
+   ],
+   "as_of": "2026-09-24",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-27",
+   "draft_rationale_from_code": "Fund ad_93 in New York with $62 ($6.15 per order, Air Monarch IV return rate 7.64%). The other $63 stays unallocated because ad_93 is capped at $62 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.1
+     },
+     "qualifying_outcomes": 198,
+     "scope": {
+      "scope_id": "scope_982"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 811.25
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.15
+     },
+     "qualifying_outcomes": 132,
+     "scope": {
+      "scope_id": "scope_983"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.64
+     },
+     "spend_usd": 811.25
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for retained eligible Air Monarch IV orders before the next operating cutoff? An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 63
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_93 in New York with $62 and leave the other $63 unallocated, because ad_93's current ad limit caps it at $62 and no other eligible option can take the rest. Ad_93 delivers retained eligible Air Monarch IV orders at $6.15 per order, with a 7.64% return rate that is within the 10% limit. Ad_92 shows a lower cost per order at $4.10 and a 7.41% return rate, also within the limit, so confirm before the 2026-09-27 deadline why it is not funded. The spend that can actually be used is $62 of the $125 budget."
+ }
+}

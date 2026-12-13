@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_574",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_33",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1027"
+     }
+    }
+   ],
+   "as_of": "2026-05-14",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-16",
+   "draft_rationale_from_code": "Fund ad_33 in Mumbai with $150 ($4.55 per order, case return rate 5.71%). It beats ad_34 in Delhi NCR, which also meets the limit but costs $7.03 per order.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.55
+     },
+     "qualifying_outcomes": 136,
+     "scope": {
+      "scope_id": "scope_1027"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.71
+     },
+     "spend_usd": 618.48
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.03
+     },
+     "qualifying_outcomes": 88,
+     "scope": {
+      "scope_id": "scope_1028"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 618.48
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for retained eligible case orders before the next operating cutoff? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_33 in Mumbai with the full $150, since it is the only allocation and gives the lower cost per order at $4.55, versus $7.03 for ad_34 in Delhi NCR. Both ads meet the 10% return limit, with ad_33 at 5.71% and ad_34 at 7.14%, so cost decides the pick. The data counts 136 qualifying outcomes for ad_33 but does not confirm how many were paid, fulfilled, and kept past the return window, so verify that retained count before the 2026-05-16 deadline. Proposed test: track retained eligible Stack Leatherette case orders from ad_33 against those 136 qualifying outcomes."
+ }
+}

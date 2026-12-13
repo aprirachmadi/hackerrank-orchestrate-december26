@@ -1,0 +1,166 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_454",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_215",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1299"
+     }
+    }
+   ],
+   "as_of": "2026-11-06",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_454",
+     "finding": "Arm_01 (ad_215) spent $703.52 for 100 qualifying outcomes ($7.04 each); 32 of 536 = 5.97%, which meets the 8% limit. Arm_02 (ad_214) spent $703.52 for 74 qualifying outcomes ($9.51 each); 24 of 504 = 4.76%, which meets the 8% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_215 copy",
+      "ad_215 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed eligible trade in estimate and invalid estimate rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_215",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Check your current phone model and condition for an eligible trade-in estimate.",
+     "source_id": "ad_215"
+    }
+   ],
+   "decision_deadline": "2026-11-10",
+   "draft_rationale_from_code": "Fund ad_215 in California with $155 ($7.04 per trade-in estimate, invalid estimate rate 5.97%). The ad_215 creative that played meets the signed creative note: The still shows a light silver iPhone hero, front and back, with a silver finish and silver edges, matching the note's required finish. ad_214 is held back because what played does not meet that note: The served still shows a black titanium iPhone with a dark back and dark display edge, not the light silver finish the note requires. The completed test ($7.04 versus $9.51 per trade-in estimate) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_214",
+     "evidence": "The served still shows a black titanium iPhone with a dark back and dark display edge, not the light silver finish the note requires.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1299",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_215",
+     "evidence": "The still shows a light silver iPhone hero, front and back, with a silver finish and silver edges, matching the note's required finish.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1299",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_215",
+     "on_screen_text": [],
+     "summary": "A clean studio product shot of a silver iPhone (back and front) on white, with no text in the image itself. The ad copy invites viewers to check their current phone model and condition for an eligible trade-in estimate, with the call to action 'Check trade-in value'.",
+     "visual_details": [
+      "Still product image on a plain white studio background, with two silver iPhones shown side by side, one back-facing and one front-facing, slightly overlapping.",
+      "Left phone, back view: silver/white finish, a triple rear camera module with three lenses in a triangular arrangement, a small flash, a small sensor, and a centred white Apple logo.",
+      "Right phone, front view: black Dynamic Island cutout at the top of the display and a bezel-less white screen showing an abstract wallpaper of white curved, layered shapes.",
+      "Soft, even studio lighting with subtle reflections on the metal edges. Centred, straight-on framing with no people, props, or UI overlays beyond the phone screens."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_214",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.51
+     },
+     "qualifying_outcomes": 74,
+     "scope": {
+      "scope_id": "scope_1299"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 703.52
+    },
+    {
+     "ad_variant_id": "ad_215",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.04
+     },
+     "qualifying_outcomes": 100,
+     "scope": {
+      "scope_id": "scope_1299"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.97
+     },
+     "spend_usd": 703.52
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The California trade-in placement needs one existing iPhone render. Check the actual product image against the active inventory requirement, summarize the past readout, and suggest a controlled next test. Count one verified trade-in estimate for an eligible model and condition according to the request. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Check your current phone model and condition for an eligible trade-in estimate.\" to name the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change in the follow-up A/B test."
+   }
+  ],
+  "rationale": "Fund ad_215 in California with $155 today; its served still shows a silver iPhone, front and back, matching the required light silver finish. It delivered $7.04 per first completed eligible trade-in estimate over 100 qualifying outcomes, versus $9.51 for ad_214 over 74, with an invalid estimate rate of 5.97% under the 8% limit. ad_214 stays off because its served still shows a black titanium iPhone with a dark back, not the light silver finish the signed note requires. Both arms spent $703.52 and changed only the media asset, so the gap can be credited to the image. Next, test one rewritten ad_215 copy line against the current copy with everything else fixed, switching only if cost per estimate drops and invalid estimate rate stays at or below 8% by 2026-11-10."
+ }
+}

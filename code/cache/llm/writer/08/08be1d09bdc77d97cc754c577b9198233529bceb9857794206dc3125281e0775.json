@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_390",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_118",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_529"
+     }
+    }
+   ],
+   "as_of": "2026-07-14",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-17",
+   "draft_rationale_from_code": "Fund ad_118 in California with $75 ($7.46 per order, Soundgear Clips return rate 8%). The other $75 stays unallocated because ad_118 is capped at $75 by its current ad limit, and no other eligible option can take the rest. ad_117 in California can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_529"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 82.11
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.46
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_529"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 82.11
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $150 today? The client needs retained Soundgear Clips orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 75
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_118 in California with $75 today and hold the other $75 unallocated, because ad_118 is capped at $75 by its current ad limit and no other option is eligible to take the rest. ad_118 has 11 qualifying outcomes at $7.46 per cost per order, clears the 9-outcome minimum, and its eligible Soundgear Clips return rate of 8.0% is under the 10% limit. ad_117 in California is not funded yet: its return rate of 7.14% passes, but its cost per order is still pending and it has no confirmed outcome count, so funding it now would be unproven spend. No test is proposed; revisit ad_117 once its results are confirmed, before the 2026-07-17 booking deadline."
+ }
+}

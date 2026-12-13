@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_298",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_34",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_477"
+     }
+    }
+   ],
+   "as_of": "2026-05-13",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-15",
+   "draft_rationale_from_code": "Fund ad_34 in Mumbai with $75 ($8.90 per order, case return rate 8%). The other $75 stays unallocated because ad_34 is capped at $75 by its current ad limit, and no other eligible option can take the rest. ad_33 in Mumbai can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_477"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 115.66
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.9
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_477"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 115.66
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $150 today? The client needs retained eligible case orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 75
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_34 in Mumbai with $75 today. The other $75 stays unallocated, so we cannot commit the full $150 yet, because ad_34 is capped at $75 by its current ad limit and no other eligible option can absorb the rest. ad_34 has a confirmed cost per order of $8.90 across 13 qualifying outcomes (paid, fulfilled, and kept after the return window), clearing the 11-outcome bar, and an eligible case return rate of 8%, under the 10% limit. The trap to avoid is ad_33 in Mumbai: its case return rate is 7.41%, but its cost per order is still pending, so it cannot be funded until its results are confirmed."
+ }
+}

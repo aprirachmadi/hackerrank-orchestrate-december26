@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "md5": "22854fb9ad2d18aa58ef36af9e720385"
+   }
+  ],
+  "requirement": "Panchvati, Nashik parlour wording and storefront creative"
+ },
+ "result": {
+  "evidence": "The served ad promotes the Amul Parlour at Vidya Nagar, Parbhani, not the required Panchvati, Nashik parlour wording and storefront creative.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_89",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_33",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_154"
+     }
+    }
+   ],
+   "as_of": "2026-05-16",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_89",
+     "finding": "Arm_01 (ad_33) spent $686.16 for 84 qualifying outcomes ($8.17 each); 54 of 618 = 8.74%, which meets the 10% limit. Arm_02 (ad_153) spent $686.16 for 138 qualifying outcomes ($4.97 each); eligible case return rate is pending.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_33 copy",
+      "ad_33 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible stack case order and eligible case return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_33",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+     "source_id": "ad_33"
+    }
+   ],
+   "decision_deadline": "2026-05-18",
+   "draft_rationale_from_code": "Fund ad_33 in Mumbai with $150 ($8.17 per order, case return rate 8.74%). The completed test ($8.17 versus $4.97 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_33 copy against ad_33 with one rewritten line. ad_153 in Mumbai can’t be funded yet because its case return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.17
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_154"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.74
+     },
+     "spend_usd": 686.16
+    },
+    {
+     "ad_variant_id": "ad_153",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.97
+     },
+     "qualifying_outcomes": 138,
+     "scope": {
+      "scope_id": "scope_154"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": null,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 686.16
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Review the A/B report for retained eligible case orders. Can the team apply the proposed creative edit in Mumbai before the next flight? Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\" in ad_33 to name the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change in the test."
+   }
+  ],
+  "rationale": "Fund ad_33 in Mumbai with $150: it delivers each retained eligible Stack Leatherette order at $8.17, with an eligible case return rate of 8.74%, under the 10% limit. Do not fund ad_153 yet, even though its $4.97 per order looked cheaper, because its eligible case return rate is still pending. The earlier test changed only the opening line of copy, so that line is the only cause of the cost gap. The rewritten line cannot be applied before the next flight; it must first beat current ad_33 copy in a head-to-head test by 2026-05-18, with a lower cost per order and a return rate at or below 10%."
+ }
+}

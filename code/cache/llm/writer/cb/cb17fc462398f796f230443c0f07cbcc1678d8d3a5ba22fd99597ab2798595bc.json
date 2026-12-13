@@ -1,0 +1,117 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_516",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_11",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1325"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_11 in Twin Cities with $125 (170 confirmed units so far, late gift fulfillment rate 2.94%). The ad_11 creative that played meets the signed creative note: The image shows the AirPods Max 2 headphones with the product name in the frame, and the ad copy and CTA promote AirPods Max 2, matching the named… at n/a. ad_09 is held back because what played does not meet that note: The served ad is an Apple Watch Series 12 heart rate sensing creative with file name apple-watch-series-12, not the AirPods Max 2 creative the…. The placement approval requires the AirPods Max 2 creative; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_09",
+     "evidence": "The served ad is an Apple Watch Series 12 heart rate sensing creative with file name apple-watch-series-12, not the AirPods Max 2 creative the placement approval requires.",
+     "requirement": "AirPods Max 2 creative",
+     "scope_id": "scope_1325",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_11",
+     "evidence": "The image shows the AirPods Max 2 headphones with the product name in the frame, and the ad copy and CTA promote AirPods Max 2, matching the named creative.",
+     "requirement": "AirPods Max 2 creative",
+     "scope_id": "scope_1325",
+     "timestamp": "n/a",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_11",
+     "on_screen_text": [
+      "AirPods Max 2 (with Apple logo, top center)"
+     ],
+     "summary": "A minimalist, product-only vertical ad for the AirPods Max 2 headphones. The cream headphones sit centred on a light grey background under the Apple logo and wordmark, with their headband duplicated into a fan of coloured arches that evoke sound waves and colour options. The supplied copy ('Listening. Remastered.', a 5% Target Circle Card offer, and a 'Shop Now' CTA) is not rendered in the image itself.",
+     "visual_details": [
+      "Vertical 9:16 format with a plain light grey background",
+      "Centered, symmetrical front view of AirPods Max 2 over-ear headphones",
+      "Starlight cream/beige ear cups and headband, with a metallic adjuster at each side",
+      "Headband shown as several stacked, offset arches in peach/orange, white, dark slate, lavender, and pale pink, suggesting different colourways or sound waves",
+      "Black Apple logo and 'AirPods Max 2' wordmark above the product, with generous empty space around the product",
+      "No people, hands, or lifestyle setting; product-only composition",
+      "The ad copy, CTA, and Target and Target Circle Card details are not visible in the image; they were supplied separately with the creative"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 170
+     },
+     "qualifying_outcomes": 170,
+     "scope": {
+      "scope_id": "scope_1325"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.17
+     },
+     "spend_usd": 721.8
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 170
+     },
+     "qualifying_outcomes": 170,
+     "scope": {
+      "scope_id": "scope_1325"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.94
+     },
+     "spend_usd": 721.8
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use AirPods Max 2 creative. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_11 in Twin Cities with $125 and keep the AirPods Max 2 product shot visible as shipped. It passes the AirPods Max 2 creative check and has 170 confirmed units with a late gift fulfillment rate of 2.94%, under the 6% limit. Do not fund ad_09 despite its 170 units, because its served creative is an Apple Watch Series 12 ad and fails the requirement. Holiday pickup availability should not lead, since the evidence does not show it improves results, so keep AirPods Max 2 as the lead. No test is proposed."
+ }
+}

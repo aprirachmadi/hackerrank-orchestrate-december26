@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_423",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_64",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_909"
+     }
+    }
+   ],
+   "as_of": "2026-09-16",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-18",
+   "draft_rationale_from_code": "Fund ad_64 in designated area B with $70 ($5.40 per app open, install eligibility rejection rate 1.92%). The other $70 stays unallocated because ad_64 is capped at $70 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.86
+     },
+     "qualifying_outcomes": 126,
+     "scope": {
+      "scope_id": "scope_908"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.54
+     },
+     "spend_usd": 486.0
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.4
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_909"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 1.92
+     },
+     "spend_usd": 486.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for eligible attributed first app opens before the next operating cutoff? Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 70
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_64 in designated area B with $70 before the 2026-09-18 deadline, and leave the other $70 unallocated. Ad_64 produced eligible first app opens at $5.40 each across 90 outcomes, and its install eligibility rejection rate of 1.92% is well under the 5% limit. The extra $70 can't go anywhere else: ad_64 is capped at $70 by its current ad limit, and no other eligible option can take the rest. So only $70 of additional spend can actually be used for eligible attributed first app opens before the cutoff."
+ }
+}

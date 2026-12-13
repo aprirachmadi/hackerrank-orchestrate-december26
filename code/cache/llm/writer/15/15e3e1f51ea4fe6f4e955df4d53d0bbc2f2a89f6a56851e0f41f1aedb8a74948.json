@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_329",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_72",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_493"
+     }
+    }
+   ],
+   "as_of": "2026-05-21",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-23",
+   "draft_rationale_from_code": "Fund ad_72 in Parbhani with $150 ($2.80 per purchase, invalid campaign code rate 8%). Parlour directions taps are earlier steps that include people who never finish, so the budget follows the final purchase count.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_72",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.8
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_493"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 335.76
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_494"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 335.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks why parlour directions taps and the final result disagree. Where should the next $150 go? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_72 in Parbhani with the full $150. It delivered a cost per purchase of $2.80 across 120 qualifying purchases, versus $4.00 for ad_71, and its invalid campaign code rate of 8% stays under the 10% limit. The client's mismatch comes from parlour directions taps, which count earlier steps including people who never finish, so the budget follows verified in-store purchases, each counted once per campaign code and checked against the store receipt. No test is proposed because the decision is final."
+ }
+}

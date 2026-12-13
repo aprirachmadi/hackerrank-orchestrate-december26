@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_227",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_124",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_435"
+     }
+    }
+   ],
+   "as_of": "2026-06-17",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-20",
+   "draft_rationale_from_code": "Fund ad_124 in New York with $77 (the best net value per dollar, coastal collection return rate 5.83%). The other $78 stays unallocated because ad_124 is capped at $77 by its current ad limit, and no other eligible option can take the rest. ad_123 in New York can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_435"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 94.21
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 409.79
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_435"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.83
+     },
+     "spend_usd": 94.21
+    }
+   ],
+   "objective": "net_value",
+   "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 78
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "No, we can't commit the full $155 today. Fund ad_124 in New York with $77 and leave $78 unallocated, because ad_124 is capped at $77 by its current ad limit and no other eligible option can take the rest. It has the best net value per dollar, $409.79 from 12 confirmed outcomes (clearing the 10-outcome minimum), and its coastal collection return rate of 5.83% is under the 8% limit. Don't fund ad_123 yet, since its net value is still pending. Test: once ad_123's results are confirmed before 2026-06-20, fund it only if it beats ad_124 per dollar and stays under the 8% return limit."
+ }
+}

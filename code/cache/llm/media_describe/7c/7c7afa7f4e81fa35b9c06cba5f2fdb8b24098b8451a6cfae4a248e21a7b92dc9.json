@@ -1,0 +1,32 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "md5": "4bdaa3eeceeb4677a77871ceca6c9532"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "INTRODUCING",
+   "BATTLE ROYALE",
+   "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT). 18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+   "DRAFTKINGS",
+   "Official Daily Fantasy Partner of the NFL"
+  ],
+  "summary": "A vertical portrait static creative introducing 'Battle Royale' for DraftKings, using a dark scale-patterned background with orange and white accents. The title is the focal point, with a responsible-gaming disclaimer and DraftKings and NFL partner logos at the bottom. The supplied ad copy and 'Install Now' CTA are not visible in the image itself.",
+  "visual_details": [
+   "Dark background with a textured, scale-like pattern in black and dark gray",
+   "Orange horizontal band across the top with white uppercase 'INTRODUCING' text",
+   "Orange crown icon above the title",
+   "Large white bold 'BATTLE ROYALE' wordmark, stacked on two lines, with orange corner brackets framing it",
+   "Small gambling disclaimer and help-line text block in white at lower left",
+   "DraftKings logo in orange and white at lower right, next to the NFL shield logo",
+   "Centered vertical portrait layout with no people or product screenshots shown"
+  ]
+ }
+}

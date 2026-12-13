@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_597",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_11",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_642"
+     }
+    }
+   ],
+   "as_of": "2026-12-16",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-19",
+   "draft_rationale_from_code": "Fund ad_11 in Twin Cities with $62 (12 confirmed units so far, late gift fulfillment rate 3.54%). The other $63 stays unallocated because ad_11 is capped at $62 by its current ad limit, and no other eligible option can take the rest. ad_09 in Twin Cities can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "pending",
+      "unit": "count",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_642"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.96
+     },
+     "spend_usd": 87.76
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 12
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_642"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.54
+     },
+     "spend_usd": 87.76
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Can we commit the last $125 today? The client needs net fulfilled featured Apple units and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 63
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Commit $62 to ad_11 in Twin Cities today and leave the other $63 unallocated, so the full $125 is not committed. ad_11 has 12 confirmed units so far and a 3.54% late gift fulfillment rate, under the 6% limit. The trap to avoid is ad_09 in Twin Cities: its 2.96% fulfillment rate looks better, but its results are still pending, and we require at least 10 confirmed outcomes before funding an unproven option. ad_11 is capped at $62 by its current ad limit, and no other eligible option can absorb the rest, so the $63 waits and the decision deadline is 2026-12-19."
+ }
+}

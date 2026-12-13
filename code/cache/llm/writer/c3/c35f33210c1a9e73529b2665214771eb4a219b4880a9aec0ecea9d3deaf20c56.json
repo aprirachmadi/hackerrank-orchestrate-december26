@@ -1,0 +1,268 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_04",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_16",
+     "allocation_usd": 81,
+     "scope": {
+      "scope_id": "scope_69"
+     }
+    }
+   ],
+   "as_of": "2026-05-26",
+   "budget_usd": "165.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-28",
+   "draft_rationale_from_code": "Fund ad_16 in Seattle with $81 ($3.94 per order, seven-day uninstall rate 3.33%). The other $84 stays unallocated because Seattle is capped at $81, and no other eligible option can take the rest. ad_16 in Boston looks cheaper at $2 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_14 in Seattle is cheaper at $3.37 per order, but its seven-day uninstall rate is 18.42%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_14",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.37
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_69"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": false,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.42
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_16",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.94
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_69"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.33
+     },
+     "spend_usd": 67.0
+    },
+    {
+     "ad_variant_id": "ad_15",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.85
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_69"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": null,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 76.0
+    },
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.2
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_69"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.56
+     },
+     "spend_usd": 62.0
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.33
+     },
+     "qualifying_outcomes": 6,
+     "scope": {
+      "scope_id": "scope_69"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.56
+     },
+     "spend_usd": 68.0
+    },
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.44
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_103"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": false,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.24
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.29
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_103"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.5
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_15",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.5
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_103"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": null,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 78.0
+    },
+    {
+     "ad_variant_id": "ad_16",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.0
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_103"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.13
+     },
+     "spend_usd": 55.0
+    },
+    {
+     "ad_variant_id": "ad_14",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.29
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_103"
+     },
+     "secondary": {
+      "limit": 14.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.78
+     },
+     "spend_usd": 72.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Store ops needs a Seattle Starbucks booking today. One uninstall report will arrive tomorrow. Using only today's evidence, choose the pickup ad and check whether tomorrow's pending variant would beat it on cost per fulfilled order if that variant cleared the uninstall limit. Boston is closed for this buy. For this buy, a new customer counts once their first paid app order from an attributed install is fulfilled.",
+   "secondary_limit_pct": "14",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 84
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_16 in Seattle with $81 today and leave the other $84 unallocated. It has the lowest cost per order among eligible Seattle options at $3.94, and its seven-day uninstall rate of 3.33% is within the 14% limit. The cheaper Seattle option, ad_14 at $3.37 per order, fails the limit at 18.42%, and ad_16's $2 per order in Boston doesn't count because Boston is closed for this buy. Tomorrow's pending variant, ad_15 in Seattle at $5.85 per order, would not beat ad_16 on cost per order even if it clears the uninstall limit, so there is no reason to hold budget for it. No test is proposed; the $84 stays in reserve."
+ }
+}

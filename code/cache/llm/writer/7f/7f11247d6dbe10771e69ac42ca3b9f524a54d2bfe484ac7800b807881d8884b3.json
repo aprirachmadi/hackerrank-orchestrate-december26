@@ -1,0 +1,164 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_305",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-01-29",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_305",
+     "finding": "Arm_01 (ad_213) spent $689.43 for 49 qualifying outcomes ($14.07 each); 42 of 476 = 8.82%, which meets the 12% limit. Arm_02 (ad_212) spent $689.43 for 36 qualifying outcomes ($19.15 each); 35 of 357 = 9.8%, which meets the 12% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_213 copy",
+      "ad_213 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per confirmed eligible kit request and kit eligibility rejection rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_213",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+     "source_id": "ad_213"
+    }
+   ],
+   "decision_deadline": "2026-02-01",
+   "draft_rationale_from_code": "Hold the full $120 for now: no eligible ad's served creative meets the signed creative requirement. ad_212 is held back because what played does not meet that note: The still shows a dresser tipped forward with drawers pulled out and no burned-in anchoring safety headline or model-check caption anywhere on the…. ad_213 is held back because what played does not meet that note: The only burned-in text is the headline \"Anchoring furniture keeps homes safer\"; no model-check caption such as \"Check your dresser model\" appears on…. The completed test ($14.07 versus $19.15 per kit request) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_212",
+     "evidence": "The still shows a dresser tipped forward with drawers pulled out and no burned-in anchoring safety headline or model-check caption anywhere on the frame, and the tilted dresser is the demonstration-only visual the note rules out.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1229",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_213",
+     "evidence": "The only burned-in text is the headline \"Anchoring furniture keeps homes safer\"; no model-check caption such as \"Check your dresser model\" appears on screen, and that copy exists only as the ad copy below the frame.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1229",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_213",
+     "on_screen_text": [
+      "Anchoring furniture keeps homes safer"
+     ],
+     "summary": "A vertical lifestyle ad showing a smiling woman holding a cordless drill beside a white dresser, with a child playing on the floor, under the headline \"Anchoring furniture keeps homes safer.\" The ad copy and \"Learn More\" CTA were supplied with the request and do not appear within the image itself.",
+     "visual_details": [
+      "Portrait-format still on a plain light-grey studio backdrop",
+      "Headline in white bold sans-serif text across the upper portion",
+      "Woman with short grey hair, hoop earrings, and a gold chain necklace, standing centre-frame with a neutral expression",
+      "She wears a rust-red knit cardigan over a blue floral-print top and maroon trousers",
+      "She holds a cordless drill with a black body and orange accents in one hand, with her arms crossed",
+      "White three-drawer dresser behind her on the left, with a lit table lamp on top",
+      "Small child with curly dark hair in a striped sweater sitting on the floor at lower left, playing with colourful wooden blocks",
+      "Scattered blocks in green, yellow, orange, and red on the floor in the lower left"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_213",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 14.07
+     },
+     "qualifying_outcomes": 49,
+     "scope": {
+      "scope_id": "scope_1229"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.82
+     },
+     "spend_usd": 689.43
+    },
+    {
+     "ad_variant_id": "ad_212",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 19.15
+     },
+     "qualifying_outcomes": 36,
+     "scope": {
+      "scope_id": "scope_1229"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.8
+     },
+     "spend_usd": 689.43
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "IKEA has a single New York wall-anchoring placement under review. Inspect the delivered safety artwork and apply the current trafficking note. State what the existing comparison supports and a next edit that can be tested inside the clearance. Count each eligible wall-anchoring kit request once after fulfillment confirms it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 120
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad copy line on ad_213 so it names the qualifying step directly, and keep everything else fixed.",
+    "reason": "This isolates the copy as the only change, using the line \"Check your dresser model before you request IKEA’s free wall-anchoring kit.\""
+   }
+  ],
+  "rationale": "Hold the full $120; nothing goes live today. Both served creatives fail the signed trafficking note: ad_212 shows a tilted dresser with no anchoring headline or model-check caption, and ad_213's only on-screen text is \"Anchoring furniture keeps homes safer.\" ad_213 won the completed test at $14.07 per confirmed kit request versus $19.15 for ad_212, with rejection rates of 8.82% and 9.8% under the 12% limit, but that gap came from the media asset alone and cannot clear either version. After a compliant version is signed off, test one rewritten copy line on ad_213 and switch only if cost per request falls while rejection stays at or below 12%."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_385",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_98",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_891"
+     }
+    }
+   ],
+   "as_of": "2026-10-15",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-19",
+   "draft_rationale_from_code": "Fund ad_98 in Texas with $65 ($7.98 per order, seven-day uninstall rate 6.45%). The other $65 stays unallocated because ad_98 is capped at $65 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.7
+     },
+     "qualifying_outcomes": 252,
+     "scope": {
+      "scope_id": "scope_890"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.12
+     },
+     "spend_usd": 1435.56
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.98
+     },
+     "qualifying_outcomes": 180,
+     "scope": {
+      "scope_id": "scope_891"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.45
+     },
+     "spend_usd": 1435.56
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for fulfilled first app orders before the next operating cutoff? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 65
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_98 in Texas with $65 and leave the other $65 unallocated, because ad_98 is capped at $65 by its current ad limit and no other eligible option can take the rest. Ad_98 delivers fulfilled first app orders at a cost per order of $7.98, with a 6.45% seven-day uninstall rate that is within the 10% limit. Ad_97 has a lower cost per order at $5.7 and a 6.12% uninstall rate, but it cannot absorb the remaining budget, so only $65 of additional spend is usable before the 2026-10-19 deadline. Do not treat the full $130 as available for fulfilled first app orders."
+ }
+}

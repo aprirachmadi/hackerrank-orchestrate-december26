@@ -1,0 +1,124 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_407",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_51",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1279"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_51 in the Northeast with $125 (the best net value per dollar, late gift delivery rate 4.92%). ad_50 is held back because what played does not meet that note: The ad and file name promote the Red Roof Cozy Cottage Starter Home, not the named Country Home play-focused creative, and nothing in the copy or… at 00:12.6. The placement approval requires the Country Home play-focused creative; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_50",
+     "evidence": "The ad and file name promote the Red Roof Cozy Cottage Starter Home, not the named Country Home play-focused creative, and nothing in the copy or visuals refers to Country Home.",
+     "requirement": "Country Home play-focused creative",
+     "scope_id": "scope_1279",
+     "timestamp": "00:12.6",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_51",
+     "evidence": "The ad is for the Country Home playset and shows characters playing inside it, but its dominant theme is a Christmas gift-giving story, and the approval's 'play-focused' description doesn't settle whether that counts as the named package.",
+     "requirement": "Country Home play-focused creative",
+     "scope_id": "scope_1279",
+     "timestamp": "00:03.8",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_51",
+     "on_screen_text": [
+      "Calico Critters® (logo, persistent on every frame)",
+      "00:25.1: \"Dramatization used for advertising purpose.\"",
+      "00:28.8: \"Red Roof Country Home Gift Set~Secret Attic Playroom~\"",
+      "00:28.8: \"Ensemble cadeau Maison de campagne au toit rouge\"",
+      "00:28.8: \"~ Salle de jeux secrète du grenier ~\"",
+      "00:28.8: Product box text reads \"Sylvanian Families\" and \"Red Roof Country Home\" / \"Secret Attic Playroom\"; green \"EPOCH\" logo at lower right"
+     ],
+     "summary": "A vertical holiday-themed video ad for the Calico Critters Red Roof Country Home Gift Set (Secret Attic Playroom). It moves from dollhouse and attic scenes through snowy outdoor and indoor Christmas moments, then ends with a product box shot carrying the set name in English and French and an EPOCH logo. A disclaimer about dramatization appears mid-video. The ad copy and CTA (\"Shop Now\") supplied with the request do not appear as on-screen text in these frames.",
+     "visual_details": [
+      "00:00.1: Blurred cream-and-red dollhouse with a red roof, shown on a red snowflake-patterned border",
+      "00:03.8: Cutaway dollhouse showing an attic with a red roof, a hamster figure in a bathtub, rabbit figures, a ladder, and a table lamp",
+      "00:08.8: Koala figure in a pink dress riding a yellow wagon pulled by a white fennec fox figure in blue bottoms; blurred rabbit in red dress behind",
+      "00:12.6: Outdoor snowy scene with green shrubs; koala, grey cat, white cats, elephant, reindeer and squirrel figures holding wrapped gifts in red, gold, pink and green paper",
+      "00:16.3: Black toy grand piano with sheet music; chocolate rabbit figure in red polka-dot dress, white fennec fox, and elephant figure",
+      "00:20.1: Indoor room with a small decorated Christmas tree, tinsel, pink sofa, and figures including a white cat, grey elephant, rabbit, koala and squirrel",
+      "00:25.1: Night scene through arched windows showing a crescent moon, with two rabbit figures looking out",
+      "00:28.8: Product box on a blurred background with warm bokeh lights and a small green tree edge; box art shows the multi-storey pink-roofed dollhouse with figures",
+      "Overall: Red snowflake-patterned border frame with the logo at top throughout; product shots use a 9:16 vertical layout"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 1315.51
+     },
+     "qualifying_outcomes": 77,
+     "scope": {
+      "scope_id": "scope_1279"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.77
+     },
+     "spend_usd": 686.49
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 1315.51
+     },
+     "qualifying_outcomes": 77,
+     "scope": {
+      "scope_id": "scope_1279"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.92
+     },
+     "spend_usd": 686.49
+    }
+   ],
+   "objective": "net_value",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would a delivery promise callout help late gift shoppers? Placement approval requires the shipped creative to use Country Home play-focused creative. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_51 in the Northeast with $125, as the only ad that could pass the placement review. It ties ad_50 on net value ($1315.51 from 77 qualifying outcomes on $686.49 spend) and has the better late gift delivery rate, 4.92% against the 8% limit. Hold ad_50 back because it promotes the Red Roof Cozy Cottage Starter Home and never mentions Country Home. Keep visible the playset scenes and the 00:28.8 product box naming the Red Roof Country Home Gift Set, since approval is unclear on whether ad_51's Christmas gift story counts as play-focused. Nothing in the data tests a delivery promise callout, so treat it as an untested idea."
+ }
+}

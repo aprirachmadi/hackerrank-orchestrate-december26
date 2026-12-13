@@ -1,0 +1,38 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "md5": "22854fb9ad2d18aa58ef36af9e720385"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "ALL OF AMUL.",
+   "ALL IN ONE PLACE.",
+   "Amul",
+   "Amul Milk",
+   "Amul",
+   "Milk",
+   "AMUL PARLOUR NOW OPEN AT",
+   "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+  ],
+  "summary": "A static social-style ad for Amul Parlour in Parbhani, Maharashtra. It shows a red Amul kiosk with a striped awning, Amul Milk banners and staff against a light blue sky, with the headline 'ALL OF AMUL. ALL IN ONE PLACE.' and the address 'VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401'. The supplied ad copy (not visible in the image) reads: 'Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.' The CTA is 'Learn more'.",
+  "visual_details": [
+   "Light blue sky background with two white stylised clouds",
+   "Red Amul kiosk, front-on and centred, with a red 'Amul' sign board on top",
+   "Red-and-white striped awning over the kiosk front",
+   "Cartoon girl mascot in a white polka-dot dress holding a tray, on the sign",
+   "Two 'Amul Milk' banners with a blue-haired cartoon child, one on each side of the counter opening",
+   "Two staff in red shirts and red caps behind the counter",
+   "Shelves stocked with jars and packaged products inside the kiosk, plus a glass display fridge with packs at the lower right",
+   "Red map-pin icon above the address text",
+   "White curved band holding the text, with a red-and-white polka-dot border along the bottom",
+   "Red, white and blue colour palette throughout"
+  ]
+ }
+}

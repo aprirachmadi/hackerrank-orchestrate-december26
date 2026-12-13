@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_332",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_46",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_1411"
+     }
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_1412"
+     }
+    }
+   ],
+   "as_of": "2026-08-19",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_46",
+      "ad_46 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per unique confirmed AI factory guide download and failed guide delivery rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “should the sizing guide show its audience more explicitly?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_46",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (should the sizing guide show its audience more explicitly) and keep the rest of ad_46 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "should the sizing guide show its audience more explicitly?",
+     "source_id": "ad_46"
+    }
+   ],
+   "decision_deadline": "2026-08-22",
+   "draft_rationale_from_code": "Fund ad_46 in the Northeast with $70 ($4.83 per download, failed guide delivery rate 3.03%) and ad_47 in the West Coast with $35 ($6.45 per download, failed guide delivery rate 5.26%). The other $15 stays unallocated because the shared $105 cap on ad_46 and ad_47 is used up. The draft test (“should the sizing guide show its audience more explicitly?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_46 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.83
+     },
+     "qualifying_outcomes": 96,
+     "scope": {
+      "scope_id": "scope_1411"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.03
+     },
+     "spend_usd": 464.12
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.45
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_1412"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.26
+     },
+     "spend_usd": 464.12
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $120 left. How many dollars can go into next week’s budget to support unique confirmed AI factory guide downloads, and how would you test the second variant later? The shared cap covers ad_46 and ad_47 together. The shared cap published and effective on 2026-08-12 was $128. The shared cap published and effective on 2026-08-18 is $105. The draft creative question is ‘should the sizing guide show its audience more explicitly?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the sizing guide so it shows its audience more explicitly, keeping everything else in ad_46 fixed.",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_46 in the Northeast with $70 and ad_47 in the West Coast with $35, which uses the $105 shared cap published on 2026-08-18 and ignores the superseded $128 cap. That leaves $15 unallocated, so $105 of the $120 can go into next week's budget. ad_46 delivers unique confirmed AI factory guide downloads at $4.83 with a 3.03% failed guide delivery rate, versus $6.45 and 5.26% for ad_47, and both are under the 8% limit. The sizing-guide question is awaiting approval and does not change today's spend. Once approved, run two arms on ad_46 that differ only in that change, and switch only if cost per download falls while failed delivery stays at or below 8%."
+ }
+}

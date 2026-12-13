@@ -1,0 +1,14 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\nCTA: Schedule a test post",
+  "media": [],
+  "requirement": "scheduled-post preview wording with checklist"
+ },
+ "result": {
+  "evidence": "The text-only ad copy contains the required scheduled-post preview wording ('Open on the scheduled post preview') together with the 'Scheduling checklist' element, and the CTA matches the package theme.",
+  "timestamp": "n/a",
+  "verdict": "pass"
+ }
+}

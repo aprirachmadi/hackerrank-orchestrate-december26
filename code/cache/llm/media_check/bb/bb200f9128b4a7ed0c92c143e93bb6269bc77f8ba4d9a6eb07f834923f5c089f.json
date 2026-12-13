@@ -1,0 +1,35 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Use the assigned Stripe Payment Link to complete a test-mode checkout.\nCTA: Sign Up",
+  "media": [
+   {
+    "file": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "frames": [
+     21.05,
+     21.55,
+     22.05,
+     22.55,
+     23.05,
+     23.55,
+     24.05,
+     24.55,
+     25.05,
+     25.55
+    ],
+    "md5": "810d62b5cbafbafc0673a50a99bb759f",
+    "window": [
+     21000,
+     25800
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "Frame at 00:24.1 shows a readable checkout with a 'Payment method' list containing Card, AU BECS Direct Debit, WeChat and Alipay, plus a 'Continue with Alipay' button.",
+  "timestamp": "00:24.1",
+  "verdict": "pass"
+ }
+}

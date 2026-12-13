@@ -1,0 +1,35 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\nCTA: Book Now",
+  "media": [
+   {
+    "file": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+    "md5": "f6f220847658ab380da64a669f172c08"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "DO MORE. BOOK A 72HR TEST DRIVE.",
+   "FORD RANGER® PLUG-IN HYBRID",
+   "Colour coded door handles not UK specification",
+   "READY SET Ford",
+   "2026 Ford PHEV (circular badge, top left)",
+   "WHICH? CAR OF THE YEAR 2020 (award badge, top left; small print partly illegible)"
+  ],
+  "summary": "Vertical portrait ad for the Ford Ranger Plug-In Hybrid promoting a 72-hour test drive. The photo shows an orange Ranger on a misty, wet landscape, with a bold blue headline \"DO MORE. BOOK A 72HR TEST DRIVE.\" on black below. Badges for the 2026 Ford PHEV and a Which? award appear top left, and a UK-specification disclaimer and the READY SET Ford logo sit at the bottom. The supplied ad copy (\"Take the road less paved...\") and the \"Book Now\" CTA do not appear in the image itself, so they may be in the surrounding placement rather than the creative.",
+  "visual_details": [
+   "Orange Ford Ranger pickup truck in three-quarter front view, positioned left of centre on a wet, reflective dark surface",
+   "Misty, overcast green hillside and mountain landscape behind the vehicle",
+   "Pale, grey sky with low cloud",
+   "Upper section is a photograph; lower section is a solid black panel with the text",
+   "Large bold blue sans-serif headline spanning the width of the black panel",
+   "Ford Ranger wordmark and model name in white, left-aligned below the headline",
+   "READY SET Ford logo in white, right-aligned",
+   "Circular 2026 Ford PHEV badge and rectangular Which? Car of the Year award badge overlaid on the top-left of the photo",
+   "Vertical portrait layout, approximately 9:16 proportions"
+  ]
+ }
+}

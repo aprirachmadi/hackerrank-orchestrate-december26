@@ -1,0 +1,189 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_170",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_107",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1149"
+     }
+    }
+   ],
+   "as_of": "2026-10-25",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_107 opening",
+      "ad_107 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per first completed assigned test-mode checkout and live mode misrouting rate stays at or below 2% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_107",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 3.35% click rate in delivery_2057, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Square ad_110 opens: “Square makes it easy to get your business set up and ready to take payments.”",
+     "source_id": "ad_110"
+    }
+   ],
+   "decision_deadline": "2026-10-28",
+   "draft_rationale_from_code": "Fund ad_107 in US Eastern with $140 ($4.75 per checkout, live-mode misrouting rate 0%). The Square ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Square makes it easy to get your business set up and ready to take payments.”. Next, test the opening line of copy on its own: current ad_107 opening against ad_107 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_107",
+     "on_screen_text": [
+      "00:00.1 caption: 'I WAS'",
+      "00:02.0 caption: 'CONSULTING'",
+      "00:05.8 caption: 'WORK.'",
+      "00:07.8 UI title: 'Create a payment link'",
+      "00:07.8 UI fields: 'Select type: Products or subscriptions', 'Product', 'Add recommended products', 'Options: Collect tax automatically, Collect customers' addresses, Require customers to provide a phone number, Limit the number of payments', 'Advanced options'",
+      "00:07.8 UI preview: 'Digital Brand Marketing Landing', 'Product name', 'A$0.00'",
+      "00:07.8 caption: 'LITERALLY'",
+      "00:11.6 UI modal: 'Add a product', 'Name (required): Consulting Session - 60 Minutes', 'Description: One-on-one Zoom strategy call. Includes a session recording and follow-up notes.', 'Pricing: $299.00 AUD, One-off, Default', 'Cancel', 'Add'",
+      "00:11.6 caption: 'THE CLIENT'",
+      "00:13.6 UI title: 'Consulting Session - 60 Minutes for $299.00 AUD'",
+      "00:13.6 UI: 'https://buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00', 'Copied', 'URL parameters', 'Products: Consulting Session - 60 Minutes, Quantity 1, $299.00 AUD', 'Payment methods: Card, Apple Pay, Klarna'",
+      "00:13.6 caption: 'HERE'S'",
+      "00:17.4 web mockup headline: 'Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns'",
+      "00:17.4 web mockup subline: 'Melbourne Based Growth-Driven Digital Marketing Consultant, Rated 5/5 by 20+ clients.'",
+      "00:17.4 web mockup card: 'Book a Consultation', 'Consulting Session - 60 Minutes', 'A$299', 'Book a Consultation'",
+      "00:17.4 caption: 'WEBSITE,'",
+      "00:19.4 phone UI: 'Add link', 'URL: https://buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00', 'Title: Book Consultation'",
+      "00:19.4 caption: 'SOCIAL'",
+      "00:23.2 checkout UI: 'Pay with link', 'Email', 'Payment method: Card, AU BECS Direct Debit, WeChat, Alipay', 'Generate QR code', 'Powered by stripe | Terms | Privacy'",
+      "00:23.2 caption: 'CARDS,'",
+      "00:25.1 checkout UI: 'Continue with Alipay'",
+      "00:25.1 caption: 'METHODS.'",
+      "00:27.1 dashboard UI: 'Your overview', 'Gross volume A$498.00', 'Net volume from sales A$479.97', 'API keys', 'Publishable key', 'Secret key'",
+      "00:27.1 caption: 'EVERYTHING'",
+      "00:30.9 dashboard UI: 'Failed payments', 'New customers', 'Top customers by spend'",
+      "00:30.9 caption: 'AND'",
+      "00:32.9 caption: 'I WENT'",
+      "00:36.7 caption: 'I PROCESSED'",
+      "00:38.6 caption: 'COUNTRIES.'",
+      "00:42.5 caption: 'PAYMENT'",
+      "00:44.4 caption: 'NEEDS'"
+     ],
+     "summary": "A vertical short-form ad in which a consultant walks viewers through a Stripe Payment Link workflow for selling a 60-minute consulting session at A$299. It alternates talking-head footage with screen recordings of creating a product, copying the link, adding it to a website or social profile, and reviewing checkout payment methods and dashboard metrics. The supplied ad copy asks viewers to try the Payment Link workflow in test mode, share a link, open it as a customer, and complete a first test checkout, with a 'Sign Up' call to action.",
+     "visual_details": [
+      "Talking-head man in a black crewneck with clear rectangular glasses and a grey denim cap with gold lettering, shot close-up against a beige wall with white shelving and a red box, framed vertically (9:16).",
+      "Picture-in-picture layout: screen recordings of Stripe dashboards fill the top half at 00:07.8 to 00:30.9, while the speaker stays in the bottom half.",
+      "Stripe payment link creation flow: product type dropdown, product search field, toggles for tax and address collection, and a blue-highlighted 'Add' button with a cursor.",
+      "Payment link detail page showing a copied URL with a 'Copied' tooltip and a product row for the 60-minute consulting session.",
+      "Branded mockup of a dark-background website with a blue-highlighted 'AI & Automation' phrase, a white booking card with a blue calendar-and-camera icon, and a blue 'Book a Consultation' button.",
+      "Phone mockup at 9:41 showing an 'Add link' screen with the Stripe URL and the title 'Book Consultation'.",
+      "Checkout page mockups with a green 'Pay with link' button, payment method radio options, and a blue CTA that changes from 'Generate QR code' to 'Continue with Alipay'.",
+      "Stripe dashboard overview with purple line charts for gross and net volume, failed payments, new customers, and top customers panels, all with blurred figures.",
+      "Bold white captions in black rounded pill labels appear throughout the spoken segments.",
+      "Overall style is fast-paced, casual, and educational, with quick cuts between webcam footage and screen captures."
+     ]
+    },
+    {
+     "ad_id": "ad_110",
+     "on_screen_text": [
+      "Easy to set up. Ready to sell."
+     ],
+     "summary": "A minimal Square ad with a white top panel reading \"Easy to set up. Ready to sell.\" above a warm, motion-blurred photo of a café or shop counter where staff serve a customer beside a card reader. The ad copy and \"See details\" CTA were supplied separately and do not appear in the image.",
+     "visual_details": [
+      "Portrait layout, about 480x600 px.",
+      "Small black square logo mark in the top-left corner above the headline.",
+      "Headline in black sans-serif text on a plain white top section, set in two lines.",
+      "Bottom half is a warm, motion-blurred photo of a shop or café counter.",
+      "A smiling woman with glasses and a dark apron holds a white paper item or bag at the counter.",
+      "A smiling man in a dark green shirt stands in the background.",
+      "Foreground left shows a blurred person in a sage-green jacket; foreground right shows a blurred arm in blue sleeves.",
+      "A black card reader or tablet sits on the counter.",
+      "A red-and-white checkered basket holds baked goods, and a small card lies on the counter at bottom right.",
+      "Shelves with items are visible on the right side of the background.",
+      "Overall palette is white, black, and warm amber/brown tones."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.75
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_1149"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 427.85
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.11
+     },
+     "qualifying_outcomes": 70,
+     "scope": {
+      "scope_id": "scope_1149"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 427.85
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Square to set an engagement target for the next creative test? Which client spend still makes sense for first completed assigned test-mode checkouts? Use delivery_2057 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line for ad_107 in the style of Square's first line, \"Square makes it easy to get your business set up and ready to take payments,\" while keeping the offer, CTA and audience fixed.",
+    "reason": "The Square ad drew a 3.35% click rate in delivery_2057, but it ran a different flight and offer, so it is an idea source rather than a target."
+   }
+  ],
+  "rationale": "Fund ad_107 in US Eastern with the full $140, since it produced 90 first completed test-mode checkouts at $4.75 each with a 0% live-mode misrouting rate. Square cannot set an engagement target for the next test, because its ad ran a different flight and offer, so it is only an idea source. Borrow its short, direct opening line, \"Square makes it easy to get your business set up and ready to take payments,\" and test it against the current ad_107 opening with the offer, CTA, audience, and spend per arm held fixed. Switch only if the new opening lowers the cost per first completed test-mode checkout while live-mode misrouting stays at or below 2% after both arms settle, with a decision due 2026-10-28."
+ }
+}

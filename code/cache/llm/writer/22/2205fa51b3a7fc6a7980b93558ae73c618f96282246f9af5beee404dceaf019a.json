@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_274",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_01",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1202"
+     }
+    }
+   ],
+   "as_of": "2026-01-31",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-03",
+   "draft_rationale_from_code": "Fund ad_01 in New York City with $120 ($6.30 per kit request, kit eligibility rejection rate 9.09%). delivery_2132 ran in a New York City scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.3
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_1202"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 504.15
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.4
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_1202"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.23
+     },
+     "spend_usd": 504.15
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified eligible kit requests? Use delivery_2132 as the reference extract for this review. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_01 in New York City with the full $120 budget. It produced 80 qualifying outcomes at $6.30 per confirmed eligible kit request, and its kit eligibility rejection rate of 9.09% is under the 12% limit. Do not use delivery_2132 as a benchmark: it ran in a New York City scope that is not eligible for this buy, so its stronger-looking results are context only. Count each eligible wall-anchoring kit request once, after fulfillment confirms it. ad_05 was not funded because it came in at $8.40 per request with a 9.23% rejection rate."
+ }
+}

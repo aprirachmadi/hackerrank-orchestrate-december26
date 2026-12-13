@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "md5": "f229be779dd8edd035378fc4ed873b72"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "RENAULT",
+   "KANGOO VAN",
+   "KANGOO VAN"
+  ],
+  "summary": "A clean studio product shot of a white Renault Kangoo Van on a grey gradient background, with the 'RENAULT KANGOO VAN' title top left and the Renault diamond logo bottom right. The supplied ad copy (about the Kangoo E-Tech electric van and a test drive) and the 'Learn More' CTA are not visible in this still image.",
+  "visual_details": [
+   "Vertical (portrait) still, roughly 9:16 framing, with a grey gradient studio backdrop that darkens toward the bottom.",
+   "Single white Renault Kangoo Van shown in a three-quarter front view, centred slightly right of the frame.",
+   "Van has a black front bumper, silver lower skid plate, a 'KANGOO VAN' badge on the front, and LED headlights.",
+   "Black wing mirror, black roof antenna, and dark alloy-style wheels.",
+   "Soft spotlight and floor shadow beneath the van.",
+   "Large white outlined Renault diamond logo in the lower right.",
+   "White sans-serif headline text in the upper left corner.",
+   "No people, product close-ups, prices, or CTA button visible in the image."
+  ]
+ }
+}

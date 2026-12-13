@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_251",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_183",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_235"
+     }
+    }
+   ],
+   "as_of": "2026-05-08",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_251",
+     "finding": "Arm_01 (ad_127) spent $596.40 for 98 qualifying outcomes ($6.09 each); 40 of 455 = 8.79%, which meets the 10% limit. Arm_02 (ad_183) spent $596.40 for 161 qualifying outcomes ($3.70 each); 35 of 399 = 8.77%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_183 copy",
+      "ad_183 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained order with featured Creme Bar and featured bar substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_183",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+     "source_id": "ad_183"
+    }
+   ],
+   "decision_deadline": "2026-05-12",
+   "draft_rationale_from_code": "Fund ad_183 in the Northeast with $160 ($3.70 per order, featured bar substitution rate 8.77%). The completed test ($6.09 versus $3.70 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_183 copy against ad_183 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.09
+     },
+     "qualifying_outcomes": 98,
+     "scope": {
+      "scope_id": "scope_235"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.79
+     },
+     "spend_usd": 596.4
+    },
+    {
+     "ad_variant_id": "ad_183",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.7
+     },
+     "qualifying_outcomes": 161,
+     "scope": {
+      "scope_id": "scope_235"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.77
+     },
+     "spend_usd": 596.4
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Review the A/B report for retained orders containing a featured Creme Bar. Can the team apply the proposed creative edit in Northeast before the next flight? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line 'Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order' so it names the qualifying step directly, keeping everything else in ad_183 fixed.",
+    "reason": "This isolates the copy as the only change in the test."
+   }
+  ],
+  "rationale": "Fund ad_183 in the Northeast with $160 now. It delivered retained orders with a featured Creme Bar at $3.70 each, versus $6.09 for ad_127, and its featured bar substitution rate of 8.77% is under the 10% limit. The completed test changed only the opening line of copy, so that gap can be credited to the copy change. The rewritten line has not been tested, so it should not go live in the Northeast before the next flight; keep the current ad_183 copy. To settle it, run the current copy against ad_183 with one rewritten line, with equal spend per arm, and switch only if cost per retained order falls while the featured bar substitution rate stays at or below 10%. Decide by 2026-05-12."
+ }
+}

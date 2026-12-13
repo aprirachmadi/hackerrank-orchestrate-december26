@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_212",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_772"
+     }
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_773"
+     }
+    }
+   ],
+   "as_of": "2026-06-18",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-21",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $77 (the best net value per dollar, coastal collection return rate 6.25%) and ad_124 in Massachusetts with $35 (the best net value per dollar, coastal collection return rate 4.55%). The other $43 stays unallocated because ad_123 is capped at $77 by its current ad limit and Massachusetts is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3386.24
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_772"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 1233.76
+    },
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6158.24
+     },
+     "qualifying_outcomes": 176,
+     "scope": {
+      "scope_id": "scope_772"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 1233.76
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 1923.13
+     },
+     "qualifying_outcomes": 77,
+     "scope": {
+      "scope_id": "scope_773"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.55
+     },
+     "spend_usd": 1310.87
+    }
+   ],
+   "objective": "net_value",
+   "question": "The latest performance deck credits one creative for net contribution from retained Coastal Collection orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 43
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_123 in New York with $77 and ad_124 in Massachusetts with $35, leaving $43 unallocated ahead of the 2026-06-21 deadline. ad_123 is the version to back: in New York it produced $6158.24 in net value from 176 qualifying outcomes on the same $1233.76 spend where ad_124 produced $3386.24 from 110 outcomes, and its coastal collection return rate of 6.25% is under the 8% limit. ad_124 is still worth funding in Massachusetts, where it returned $1923.13 from 77 outcomes at a 4.55% return rate. The $43 stays unallocated because ad_123 is capped at $77 by its current ad limit, Massachusetts is capped at $35, and no other eligible option can take the rest."
+ }
+}

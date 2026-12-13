@@ -1,0 +1,202 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_376",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_205",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1263"
+     }
+    }
+   ],
+   "as_of": "2026-10-23",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_376",
+     "finding": "Arm_01 (ad_204) spent $362.20 for 34 qualifying outcomes ($10.65 each); 0 of 275 = 0.0%, which meets the 2% limit. Arm_02 (ad_205) spent $362.20 for 46 qualifying outcomes ($7.87 each); 0 of 220 = 0.0%, which meets the 2% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "CTA “Learn More” versus “Sign Up”",
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:24.4–00:25.8 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed assigned test-mode checkout and live mode misrouting rate stays at or below 2% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_205",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:24.4–00:25.8 moment.",
+     "reason": "That segment drew 21 CTA clicks from 4042 playbacks (0.52 per 100) versus 0.23 in the current opening.",
+     "reference": "00:24.4–00:25.8",
+     "source_id": "video-segment_584"
+    }
+   ],
+   "decision_deadline": "2026-10-26",
+   "draft_rationale_from_code": "Fund ad_205 in US Eastern with $140 ($7.87 per checkout, live-mode misrouting rate 0%). The ad_205 creative that played meets the signed creative note: Frame at 00:24.1 shows a readable checkout with a 'Payment method' list containing Card, AU BECS Direct Debit, WeChat and Alipay, plus a 'Continue… at 00:24.1. ad_204 is held back because what played does not meet that note: Every played frame shows only the static line \"Start selling in minutes with payment links\" on a plain purple background, with no checkout example… at 00:20.8. The completed test ($10.65 versus $7.87 per checkout) changed the CTA (“Learn More” versus “Sign Up”) and also the media asset, so the result can’t be credited to one edit.",
+   "media": [
+    {
+     "ad_id": "ad_204",
+     "evidence": "Every played frame shows only the static line \"Start selling in minutes with payment links\" on a plain purple background, with no checkout example and no payment-method list visible.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1263",
+     "timestamp": "00:20.8",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_205",
+     "evidence": "Frame at 00:24.1 shows a readable checkout with a 'Payment method' list containing Card, AU BECS Direct Debit, WeChat and Alipay, plus a 'Continue with Alipay' button.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1263",
+     "timestamp": "00:24.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_205",
+     "on_screen_text": [
+      "00:00.1 I WAS",
+      "00:02.0 CONSULTING",
+      "00:05.8 WORK.",
+      "00:07.8 LITERALLY",
+      "00:07.8 Create a payment link / Select type / Products or subscriptions / Product / Add recommended products / Options / Collect tax automatically / Collect customers' addresses / Require customers to provide a phone number / Limit the number of payments / Advanced options / Preview / A$0.00",
+      "00:11.6 THE CLIENT",
+      "00:11.6 Add a product / Name (required): Consulting Session - 60 Minutes / Description: One-on-one Zoom strategy call. Includes a session recording and follow-up notes. / Pricing: $299.00 AUD, Default, One-off / Add another price / Cancel / Add",
+      "00:13.6 HERE'S",
+      "00:13.6 Copied / Consulting Session - 60 Minutes for $299.00 AUD / Copy and share to start accepting payments with this link. / https://buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00 / URL parameters / Overview / Payment methods / Payment information is not collected at checkout when the total is free. / Card, Apple Pay, Klarna / Manage",
+      "00:17.4 Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns",
+      "00:17.4 Melbourne Based Growth-Driven Digital Marketing Consultant, Rated 5/5 by 20+ clients.",
+      "00:17.4 Book a Consultation / Consulting Session - 60 Minutes / A$299 / Book a Consultation",
+      "00:17.4 WEBSITE,",
+      "00:19.4 SOCIAL",
+      "00:19.4 9:41 / Add link / URL: https://buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00 / Title: Book Consultation",
+      "00:23.2 CARDS,",
+      "00:23.2 Pay with link / Or / Email / email@example.com / Payment method / Card / AU BECS Direct Debit / WeChat / You will be shown a QR code to scan using WeChat / Alipay / Generate QR code / Powered by stripe / Terms / Privacy",
+      "00:25.1 METHODS.",
+      "00:25.1 Continue with Alipay / Powered by stripe / Terms / Privacy",
+      "00:27.1 EVERYTHING",
+      "00:27.1 Your overview / Gross volume A$498.00 / Net volume from sales A$479.97 / API keys / Publishable key / Secret key / $498.00 / $479.97",
+      "00:30.9 AND",
+      "00:30.9 Failed payments / New customers 2 / Top customers by spend",
+      "00:32.9 I WENT",
+      "00:36.7 I PROCESSED",
+      "00:38.6 COUNTRIES.",
+      "00:42.5 PAYMENT",
+      "00:44.4 NEEDS"
+     ],
+     "summary": "A talking-head video by a Melbourne digital marketing consultant walks through creating a Stripe payment link for a $299 AUD 60-minute consulting session, then adding it to a website booking button and a social link-in-bio. It shows several supported payment methods (cards, WeChat, Alipay, Direct Debit) and a Stripe dashboard with sales and customer metrics. The CTA visible on screen is 'Book a Consultation'; the supplied CTA 'Sign Up' and the ad copy about a test-mode checkout do not appear on screen. The test_ prefix in the payment link URL is visible.",
+     "visual_details": [
+      "00:00.1 to 00:44.4: Talking-head footage of a man in a black crew-neck top, clear rectangular glasses, and a dark grey denim cap with gold embroidered lettering, in a casual home setting with a beige wall, white shelving, a red box, and a ceiling light.",
+      "00:07.8 to 00:30.9: Split-screen layout with a screen recording of Stripe (white UI) in the top half and the presenter's face in the bottom half.",
+      "00:07.8: Stripe 'Create a payment link' form with a mouse cursor in the Product field and a grey preview panel showing A$0.00.",
+      "00:11.6: Stripe 'Add a product' modal with a calendar-and-video icon (\"60\") as the product image and a purple 'Add' button being clicked.",
+      "00:13.6: Stripe payment link page showing the link with a 'Copied' tooltip and a cursor over the copy icon.",
+      "00:17.4: Dark-background landing page mockup with a bold white headline, a blue highlighted 'AI & Automation' phrase, a 'Book a Consultation' card with a blue button and a cursor, and payment-logo icons.",
+      "00:19.4: Phone mockup (9:41 status bar) showing an 'Add link' screen with the Stripe URL and the title 'Book Consultation'.",
+      "00:23.2 to 00:25.1: Stripe-hosted checkout mockups on white backgrounds with a green 'Pay with link' button, payment-method radio buttons, and a cursor selecting Alipay, then a blue 'Continue with Alipay' button.",
+      "00:27.1 to 00:30.9: Stripe dashboard screens with line charts, metric cards, and API key fields.",
+      "Caption style: bold white uppercase text in black rounded pill labels, placed near the bottom or chest area of the frame.",
+      "Editing: quick cuts between talking head, screen recordings, and UI mockups; no product packaging or people other than the presenter."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_205",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.87
+     },
+     "qualifying_outcomes": 46,
+     "scope": {
+      "scope_id": "scope_1263"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 362.2
+    },
+    {
+     "ad_variant_id": "ad_204",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.65
+     },
+     "qualifying_outcomes": 34,
+     "scope": {
+      "scope_id": "scope_1263"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 362.2
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Stripe needs one US Eastern Payment Link placement. Compare the video viewers received with the current account clearance, then separate the A/B result from the effect of any single element. Give a controlled follow-up for the approved version. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_205 video with the 00:24.4–00:25.8 moment.",
+    "reason": "That segment drew 21 CTA clicks from 4042 playbacks (0.52 per 100) versus 0.23 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_205 with $140 in US Eastern: it cost $7.87 per first completed test-mode checkout versus $10.65 for ad_204, with 0.0% live-mode misrouting. ad_204 stays out because its footage shows only a static purple line, failing the signed checkout requirement; ad_205 passes at 00:24.1, with a payment-method list showing Card, AU BECS Direct Debit, WeChat and Alipay. The gap can't be credited to one edit, since the CTA and media asset both changed. Next, test the 00:24.4–00:25.8 opening against the current one, keeping everything else fixed, and switch only if cost per checkout falls and misrouting stays at or below 2%."
+ }
+}

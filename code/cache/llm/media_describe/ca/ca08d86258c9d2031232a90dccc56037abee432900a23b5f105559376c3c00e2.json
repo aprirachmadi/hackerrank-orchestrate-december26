@@ -1,0 +1,35 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Download the assigned Postman guide to managing API sprawl.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "md5": "3ee62d49bd463ae5eb3b77d423f6ccb1"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "POSTMAN",
+   "A faster way to tame API sprawl.",
+   "Platform engineering tips for a growing API footprint.",
+   "Read the guide",
+   "POSTMAN",
+   "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+  ],
+  "summary": "A square paid-social style ad for Postman promoting a financial services platform engineering guide. It features a bold headline about taming API sprawl, supporting copy about platform engineering tips, an orange 'Read the guide' button, and a book-cover mockup with a flat illustration. Note: the supplied ad copy and CTA ('Download the assigned Postman guide', 'Download') do not match the on-screen text, which reads 'Read the guide'.",
+  "visual_details": [
+   "Square 600x600 format with a white-to-peach gradient background that deepens to orange at the bottom left.",
+   "Postman logo at top left: orange circle with a white rocket icon, followed by the uppercase 'POSTMAN' wordmark.",
+   "Large bold black headline in the upper half, left-aligned.",
+   "Black body text in regular weight, left-aligned, beneath the headline.",
+   "Solid orange rectangular button with white text 'Read the guide' at lower left.",
+   "Right side shows a 3D-style book or guide cover mockup, white with an orange spine edge.",
+   "Cover contains a small Postman logo, orange title text, and a flat-style illustration.",
+   "Cover illustration includes a bank building icon, an orange hexagon with a blue checkmark badge, a dollar coin, a bar chart card, and a central orange pedestal with a rocket icon, connected by thin lines.",
+   "Illustrations use an orange, navy, and cream palette with thin outline strokes."
+  ]
+ }
+}

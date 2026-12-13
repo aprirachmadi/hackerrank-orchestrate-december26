@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_291",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_128",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_475"
+     }
+    }
+   ],
+   "as_of": "2026-05-07",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-11",
+   "draft_rationale_from_code": "Fund ad_128 in the Northeast with $160 ($88.40 projected net value from 36 orders, featured bar substitution rate 7.46%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 49.3
+     },
+     "projected_outcomes": 46,
+     "qualifying_outcomes": 308,
+     "scope": {
+      "scope_id": "scope_475"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 1059.52
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 88.4
+     },
+     "projected_outcomes": 36,
+     "qualifying_outcomes": 242,
+     "scope": {
+      "scope_id": "scope_475"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 1059.52
+    }
+   ],
+   "objective": "net_value",
+   "question": "A Hershey’s Northeast retail partner has approved one Creme Bar placement. Use the signed basket contribution, offer credit and media cost to choose which version to reserve, while protecting the featured bar substitution rate. Count one paid and fulfilled order if it retains a featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_128 in the Northeast with the full $160 budget. It projects $88.40 in net value from 36 orders, well above the $49.30 projected for ad_127, and its featured bar substitution rate of 7.46% is lower than ad_127's 7.69%, so it protects the featured Creme Bar better while staying under the 10% limit. Because the two options are full-budget alternatives, choosing ad_128 means ad_127 is not funded and no budget is left unallocated."
+ }
+}

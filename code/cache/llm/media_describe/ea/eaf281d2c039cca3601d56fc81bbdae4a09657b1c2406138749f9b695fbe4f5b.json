@@ -1,0 +1,32 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Square makes it easy to get your business set up and ready to take payments. Sign up and start selling today.\nCTA: See details",
+  "media": [
+   {
+    "file": "media/square/merchant-payment-setup-1430259711995845.jpg",
+    "md5": "b45790ae59554e46a044b97aeeb4353e"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Easy to set up. Ready to sell."
+  ],
+  "summary": "A minimal Square ad with a white top panel reading \"Easy to set up. Ready to sell.\" above a warm, motion-blurred photo of a café or shop counter where staff serve a customer beside a card reader. The ad copy and \"See details\" CTA were supplied separately and do not appear in the image.",
+  "visual_details": [
+   "Portrait layout, about 480x600 px.",
+   "Small black square logo mark in the top-left corner above the headline.",
+   "Headline in black sans-serif text on a plain white top section, set in two lines.",
+   "Bottom half is a warm, motion-blurred photo of a shop or café counter.",
+   "A smiling woman with glasses and a dark apron holds a white paper item or bag at the counter.",
+   "A smiling man in a dark green shirt stands in the background.",
+   "Foreground left shows a blurred person in a sage-green jacket; foreground right shows a blurred arm in blue sleeves.",
+   "A black card reader or tablet sits on the counter.",
+   "A red-and-white checkered basket holds baked goods, and a small card lies on the counter at bottom right.",
+   "Shelves with items are visible on the right side of the background.",
+   "Overall palette is white, black, and warm amber/brown tones."
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_505",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_117",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_975"
+     }
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_976"
+     }
+    }
+   ],
+   "as_of": "2026-07-15",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-18",
+   "draft_rationale_from_code": "Fund ad_117 in California with $75 ($3.62 per order, Soundgear Clips return rate 7.59%) and ad_118 in Florida with $35 ($7.70 per order, Soundgear Clips return rate 7.28%). The other $40 stays unallocated because ad_117 is capped at $75 by its current ad limit and Florida is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.44
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_975"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 587.07
+    },
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.62
+     },
+     "qualifying_outcomes": 162,
+     "scope": {
+      "scope_id": "scope_975"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.59
+     },
+     "spend_usd": 587.07
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.7
+     },
+     "qualifying_outcomes": 81,
+     "scope": {
+      "scope_id": "scope_976"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.28
+     },
+     "spend_usd": 623.7
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for retained Soundgear Clips orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 40
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_117 in California with $75 and ad_118 in Florida with $35, leaving $40 unallocated because no other eligible option can take it. ad_117 delivers the lowest cost per order at $3.62 across 162 qualifying outcomes, with a Soundgear Clips return rate of 7.59%, under the 10% limit. The trap is picking ad_118 on its $5.44 cost per order in California, since it is only funded in Florida at $7.70 per order, where it has 81 outcomes and a 7.28% return rate. No test is proposed."
+ }
+}

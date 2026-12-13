@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_580",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_82",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_634"
+     }
+    }
+   ],
+   "as_of": "2026-07-05",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-09",
+   "draft_rationale_from_code": "Fund ad_82 in Atlanta with $160 ($8.32 per order, substitution rate 8%). ad_81 in Chicago looks cheaper at $5.43 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_81 in Atlanta is cheaper at $5.88 per order, but its substitution rate is 11%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.88
+     },
+     "qualifying_outcomes": 204,
+     "scope": {
+      "scope_id": "scope_634"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.0
+     },
+     "spend_usd": 1198.68
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.32
+     },
+     "qualifying_outcomes": 144,
+     "scope": {
+      "scope_id": "scope_634"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 1198.68
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $160 when the client is optimizing for fulfilled first grocery orders and caps the substitution rate at 10%? Count one paid and fulfilled first grocery order per eligible customer.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_82 in Atlanta with the full $160 budget. It is the only creative that meets the 10% substitution cap, with a cost per order of $8.32, an 8% substitution rate, and 144 fulfilled first grocery orders. The trap is ad_81 in Atlanta, which looks cheaper at $5.88 per order but has an 11% substitution rate, so it does not qualify. The $5.43 figure for Chicago is also out because that region is not eligible."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Build the assigned starter workflow, check that it works, and verify the URL after you publish.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05
+    ],
+    "md5": "2597aa51ef9ae1b442caa4022fc9fd5c",
+    "window": [
+     0,
+     5200
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The group chat ('Anyone take my Thu close?', 'Running 10 late', 'Off Fri-Mon?') is shown with the caption 'Still sorting shifts in the group chat?' before the 'Ask Lovable...' build prompt appears.",
+  "timestamp": "00:00.1",
+  "verdict": "pass"
+ }
+}

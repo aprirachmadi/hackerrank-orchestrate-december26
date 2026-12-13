@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_320",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_117",
+     "allocation_usd": 55,
+     "scope": {
+      "scope_id": "scope_1407"
+     }
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "allocation_usd": 85,
+     "scope": {
+      "scope_id": "scope_1408"
+     }
+    }
+   ],
+   "as_of": "2026-07-14",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_117",
+      "ad_117 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible soundgear clips order and eligible soundgear clips return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “can the first shot show the ear fit while holding the use case fixed?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_117",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (can the first shot show the ear fit while holding the use case fixed) and keep the rest of ad_117 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "can the first shot show the ear fit while holding the use case fixed?",
+     "source_id": "ad_117"
+    }
+   ],
+   "decision_deadline": "2026-07-17",
+   "draft_rationale_from_code": "Fund ad_117 in California with $55 ($3.18 per order, Soundgear Clips return rate 6.45%) and ad_118 in Florida with $85 ($4.66 per order, Soundgear Clips return rate 6.67%). The other $10 stays unallocated because ad_117 is capped at $55 by its current ad limit and ad_118 is capped at $85 by its current ad limit, and no other eligible option can take the rest. The draft test (“can the first shot show the ear fit while holding the use case fixed?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_117 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.18
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_1407"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.45
+     },
+     "spend_usd": 349.35
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.66
+     },
+     "qualifying_outcomes": 75,
+     "scope": {
+      "scope_id": "scope_1408"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 349.35
+    },
+    {
+     "ad_variant_id": "ad_121",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.33
+     },
+     "qualifying_outcomes": 150,
+     "scope": {
+      "scope_id": "scope_1407"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.94
+     },
+     "spend_usd": 349.35
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $150 across the two approved markets for retained Soundgear Clips orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘can the first shot show the ear fit while holding the use case fixed?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 10
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the first shot of ad_117 so it shows the ear fit, keeping the use case the same and everything else in ad_117 fixed.",
+    "reason": "This answers the draft question (\"can the first shot show the ear fit while holding the use case fixed?\") directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_117 in California with $55 and ad_118 in Florida with $85, leaving $10 unallocated because both ads are at their ad limits. Both keep Soundgear Clips return rates under 10% (6.45% and 6.67%), with cost per order of $3.18 and $4.66. We avoided ad_121, which has the lowest cost per order at $2.33 but a 14.94% return rate. The ear-fit creative question is awaiting approval and doesn't change today's spend; once approved, test it on ad_117 with only that first shot changed, and switch only if cost per retained order falls while returns stay at or below 10%."
+ }
+}

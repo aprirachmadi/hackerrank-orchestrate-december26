@@ -1,0 +1,233 @@
+{
+ "kind": "writer_repair",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_21",
+  "draft": {
+   "creative": [],
+   "rationale": "Fund ad_92 in California with $99 and ad_94 in New York with $55, using the full $154 budget. Both pass the 10% Air Monarch IV return ceiling: ad_92 is at 5.88%, a cushion of 4.12 percentage points, and ad_94 is at 5.56%, a cushion of 4.44 percentage points. ad_96 in California is cheaper at $3.33 per order, but its 18.18% return rate fails the limit, and ad_93 in California can't be funded yet because its return rate is still pending. Guadalajara's $1.67 per order looks cheaper, but that area isn't eligible, so it doesn't count."
+  },
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 99,
+     "scope": {
+      "scope_id": "scope_68"
+     }
+    },
+    {
+     "ad_variant_id": "ad_94",
+     "allocation_usd": 55,
+     "scope": {
+      "scope_id": "scope_08"
+     }
+    }
+   ],
+   "as_of": "2026-09-30",
+   "budget_usd": "154.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-03",
+   "draft_rationale_from_code": "Fund ad_92 in California with $99 ($3.94 per order, air monarch return rate 5.88%) and ad_94 in New York with $55 ($4.71 per order, air monarch return rate 5.56%). ad_92 in Guadalajara looks cheaper at $1.67 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_96 in California is cheaper at $3.33 per order, but its air monarch return rate is 18.18%, outside the limit. ad_93 in California can’t be funded yet because its air monarch return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_96",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.33
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_68"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.18
+     },
+     "spend_usd": 60.0
+    },
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.94
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_68"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 63.0
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.5
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_68"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": null,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 63.0
+    },
+    {
+     "ad_variant_id": "ad_94",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.27
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_68"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.21
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_08"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.39
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_94",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.71
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_08"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_96",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.92
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_08"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": null,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.11
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_08"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "air_monarch_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 55.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Nike wants to know how close the Air Monarch IV recommendations are to the return ceiling before it repeats either buy. Identify the two ads to fund in California and New York and calculate the percentage-point cushion for each. Use retained orders when judging the spend. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "air_monarch_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_92 in California with $99 and ad_94 in New York with $55, using the full $154 budget. Both pass the 10% Air Monarch IV return ceiling: ad_92 is at 5.88% and ad_94 is at 5.56%, both comfortably under the limit, so neither is close to failing. The trap avoided is ad_96 in California, which is cheaper at $3.33 per order but has an 18.18% return rate, well over the limit, and ad_93 in California, whose return rate is still pending, so it can't be funded yet. Guadalajara's $1.67 per order looks cheaper, but that area isn't eligible, so it doesn't count."
+ }
+}

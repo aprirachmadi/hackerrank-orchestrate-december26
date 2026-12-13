@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See available sizes for the Nike Air Monarch IV before ordering.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "md5": "33ac297123c90330fe45e4c37e53b2eb"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The served still shows an all-black Nike Air Monarch IV with black leather upper, black sole, and black laces, matching the black SKU the note reserves for this placement.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

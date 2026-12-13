@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_128",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_09",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_133"
+     }
+    }
+   ],
+   "as_of": "2026-12-19",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_128",
+     "finding": "Arm_01 (ad_09) spent $814.87 for 91 qualifying outcomes ($8.95 each); 35 of 637 = 5.49%, which meets the 6% limit. Arm_02 (ad_145) spent $814.87 for 154 qualifying outcomes ($5.29 each); late gift fulfillment rate is pending.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_09 copy",
+      "ad_09 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per net fulfilled featured apple unit and late gift fulfillment rate stays at or below 6% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_09",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+     "source_id": "ad_09"
+    }
+   ],
+   "decision_deadline": "2026-12-22",
+   "draft_rationale_from_code": "Fund ad_09 in Twin Cities with $125 (91 confirmed units so far, late gift fulfillment rate 5.49%). The completed test ($8.95 versus $5.29 per unit) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_09 copy against ad_09 with one rewritten line. ad_145 in Twin Cities can’t be funded yet because its late gift fulfillment rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 91
+     },
+     "qualifying_outcomes": 91,
+     "scope": {
+      "scope_id": "scope_133"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.49
+     },
+     "spend_usd": 814.87
+    },
+    {
+     "ad_variant_id": "ad_145",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 154
+     },
+     "qualifying_outcomes": 154,
+     "scope": {
+      "scope_id": "scope_133"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": null,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 814.87
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Review the A/B report for net fulfilled featured Apple units. Can the team apply the proposed creative edit in Twin Cities before the next flight? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_09 line \"Buy now & save 5% with Target Circle Card\" so it names the qualifying step directly, and keep everything else in the copy fixed.",
+    "reason": "This changes only the copy, so any difference in results can be credited to that one line."
+   }
+  ],
+  "rationale": "Fund ad_09 in Twin Cities with $125 now. It produced 91 confirmed net fulfilled featured Apple units, and its late gift fulfillment rate of 5.49% meets the 6% limit. Ad_145 produced more outcomes (154), but its late gift fulfillment rate is still pending, so it cannot be funded yet. The earlier test changed only the opening line of copy, so its $8.95 versus $5.29 per unit gap can be credited to that line. The rewritten line should not be applied before the next flight yet: run the one-line test on ad_09 first, and switch only if it lowers cost per net fulfilled featured apple unit while late gift fulfillment stays at or below 6% for both arms, with a decision due 2026-12-22."
+ }
+}

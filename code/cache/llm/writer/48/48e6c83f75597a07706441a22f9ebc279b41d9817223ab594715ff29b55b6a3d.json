@@ -1,0 +1,191 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_01",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_13",
+     "allocation_usd": 110,
+     "scope": {
+      "scope_id": "scope_29"
+     }
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "allocation_usd": 55,
+     "scope": {
+      "scope_id": "scope_110"
+     }
+    }
+   ],
+   "as_of": "2026-06-05",
+   "budget_usd": "180.0",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_01",
+     "finding": "Arm_01 (ad_13) spent $72 for 12 qualifying outcomes ($6 each); 3 of 25 = 12.0%, which misses the 10% limit. Arm_02 (ad_12) spent $72 for 8 qualifying outcomes ($9 each); 1 of 25 = 4.0%, which meets the 10% limit.",
+     "held_fixed": [
+      "copy",
+      "CTA",
+      "offer",
+      "audience",
+      "placement",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "video attached versus text only"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:03–00:04 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first fulfilled attributed app order and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_13",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:03–00:04 moment.",
+     "reason": "That segment drew 36 CTA clicks from 690 playbacks (5.22 per 100) versus 1.19 in the current opening.",
+     "reference": "00:03–00:04",
+     "source_id": "video-segment_02"
+    }
+   ],
+   "decision_deadline": "2026-06-07",
+   "draft_rationale_from_code": "Fund ad_13 in Seattle with $110 ($6 per order, seven-day uninstall rate 3.33%) and ad_12 in Boston with $55 ($9 per order, seven-day uninstall rate 4%). The other $15 stays unallocated because Seattle is capped at $110 and ad_12 is capped at $55 by its current ad limit, and no other eligible option can take the rest. Next, test the opening scene on its own: current opening against 00:03–00:04 moment shown first. ad_12 in Seattle can’t be funded yet because its seven-day uninstall rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.0
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_110"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 12.0
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.0
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_110"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.0
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.0
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_29"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.33
+     },
+     "spend_usd": 90.0
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.0
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_29"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": null,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 90.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Boston's cheaper Starbucks video is on the booking list and Seattle has a video and a text ad under review. Divide the $180 using the completed Boston comparison and the Seattle reports visible at cutoff. Explain why the pending Seattle text result cannot change today's booking, then propose a single opening-shot test with a timestamp. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "secondary_limit_pct": "10.0",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video with the 00:03–00:04 moment, where the on-screen Starbucks drink shot appears.",
+    "reason": "That segment drew 36 CTA clicks from 690 playbacks, 5.22 per 100, versus 1.19 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_13 in Seattle with $110 ($6 per order, 3.33% uninstall rate) and ad_12 in Boston with $55 ($9 per order, 4.0% uninstall rate), leaving $15 unallocated. The Boston video, ad_13, was cheapest at $6 per order, but its 12.0% uninstall rate breaks the 10% limit, so it gets no funding. The Seattle text ad, ad_12, still has a pending uninstall rate at cutoff, so it cannot change today's booking. Test the opening on ad_13 in Seattle: current opening versus the 00:03–00:04 moment shown first. Switch only if cost per first fulfilled attributed app order falls and uninstalls stay at or below 10%, decided by 2026-06-07."
+ }
+}

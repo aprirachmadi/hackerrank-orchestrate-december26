@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "md5": "f229be779dd8edd035378fc4ed873b72"
+   }
+  ],
+  "requirement": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement."
+ },
+ "result": {
+  "evidence": "The only on-screen text is \"RENAULT KANGOO VAN\" and the \"KANGOO VAN\" bumper badge; no caption asks how the electric trim fits a route.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

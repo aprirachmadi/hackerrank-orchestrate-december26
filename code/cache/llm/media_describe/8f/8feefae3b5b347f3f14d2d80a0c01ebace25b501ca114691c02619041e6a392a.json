@@ -1,0 +1,65 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "frames": [
+     0.05,
+     0.68,
+     1.3,
+     1.93,
+     2.55,
+     3.18,
+     3.8,
+     4.43,
+     5.06,
+     5.68,
+     6.31,
+     6.93,
+     7.56,
+     8.19,
+     8.81,
+     9.44,
+     10.06,
+     10.69,
+     11.31,
+     11.94,
+     12.57,
+     13.19,
+     13.82,
+     14.44
+    ],
+    "md5": "a569f62eb85a74d75448894696676c78",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "00:00.1 - SAMSUNG presents",
+   "00:00.7 - SAMSUNG presents",
+   "00:01.3 - switchers (partially obscured, animated wordmark)",
+   "00:02.5 - switchers",
+   "00:03.2 - switchers",
+   "00:06.9 - Small print: Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images. (continues through 00:11.3)",
+   "00:13.2 - The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+   "00:13.8 - The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+   "00:14.4 - SAMSUNG (logo on black end card)"
+  ],
+  "summary": "A Samsung Galaxy Z Fold8 promotional video in a 'Switchers' series. It opens with a seated woman in a cream armchair, then cuts to two men on a navy sofa discussing a foldable phone while they pass it between them, with on-screen small print about RCS requirements (group chats, file size limits, carrier and OS versions). It closes with a product shot of the Galaxy Z Fold8 Ultra and Fold8 captioned 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging', followed by a black Samsung logo end card. The ad copy asks whether group chats carry over when switching, and the call to action is 'Learn More'.",
+  "visual_details": [
+   "00:00.1-00:00.7 - Woman with long highlighted brown hair, dark olive knit turtleneck sweater, seated in a cream armchair in front of a green bookshelf and abstract framed art; Samsung white wordmark and 'presents' centred over her.",
+   "00:03.8-00:04.4 - Same woman in medium shot, hands gesturing, blurred foreground of a dark blue sofa cushion and grey sleeve.",
+   "00:01.3-00:03.2 - Two men on a navy blue velvet sofa in a mid-century living room with a wooden cabinet, gold sphere lamp and abstract wall art; one man in a grey-green quarter-zip sweater and the other in a grey collared shirt with a hand on his shoulder.",
+   "00:05.1-00:06.3 - Bearded man in olive quarter-zip with white undershirt holds a Galaxy Z Fold phone, gesturing while speaking; framed black-and-white print on wall behind.",
+   "00:06.9-00:09.4 - Blond man in grey overshirt on blue sofa gestures toward the phone held by the other person at frame edge.",
+   "00:08.2 - Bearded man gives a thumbs-up while holding a foldable phone with a visible screen.",
+   "00:11.3-00:11.9 - Two men on blue sofa, one in grey overshirt holding a white phone, the other in olive jacket with hand on his shoulder, in the same living room set.",
+   "00:13.2-00:13.8 - Product shot: black Galaxy Z Fold8 Ultra (triple rear camera) and cream/white Galaxy Z Fold8 (dual rear camera) standing on a wooden table, blurred bookshelf background, dark phone lying at right edge.",
+   "00:14.4 - Plain black end card with white centred SAMSUNG wordmark."
+  ]
+ }
+}

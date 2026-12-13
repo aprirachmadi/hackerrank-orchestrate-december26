@@ -1,0 +1,190 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_127",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_196",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1122"
+     }
+    }
+   ],
+   "as_of": "2026-03-13",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_127",
+     "finding": "Arm_01 (ad_196) spent $599.76 for 19 qualifying outcomes ($31.57 each); 25 of 340 = 7.35%, which meets the 10% limit. Arm_02 (ad_197) spent $599.76 for 26 qualifying outcomes ($23.07 each); 24 of 372 = 6.45%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "CTA “Learn More” versus “Shop Now”",
+      "played video window 00:01.7–00:05.4 versus 00:07.2–00:11.6"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:04.3–00:05.4 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per four distinct lines active and ports complete and number transfer failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_196",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:04.3–00:05.4 moment.",
+     "reason": "That segment drew 47 CTA clicks from 7182 playbacks (0.65 per 100) versus 0.30 in the current opening.",
+     "reference": "00:04.3–00:05.4",
+     "source_id": "video-segment_533"
+    }
+   ],
+   "decision_deadline": "2026-03-17",
+   "draft_rationale_from_code": "Fund ad_196 in Dallas–Fort Worth with $145 ($31.57 per four-line switch, number transfer failure rate 7.35%). The ad_196 creative that played meets the signed creative note: On-screen text reads \"Same phones. New plan.\" in frames from 00:01.8 to 00:03.8, within the played window, and no price appears in the frames at 00:01.8. ad_197 is held back because what played does not meet that note: The played frames show a priced offer, \"$25 mo per line ... for 4 lines\", and no \"Same phones\" text appears in any frame at 00:07.8. The completed test ($31.57 versus $23.07 per four-line switch) changed the CTA (“Learn More” versus “Shop Now”) and also the played video window (00:01.7–00:05.4 versus 00:07.2–00:11.6), so the result can’t be credited to one edit.",
+   "media": [
+    {
+     "ad_id": "ad_196",
+     "evidence": "On-screen text reads \"Same phones. New plan.\" in frames from 00:01.8 to 00:03.8, within the played window, and no price appears in the frames.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1122",
+     "timestamp": "00:01.8",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_197",
+     "evidence": "The played frames show a priced offer, \"$25 mo per line ... for 4 lines\", and no \"Same phones\" text appears in any frame.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1122",
+     "timestamp": "00:07.8",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_196",
+     "on_screen_text": [
+      "Same phones.",
+      "New plan.",
+      "AT&T",
+      "Learn how to get",
+      "AT&T unlimited",
+      "starting at",
+      "$25",
+      "mo",
+      "per line",
+      "for 4 lines",
+      "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rests apply."
+     ],
+     "summary": "A short AT&T social-style video (about 12 seconds) with a cyan background and white/navy type. It opens with the AT&T globe logo, then the tagline 'Same phones. New plan.' and a hand showing four colourful phone cases. It closes with an offer card: AT&T unlimited starting at $25 mo per line for 4 lines, with a small-print disclaimer about slowed data speeds, taxes and fees, and terms. The ad's supplied copy about checking which unlocked phones qualify and the 'Learn More' CTA do not appear in the sampled frames as on-screen text, so they are not transcribed here.",
+     "visual_details": [
+      "00:00.1: Solid cyan-blue background with a faint, semi-transparent striped AT&T globe at center.",
+      "00:00.6: White AT&T globe centered on blue background.",
+      "00:01.1: Larger white AT&T globe, centered slightly low, on blue.",
+      "00:01.6: White bold text 'Same phones. New plan.' centered on blue.",
+      "00:02.5: 'plan' in 'New plan.' is mid-transition, with its letters changing from white to dark blue.",
+      "00:03.0–00:03.5: 'New plan.' is dark navy and 'Same phones.' is white, on blue.",
+      "00:04.0–00:05.0: A hand with pink manicured nails and rings holds a fan of four phone cases (orange, purple, green, white) that enter from the upper right and partly cover the text.",
+      "00:05.5: Motion-blurred hand and phone cases sweep across the text.",
+      "00:06.0: Plain blue frame with no content.",
+      "00:06.5: Small white AT&T logo at top center with a faint light wave along the lower third.",
+      "00:07.0: 'Learn how to get' appears under the AT&T logo; hands with phone cases begin entering from the bottom.",
+      "00:07.5: Text 'AT&T unlimited starting at $25 mo per line' is shown; blurred hands holding phone cases (white, green, orange) rise from the bottom.",
+      "00:08.1: Four hands hold phones in checkered, green, orange, and yellow-back cases; layout is centered text with phones at bottom.",
+      "00:08.6: 'for 4 lines' and the small-print disclaimer appear beneath the price; phones and hands remain at bottom.",
+      "00:09.1–00:11.1: Static end card with text, logo, and the four-hand phone image at bottom; subtle light wave across the lower third.",
+      "00:11.6: Phones and hands exit the frame with motion blur, leaving the lower portion mostly empty."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_196",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 31.57
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_1122"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.35
+     },
+     "spend_usd": 599.76
+    },
+    {
+     "ad_variant_id": "ad_197",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 23.07
+     },
+     "qualifying_outcomes": 26,
+     "scope": {
+      "scope_id": "scope_1122"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.45
+     },
+     "spend_usd": 599.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video with the 00:04.3–00:05.4 moment, where a hand holds a fan of four phone cases.",
+    "reason": "That segment drew 47 CTA clicks from 7182 playbacks (0.65 per 100) versus 0.30 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_196 in Dallas–Fort Worth with the full $145 and run it today: \"Same phones. New plan.\" appears at 00:01.8 with no price in frame, which meets the signed creative note. Hold ad_197 back: its played frames show a priced offer (\"$25 mo per line ... for 4 lines\") and no \"Same phones\" text at 00:07.8, despite a lower cost per four-line switch ($23.07 versus $31.57). That cost gap can't be credited to one edit, because the test changed both the CTA and the played video window, though both arms met the 10% number transfer failure rate limit (7.35% and 6.45%). Next, test opening with the 00:04.3–00:05.4 moment against the current opening, and switch only if cost per four-line switch falls while the number transfer failure rate stays at or below 10%."
+ }
+}

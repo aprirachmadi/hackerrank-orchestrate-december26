@@ -1,0 +1,164 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_190",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_102",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_1159"
+     }
+    }
+   ],
+   "as_of": "2026-07-26",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_102 opening",
+      "ad_102 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per fulfilled paid featured tiramisu drink order and paid pickup cancellation rate stays at or below 8% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_102",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 1.28% click rate in delivery_741, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Gong cha Vietnam ad_105 opens: “🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!”",
+     "source_id": "ad_105"
+    }
+   ],
+   "decision_deadline": "2026-07-28",
+   "draft_rationale_from_code": "Fund ad_102 in Los Angeles with $135 ($4.33 per order, paid pickup cancellation rate 4.35%). The Gong cha Vietnam ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở…”. Next, test the opening line of copy on its own: current ad_102 opening against ad_102 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_102",
+     "on_screen_text": [
+      "CHAGEE",
+      "layered, creamy, indulgent",
+      "silky cap & cocoa dusting",
+      "tiramisu base",
+      "Da Hong Pao tea",
+      "tea'ramisu Da Hong Pao",
+      "Milk tea with Cap",
+      "CHAGEE (printed on cup)"
+     ],
+     "summary": "A flat-lay style social ad for CHAGEE's tiramisu tea, featuring a product photo of an iced milk tea with a cocoa-dusted cap on a dark backdrop, a second inset of Da Hong Pao tea, and handwritten callouts describing the layered, creamy taste. The headline reads \"tea'ramisu Da Hong Pao Milk tea with Cap.\" The supplied ad copy (not visible in the image) invites viewers to choose Da Hong Pao oolong or matcha at participating shops, and no call to action is specified.",
+     "visual_details": [
+      "Red and white CHAGEE logo at top center",
+      "Tall clear cup of iced milk tea with a dark brown cocoa-dusted cap, centered on a dark brown fabric backdrop in a polaroid-style frame",
+      "Tan, caramel-coloured milk tea visible through the cup",
+      "Small white CHAGEE wordmark on the cup",
+      "Second polaroid-style frame, angled, showing a close-up of orange swirled tea surface",
+      "Handwritten script annotations with arrows pointing to the cap, the tea base, and the orange tea inset",
+      "Light grey textured paper background",
+      "Small teal leaf doodles flanking the bottom headline",
+      "Minimal flat layout with a scrapbook aesthetic"
+     ]
+    },
+    {
+     "ad_id": "ad_105",
+     "on_screen_text": [
+      "Mint"
+     ],
+     "summary": "A festive, holiday-themed product still for Gong Cha's Mint Series. Three mint drinks (a latte, a blended Oreo drink, and an iced milk tea with tapioca pearls) are arranged on a teal surface with Oreo cookies, mint leaves, Christmas ornaments and a red ribbon. The 'Mint' script logo sits at the top. The on-screen text is only the logo; the Vietnamese ad copy ('TRIPLE MINT JOY', announcing the return of the Mint Series trio) was supplied separately and has no CTA.",
+     "visual_details": [
+      "Vertical 720x1280 product still on a light teal background with soft shadows and a faint glow at the top",
+      "Blue cursive script 'Mint' logo with a small red star, placed in the upper center",
+      "Tall glass of pale mint latte with white foam topped with Oreo cookie crumbs, upper center",
+      "Tall glass of blended mint drink with mint-tinted whipped cream and Oreo crumbs, right of center",
+      "Short glass of iced mint drink with ice cubes and black tapioca pearls at the bottom, lower left",
+      "Stacked Oreo cookies and one cookie with cream filling showing, left side",
+      "Red satin ribbon, left edge",
+      "Fresh mint sprigs, lower left",
+      "Teal glitter bauble, upper left; red striped bauble, lower right; blue star ornament, lower center-right",
+      "Red paper honeycomb tree, right edge"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.33
+     },
+     "qualifying_outcomes": 152,
+     "scope": {
+      "scope_id": "scope_1159"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.35
+     },
+     "spend_usd": 657.76
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.48
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_1159"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 657.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Gong cha Vietnam to set an engagement target for the next creative test? Which client spend still makes sense for fulfilled paid featured-drink orders? Use delivery_2071 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line modelled on Gong cha Vietnam's ad_105 first line, “🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa…”, while keeping the offer, CTA and audience fixed.",
+    "reason": "The peer ad drew a 1.28% click rate in delivery_741, but it ran a different flight and offer, so it is an idea source, not a target."
+   }
+  ],
+  "rationale": "Fund ad_102 in Los Angeles with the full $135: it produced 152 fulfilled paid featured tiramisu drink orders at $4.33 each, with a 4.35% paid pickup cancellation rate under the 8% limit, beating ad_101 at $5.48. The Gong cha Vietnam ad (ad_105) ran a different flight and offer, and its 1.28% click rate from delivery_741 can't set an engagement target, so borrow only its short, direct opening line for a test. Run the opening line test against the current opening with spend held fixed, and switch only if cost per order drops while cancellations stay at or below 8% after both arms settle, before the 2026-07-28 deadline."
+ }
+}

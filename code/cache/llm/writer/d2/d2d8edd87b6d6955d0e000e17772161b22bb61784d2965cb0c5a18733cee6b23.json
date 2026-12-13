@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_81",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_355"
+     }
+    }
+   ],
+   "as_of": "2026-06-17",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-20",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $155 (the best net value per dollar, coastal collection return rate 5.56%). ad_123 has 21 confirmed orders, above the 10 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 785.86
+     },
+     "qualifying_outcomes": 21,
+     "scope": {
+      "scope_id": "scope_355"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 96.14
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 407.86
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_355"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.83
+     },
+     "spend_usd": 96.14
+    }
+   ],
+   "objective": "net_value",
+   "question": "Can we commit the last $155 today? The client needs net contribution from retained Coastal Collection orders and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the full $155 today to ad_123 in the New York region. It has the highest net value at $785.86 from retained Coastal Collection orders, a coastal collection return rate of 5.56% (under the 8% limit), and 21 confirmed outcomes, above the 10 required before funding. The runner-up, ad_124, shows $407.86 net value on 12 outcomes with a 5.83% return rate, so it is not funded. The decision deadline is 2026-06-20, and this plan proposes no further test."
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_249",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_192",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_792"
+     }
+    }
+   ],
+   "as_of": "2026-06-05",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_249",
+     "finding": "Arm_01 (ad_192) spent $593.44 for 28 qualifying outcomes ($21.19 each); 16 of 312 = 5.13%, which meets the 10% limit. Arm_02 (ad_193) spent $593.44 for 38 qualifying outcomes ($15.62 each); 35 of 535 = 6.54%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "CTA “Learn More” versus “Install Now”",
+      "played video window 00:00–00:03.9 versus 00:00–00:10.0"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:02.8–00:03.9 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first fulfilled attributed app order and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_192",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:02.8–00:03.9 moment.",
+     "reason": "That segment drew 45 CTA clicks from 6157 playbacks (0.73 per 100) versus 0.34 in the current opening.",
+     "reference": "00:02.8–00:03.9",
+     "source_id": "video-segment_509"
+    }
+   ],
+   "decision_deadline": "2026-06-07",
+   "draft_rationale_from_code": "Fund ad_192 in Seattle with $130 ($21.19 per order, seven-day uninstall rate 5.13%). The ad_192 creative that played meets the signed creative note: On-screen text \"Order ahead in the app\" is visible within the played window, alongside the \"STARBUCKS REWARDS\" logo at 00:03.0. ad_193 is held back because what played does not meet that note: The played footage runs the full 10 seconds (frames through 00:09.6), exceeding the 4-second slot, even though 'Order ahead in the app' appears at… at 00:10.0. The completed test ($21.19 versus $15.62 per order) changed the CTA (“Learn More” versus “Install Now”) and also the played video window (00:00–00:03.9 versus 00:00–00:10.0), so the result can’t be credited to one edit.",
+   "media": [
+    {
+     "ad_id": "ad_192",
+     "evidence": "On-screen text \"Order ahead in the app\" is visible within the played window, alongside the \"STARBUCKS REWARDS\" logo.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_792",
+     "timestamp": "00:03.0",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_193",
+     "evidence": "The played footage runs the full 10 seconds (frames through 00:09.6), exceeding the 4-second slot, even though 'Order ahead in the app' appears at 00:03.0.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_792",
+     "timestamp": "00:10.0",
+     "verdict": "fail"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_192",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 21.19
+     },
+     "qualifying_outcomes": 28,
+     "scope": {
+      "scope_id": "scope_792"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.13
+     },
+     "spend_usd": 593.44
+    },
+    {
+     "ad_variant_id": "ad_193",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 15.62
+     },
+     "qualifying_outcomes": 38,
+     "scope": {
+      "scope_id": "scope_792"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.54
+     },
+     "spend_usd": 593.44
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Seattle is reopening its pickup placement. Which of the delivered Starbucks cuts should run next, and what did the comparison actually establish? Check what played in the placement and the current creative handoff. Credit one first paid app order after an attributed new install, once a participating store fulfills it. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_192 video with the 00:02.8–00:03.9 moment.",
+    "reason": "That segment drew 45 CTA clicks from 6157 playbacks (0.73 per 100), versus 0.34 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_192 in Seattle with the full $130 and hold ad_193 back. ad_192 passes the signed handoff: \"Order ahead in the app\" and the STARBUCKS REWARDS logo show within the 4-second slot at 00:03.0, at $21.19 per order and a 5.13% seven-day uninstall rate. ad_193 fails because its played footage runs the full 10 seconds, and its $15.62 result can't be credited to one edit since the CTA and video window changed together. Test the 00:02.8–00:03.9 moment shown first against the current opening, keeping copy, CTA, audience, offer and placement fixed; switch only if cost per first fulfilled attributed app order falls and seven-day uninstall stays at or below 10%."
+ }
+}

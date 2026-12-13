@@ -1,0 +1,121 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_257",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_63",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1192"
+     }
+    }
+   ],
+   "as_of": "2026-09-17",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-19",
+   "draft_rationale_from_code": "Fund ad_63 in designated area A with $140 ($7.75 per app open, install eligibility rejection rate 1.67%). ad_64 is held back because what played does not meet that note: The served ad promotes a $3 NFL Play-Action fantasy lineup win with a football-season-app file name, not a Battle Royale first-session explainer. The placement approval requires the Battle Royale first-session explainer; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_63",
+     "evidence": "The ad shares the Battle Royale theme, but it is a static 'Introducing' title card whose copy only promises to show how the format works, so it cannot be confirmed as the first-session explainer.",
+     "requirement": "Battle Royale first-session explainer",
+     "scope_id": "scope_1192",
+     "timestamp": "",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_64",
+     "evidence": "The served ad promotes a $3 NFL Play-Action fantasy lineup win with a football-season-app file name, not a Battle Royale first-session explainer.",
+     "requirement": "Battle Royale first-session explainer",
+     "scope_id": "scope_1192",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_63",
+     "on_screen_text": [
+      "INTRODUCING",
+      "BATTLE ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT). 18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "DRAFTKINGS",
+      "Official Daily Fantasy Partner of the NFL"
+     ],
+     "summary": "A vertical portrait static creative introducing 'Battle Royale' for DraftKings, using a dark scale-patterned background with orange and white accents. The title is the focal point, with a responsible-gaming disclaimer and DraftKings and NFL partner logos at the bottom. The supplied ad copy and 'Install Now' CTA are not visible in the image itself.",
+     "visual_details": [
+      "Dark background with a textured, scale-like pattern in black and dark gray",
+      "Orange horizontal band across the top with white uppercase 'INTRODUCING' text",
+      "Orange crown icon above the title",
+      "Large white bold 'BATTLE ROYALE' wordmark, stacked on two lines, with orange corner brackets framing it",
+      "Small gambling disclaimer and help-line text block in white at lower left",
+      "DraftKings logo in orange and white at lower right, next to the NFL shield logo",
+      "Centered vertical portrait layout with no people or product screenshots shown"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.75
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_1192"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 1.67
+     },
+     "spend_usd": 604.38
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.75
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_1192"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.27
+     },
+     "spend_usd": 604.38
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use Battle Royale first-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_63 in designated area A with the full $140 budget, and keep its static \"Introducing Battle Royale\" title card visible exactly as shipped. It delivers a $7.75 cost per eligible first app open, with an install eligibility rejection rate of 1.67%, inside the 5% limit. We are holding back ad_64 because the served ad promotes a $3 NFL Play-Action fantasy lineup win, so it fails the Battle Royale first-session explainer requirement even though its cost matches. On your question, the evidence does not yet show that a plainer first-session explanation would improve opens: ad_63 is only an unclear match for the explainer, and no comparison has been run."
+ }
+}

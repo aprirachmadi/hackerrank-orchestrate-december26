@@ -1,0 +1,236 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_26",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_120",
+     "allocation_usd": 25,
+     "scope": {
+      "scope_id": "scope_70"
+     }
+    },
+    {
+     "ad_variant_id": "ad_120",
+     "allocation_usd": 87,
+     "scope": {
+      "scope_id": "scope_113"
+     }
+    },
+    {
+     "ad_variant_id": "ad_117",
+     "allocation_usd": 50,
+     "scope": {
+      "scope_id": "scope_70"
+     }
+    }
+   ],
+   "as_of": "2026-07-23",
+   "budget_usd": "162.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-25",
+   "draft_rationale_from_code": "Fund ad_120 in Florida with $25 ($4.50 per order, Soundgear Clips return rate 5.88%); ad_120 in California with $87 ($4.82 per order, Soundgear Clips return rate 5.56%); and ad_117 in Florida with $50 ($7.11 per order, Soundgear Clips return rate 10%). ad_121 in Cape Town looks cheaper at $2 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_121 in Florida is cheaper at $2.74 per order, but its Soundgear Clips return rate is 17.39%, outside the limit. ad_117 in California can’t be funded yet because its Soundgear Clips return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_121",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.17
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_113"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.18
+     },
+     "spend_usd": 57.0
+    },
+    {
+     "ad_variant_id": "ad_120",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.82
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_113"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.86
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_113"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": null,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.09
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_113"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 56.0
+    },
+    {
+     "ad_variant_id": "ad_121",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.74
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_70"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.39
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_120",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.5
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_70"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.29
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_70"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": null,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 60.0
+    },
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.11
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_70"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 64.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "JBL's Florida stock note limits one Clips variant, and another buyer wants to move all the money to California. Show a spending order that uses the Florida ad cap once, fills the best California slot, then identifies the remaining Florida delivery that can actually take the balance. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_120 in California with $87, ad_120 in Florida with $25, and ad_117 in Florida with $50, using the full $162. ad_120 has the lowest eligible cost per order, $4.82 in California and $4.50 in Florida, with Soundgear Clips returns under 12% (5.56% and 5.88%). Avoided traps: ad_121 looks cheaper in Florida at $2.74 but fails the return limit at 17.39%, and ad_117 in California and ad_118 in Florida are still pending, so they can't count yet. ad_117 in Florida ($7.11 per order, 10% returns) is the remaining eligible Florida delivery that takes the balance. Confirm before July 25 that Florida's stock note allows two Clips variants, since it limits one."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\nCTA: Schedule a test post",
+  "media": [],
+  "requirement": "calendar-first text proof with no checklist"
+ },
+ "result": {
+  "evidence": "The ad copy includes a \"Scheduling checklist,\" but the approved package requires no checklist, and the copy does not show the calendar-first text proof.",
+  "timestamp": "n/a",
+  "verdict": "fail"
+ }
+}

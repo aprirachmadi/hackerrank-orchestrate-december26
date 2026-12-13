@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_145",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_389"
+     }
+    }
+   ],
+   "as_of": "2026-09-25",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-28",
+   "draft_rationale_from_code": "Fund ad_92 in California with $125 ($343 projected net value from 18 orders, Air Monarch IV return rate 7.14%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 343.0
+     },
+     "projected_outcomes": 18,
+     "qualifying_outcomes": 221,
+     "scope": {
+      "scope_id": "scope_389"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 1480.87
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 259.0
+     },
+     "projected_outcomes": 24,
+     "qualifying_outcomes": 289,
+     "scope": {
+      "scope_id": "scope_389"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.0
+     },
+     "spend_usd": 1480.87
+    }
+   ],
+   "objective": "net_value",
+   "question": "The California Nike team has reserved one Air Monarch IV media block. Compare the signed per-order contribution, the expected retained mix and the incentive before recommending which ad should fill it. Count an eligible paid and fulfilled Air Monarch IV order after the return window if it was kept. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_92 in California with the full $125 and leave no budget unallocated. It projects $343 in net value from 18 qualifying Air Monarch IV orders, versus $259 for ad_93, so it is the stronger use of the reserved block. The trap is ad_93's lower 7.0% return rate and higher 24 projected orders, which look better on volume but earn less net value. ad_92's 7.14% return rate is still under the 10% limit, so it is eligible."
+ }
+}

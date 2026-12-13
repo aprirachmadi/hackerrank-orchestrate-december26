@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_365",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_127",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_877"
+     }
+    }
+   ],
+   "as_of": "2026-05-06",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-10",
+   "draft_rationale_from_code": "Fund ad_127 in the Northeast with $160 ($4.79 per order, featured bar substitution rate 6.38%). It beats ad_128 in the Midwest, which also meets the limit but costs $6.39 per order.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.79
+     },
+     "qualifying_outcomes": 336,
+     "scope": {
+      "scope_id": "scope_877"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.38
+     },
+     "spend_usd": 1609.58
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.39
+     },
+     "qualifying_outcomes": 252,
+     "scope": {
+      "scope_id": "scope_878"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.59
+     },
+     "spend_usd": 1609.58
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for retained orders containing a featured Creme Bar before the next operating cutoff? Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_127 in the Northeast with the full $160, since it has the lowest cost per order at $4.79 and its featured bar substitution rate of 6.38% is within the 10% limit. The key trap is ad_128 in the Midwest, which also meets the substitution limit but costs $6.39 per order, so it would buy fewer orders per dollar. For your question, the entire $160 can go toward retained orders containing a featured Creme Bar, with no budget left unallocated. Decide by 2026-05-10 to make the next operating cutoff."
+ }
+}

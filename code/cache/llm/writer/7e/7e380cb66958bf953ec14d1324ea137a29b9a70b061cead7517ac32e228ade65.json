@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_117",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_706"
+     }
+    }
+   ],
+   "as_of": "2026-12-12",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-14",
+   "draft_rationale_from_code": "Fund ad_21 in Greater London with $135 ($4.10 per gift claim, rejected eligible area claim rate 4.92%). It beats ad_23 in Greater London, which also meets the limit but costs $3.32 per gift claim.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.1
+     },
+     "qualifying_outcomes": 153,
+     "scope": {
+      "scope_id": "scope_706"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.92
+     },
+     "spend_usd": 627.75
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.75
+     },
+     "qualifying_outcomes": 81,
+     "scope": {
+      "scope_id": "scope_706"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.45
+     },
+     "spend_usd": 627.75
+    },
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.72
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_707"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.62
+     },
+     "spend_usd": 627.75
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.32
+     },
+     "qualifying_outcomes": 189,
+     "scope": {
+      "scope_id": "scope_707"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.51
+     },
+     "spend_usd": 627.75
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for confirmed free-gift claims? Explain which breakdown matters. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_21 in Greater London with the full $135 budget. It delivered confirmed eligible gift claims at $4.10 each, compared with $7.75 for ad_23 in Greater London, and its rejected eligible area claim rate of 4.92% is within the 8% limit. The trap is the other area: ad_23 is cheapest there at $3.32 per claim, but ad_21 costs $8.72 there, so the best ad depends on the area rather than an overall average. The decision is due 2026-12-14."
+ }
+}

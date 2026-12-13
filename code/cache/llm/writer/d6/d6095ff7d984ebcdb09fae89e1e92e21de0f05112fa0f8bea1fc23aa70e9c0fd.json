@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_396",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_46",
+     "allocation_usd": 60,
+     "scope": {
+      "scope_id": "scope_898"
+     }
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_899"
+     }
+    }
+   ],
+   "as_of": "2026-08-20",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-23",
+   "draft_rationale_from_code": "Fund ad_46 in the Northeast with $60 ($3.60 per download, failed guide delivery rate 6.06%) and ad_47 in the West Coast with $35 ($7.26 per download, failed guide delivery rate 4.84%). The other $25 stays unallocated because ad_46 is capped at $60 by its current ad limit and the West Coast is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.6
+     },
+     "qualifying_outcomes": 133,
+     "scope": {
+      "scope_id": "scope_898"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.06
+     },
+     "spend_usd": 478.38
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.26
+     },
+     "qualifying_outcomes": 91,
+     "scope": {
+      "scope_id": "scope_898"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.84
+     },
+     "spend_usd": 478.38
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.26
+     },
+     "qualifying_outcomes": 70,
+     "scope": {
+      "scope_id": "scope_899"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.84
+     },
+     "spend_usd": 508.27
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for unique confirmed AI factory guide downloads. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 25
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_46 in the Northeast with $60 and ad_47 in the West Coast with $35, leaving $25 unallocated. ad_46 has the lowest cost per download at $3.60 from 133 confirmed guide downloads, and its failed guide delivery rate of 6.06% is under the 8% limit. ad_47 is the only other option, at $7.26 per download in the West Coast, and its $5.26 result in the Northeast trails ad_46, so ad_46 wins there. The $25 stays unallocated because ad_46 is capped at $60, the West Coast at $35, and no other eligible option can take it. Credit only the first confirmed guide delivery after an eligible click."
+ }
+}

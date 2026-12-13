@@ -1,0 +1,264 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_30",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_135",
+     "allocation_usd": 71,
+     "scope": {
+      "scope_id": "scope_71"
+     }
+    },
+    {
+     "ad_variant_id": "ad_137",
+     "allocation_usd": 81,
+     "scope": {
+      "scope_id": "scope_27"
+     }
+    }
+   ],
+   "as_of": "2026-10-21",
+   "budget_usd": "188.0",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_135 copy",
+      "ad_135 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first submitted review of passing agent change and starter review test failure rate stays at or below 16% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_135",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+     "source_id": "ad_135"
+    }
+   ],
+   "decision_deadline": "2026-10-24",
+   "draft_rationale_from_code": "Fund ad_135 in the West Coast with $71 ($3.62 per review, starter review test failure rate 5.88%) and ad_137 in the Northeast with $81 ($3.93 per review, starter review test failure rate 6.67%). The other $36 stays unallocated because the West Coast is capped at $71 and the Northeast is capped at $81, and no other eligible option can take the rest. ad_137 in Singapore looks cheaper at $1.83 per review, but that scope isn’t eligible, so only the eligible breakdown counts. Next, test one line of ad copy on its own: current ad_135 copy against ad_135 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.88
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_27"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": false,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.05
+     },
+     "spend_usd": 66.0
+    },
+    {
+     "ad_variant_id": "ad_137",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.93
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_27"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": true,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 55.0
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.18
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_27"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": null,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 79.0
+    },
+    {
+     "ad_variant_id": "ad_138",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.62
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_27"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": true,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.11
+     },
+     "spend_usd": 53.0
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.12
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_71"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": false,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.05
+     },
+     "spend_usd": 53.0
+    },
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.62
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_71"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": true,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 58.0
+    },
+    {
+     "ad_variant_id": "ad_138",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.0
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_71"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": null,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_137",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.6
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_71"
+     },
+     "secondary": {
+      "limit": 16.0,
+      "meets_limit": true,
+      "name": "starter_review_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 56.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Cursor wants a Northeast and West Coast booking before the current review window ends. Find a contrasting pair of clearing ads at market level. Then write a testable sentence that tells developers when to run the starter tests and specify the qualifying review result that would justify switching the copy. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "16",
+   "secondary_metric": "starter_review_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 36
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite one line of the ad copy to name the qualifying step directly, changing nothing else.",
+    "reason": "This makes the copy the only change in the test, starting from the current line \"Review demos, not diffs.\""
+   }
+  ],
+  "rationale": "Fund ad_135 in the West Coast with $71 and ad_137 in the Northeast with $81, leaving $36 unallocated since neither region can take more. Both pass the 16% starter review test failure limit at $3.62 and $3.93 per review, the cheapest passing options per region. Test one rewritten ad_135 copy line against the current copy, holding audience, placement, offer, media, CTA and spend per arm fixed. Developers run the starter review tests on their assigned agent change and submit a review only after it passes. Switch only if cost per first submitted review of passing agent change falls and starter review test failure rate stays at or below 16% after both arms settle, decided by 2026-10-24."
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_326",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_61",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_1240"
+     }
+    }
+   ],
+   "as_of": "2026-04-09",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-12",
+   "draft_rationale_from_code": "Fund ad_61 in US Eastern with $135 ($4.81 per cross-post, two-channel publication failure rate 8.2%). The ad_61 creative that played meets the signed creative note: The text-only ad copy contains the required scheduled-post preview wording ('Open on the scheduled post preview') together with the 'Scheduling… at n/a. The placement approval requires the scheduled-post preview wording with checklist; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_58",
+     "evidence": "The text-only copy has scheduled-post wording (\"Schedule a test post\", \"Open on the calendar\") but no checklist element, and there is no media to confirm it.",
+     "requirement": "scheduled-post preview wording with checklist",
+     "scope_id": "scope_1240",
+     "timestamp": "n/a",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_61",
+     "evidence": "The text-only ad copy contains the required scheduled-post preview wording ('Open on the scheduled post preview') together with the 'Scheduling checklist' element, and the CTA matches the package theme.",
+     "requirement": "scheduled-post preview wording with checklist",
+     "scope_id": "scope_1240",
+     "timestamp": "n/a",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_61",
+     "on_screen_text": [
+      "Schedule a test post",
+      "Open on the scheduled post preview",
+      "Scheduling checklist",
+      "CTA: Schedule a test post"
+     ],
+     "summary": "A text-only ad unit with no visual assets. It contains the headline-style phrase 'Schedule a test post', a note to open on the scheduled post preview, the label 'Scheduling checklist', and a CTA repeating 'Schedule a test post'.",
+     "visual_details": [
+      "No image or video is attached; the creative is text-only, so no product, colours, people, framing, or UI elements can be observed.",
+      "The copy refers to a 'scheduled post preview' and a 'scheduling checklist', but these are described in text only and are not shown."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.81
+     },
+     "qualifying_outcomes": 45,
+     "scope": {
+      "scope_id": "scope_1240"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.68
+     },
+     "spend_usd": 216.54
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.81
+     },
+     "qualifying_outcomes": 45,
+     "scope": {
+      "scope_id": "scope_1240"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.2
+     },
+     "spend_usd": 216.54
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use scheduled-post preview wording with checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_61 in US Eastern with the full $135. It has a $4.81 cost per outcome over 45 qualifying outcomes and an 8.2% two-channel publication failure rate, under the 12% limit, and it passes placement review. Do not fund ad_58: its copy lacks a checklist, so review marks it unclear despite matching cost. Keep the 'Open on the scheduled post preview' line and the 'Scheduling checklist' element visible exactly as shipped. Yes, point the instruction to the scheduled post preview and both publishing statuses, since a workspace counts only once its first announcement is live on both channels."
+ }
+}

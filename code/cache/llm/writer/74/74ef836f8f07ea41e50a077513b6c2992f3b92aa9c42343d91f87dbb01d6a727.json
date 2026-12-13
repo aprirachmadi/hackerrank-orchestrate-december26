@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_520",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_13",
+     "allocation_usd": 123,
+     "scope": {
+      "scope_id": "scope_596"
+     }
+    }
+   ],
+   "as_of": "2026-06-04",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-06",
+   "draft_rationale_from_code": "Fund ad_13 in Seattle with $123 (13 projected orders, seven-day uninstall rate 7.89%). The other $7 stays unallocated because ad_13 is capped at $123 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 91
+     },
+     "projected_outcomes": 13,
+     "qualifying_outcomes": 91,
+     "scope": {
+      "scope_id": "scope_596"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.89
+     },
+     "spend_usd": 811.3
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 119
+     },
+     "projected_outcomes": 8,
+     "qualifying_outcomes": 119,
+     "scope": {
+      "scope_id": "scope_596"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 811.3
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Starbucks needs to turn one Seattle placement booking into as many fulfilled first orders as possible. Check the booked amounts and the seven-day uninstall rate before committing. Count one first paid, fulfilled app order at a participating store per attributed new install. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 7
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_13 in Seattle with $123 and leave $7 unallocated. Ad_13 is projected to produce 13 first fulfilled app orders, more than the 8 projected for ad_12, and its seven-day uninstall rate of 7.89% is under the 10% limit. Ad_12 has more confirmed outcomes (119), but its lower projected order count at this block size makes it the weaker choice. The $7 remainder stays unallocated because ad_13 is capped at $123 by its current ad limit and no other eligible option can use the rest."
+ }
+}

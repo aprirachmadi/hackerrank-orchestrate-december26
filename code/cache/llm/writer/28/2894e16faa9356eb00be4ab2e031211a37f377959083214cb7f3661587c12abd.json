@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_307",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_42",
+     "allocation_usd": 151,
+     "scope": {
+      "scope_id": "scope_480"
+     }
+    }
+   ],
+   "as_of": "2026-03-26",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-29",
+   "draft_rationale_from_code": "Fund ad_42 in California with $151 (18 projected orders, Fold8 return rate 7.41%). The other $9 stays unallocated because ad_42 is capped at $151 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 190
+     },
+     "projected_outcomes": 13,
+     "qualifying_outcomes": 190,
+     "scope": {
+      "scope_id": "scope_480"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.63
+     },
+     "spend_usd": 1041.5
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 130
+     },
+     "projected_outcomes": 18,
+     "qualifying_outcomes": 130,
+     "scope": {
+      "scope_id": "scope_480"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 1041.5
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "The California Fold8 client is measured on retained switcher households this time. Choose one of the two current fixed media bookings and estimate the number of kept orders it can deliver. Credit the first paid and fulfilled eligible Fold8 switcher order per household after its return window closes. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 9
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_42 in California with $151 and leave the other $9 unallocated, because no other eligible booking can use the remainder. It is projected to deliver 18 retained eligible Fold8 switcher orders, compared with 13 for ad_41. The trap is ad_41's higher confirmed total of 190 outcomes, which counts all outcomes rather than retained switcher households. Both bookings pass the Fold8 return rate limit of 10% or less (ad_42 at 7.41%, ad_41 at 7.63%), so ad_42 wins on projected kept orders."
+ }
+}

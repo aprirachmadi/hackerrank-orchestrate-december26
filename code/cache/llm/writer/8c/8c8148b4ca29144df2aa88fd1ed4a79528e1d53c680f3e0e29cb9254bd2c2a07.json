@@ -1,0 +1,113 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_599",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_58",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_1358"
+     }
+    }
+   ],
+   "as_of": "2026-04-09",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-12",
+   "draft_rationale_from_code": "Fund ad_58 in US Eastern with $135 ($5.54 per cross-post, two-channel publication failure rate 9.68%). The ad_58 creative that played meets the signed creative note: The served ad is text-only with no checklist, and its copy opens on the calendar, matching the calendar-first text proof the approval requires at n/a. ad_61 is held back because what played does not meet that note: The ad copy includes a \"Scheduling checklist,\" but the approved package requires no checklist, and the copy does not show the calendar-first text… at n/a. The placement approval requires the calendar-first text proof with no checklist; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_58",
+     "evidence": "The served ad is text-only with no checklist, and its copy opens on the calendar, matching the calendar-first text proof the approval requires.",
+     "requirement": "calendar-first text proof with no checklist",
+     "scope_id": "scope_1358",
+     "timestamp": "n/a",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_61",
+     "evidence": "The ad copy includes a \"Scheduling checklist,\" but the approved package requires no checklist, and the copy does not show the calendar-first text proof.",
+     "requirement": "calendar-first text proof with no checklist",
+     "scope_id": "scope_1358",
+     "timestamp": "n/a",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_58",
+     "on_screen_text": [
+      "Schedule a test post",
+      "Open on the calendar",
+      "Schedule a test post (CTA)"
+     ],
+     "summary": "Text-only ad unit with the copy \"Schedule a test post\" and \"Open on the calendar\" and a call-to-action button reading \"Schedule a test post.\" No visual elements were provided, so no product, colours, people, framing, or UI can be described.",
+     "visual_details": [
+      "None. The creative is text-only, with no image or video supplied."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.54
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_1358"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.68
+     },
+     "spend_usd": 581.98
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.54
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_1358"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.2
+     },
+     "spend_usd": 581.98
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the instruction point to the preview and both publishing statuses? Placement approval requires the shipped creative to use calendar-first text proof with no checklist. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_58 in US Eastern with the full $135 budget. It delivers a cost per order of $5.54 and a two-channel publication failure rate of 9.68%, inside the 12% limit. Ad_61 is held back even though its failure rate is lower at 8.2%, because its copy includes a \"Scheduling checklist\" and the placement approval allows no checklist. Keep ad_58 visible as shipped: text-only, opening on the calendar, with the \"Schedule a test post\" button. Yes, point the instruction to the preview and both publishing statuses, since a workspace counts only once its first announcement is confirmed live on both assigned channels."
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_636",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_139",
+     "allocation_usd": 90,
+     "scope": {
+      "scope_id": "scope_327"
+     }
+    }
+   ],
+   "as_of": "2026-11-22",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_139 copy",
+      "ad_139 with one rewritten line"
+     ],
+     "available_for_test_usd": 60,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first verified assigned workflow after install and workflow verification failure rate stays at or below 6% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 50,
+     "fits_budget": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_139",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+     "source_id": "ad_139"
+    }
+   ],
+   "decision_deadline": "2026-11-25",
+   "draft_rationale_from_code": "Fund ad_139 in the Northeast with $90 ($4.21 per workflow, workflow verification failure rate 5%). The other $60 stays unallocated because ad_139 is capped at $90 by its current ad limit, and no other eligible option can take the rest. The proposed test costs $50 against $60 left, so it fits the budget. ad_142 in the Northeast is cheaper at $3.64 per workflow, but its workflow verification failure rate is 8.33%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_139",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.21
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_327"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_142",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.64
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_327"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 80.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The release-notes team can reserve an experiment at $25 of media for each arm. First book the current Copilot ad with mature results up to the Northeast rollout cap. Draft a controlled test of the sentence about verification and tell the buyer how much room remains above the experiment's minimum. A rollout success is an attributed new install followed by a first assigned workflow whose output is verified.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "unallocated_budget_usd": 60
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_139 copy line \"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only changed element, so any difference in results can be attributed to the rewritten line."
+   }
+  ],
+  "rationale": "Fund ad_139 in the Northeast with $90, the full amount its current ad limit allows, and leave the other $60 unallocated. It delivers $4.21 per workflow with a workflow verification failure rate of 5%, under the 6% limit. ad_142 is cheaper at $3.64 per workflow, but its 8.33% verification failure rate breaks the limit, so it is excluded. For the test, reserve $25 per arm to edit one line of ad_139's copy; the $60 available covers the $50 estimated cost with room to spare. Switch only if the edited line lowers cost per first verified assigned workflow after install while the workflow verification failure rate stays at or below 6% after both arms settle."
+ }
+}

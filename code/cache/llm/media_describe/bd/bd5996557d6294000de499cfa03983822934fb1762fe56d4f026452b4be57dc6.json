@@ -1,0 +1,88 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\nCTA: Sign Up",
+  "media": [
+   {
+    "file": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "frames": [
+     0.05,
+     1.98,
+     3.91,
+     5.84,
+     7.77,
+     9.7,
+     11.63,
+     13.56,
+     15.49,
+     17.42,
+     19.35,
+     21.28,
+     23.21,
+     25.14,
+     27.07,
+     29.0,
+     30.93,
+     32.86,
+     34.79,
+     36.72,
+     38.65,
+     40.58,
+     42.51,
+     44.44
+    ],
+    "md5": "810d62b5cbafbafc0673a50a99bb759f",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "00:00.1 caption: 'I WAS'",
+   "00:02.0 caption: 'CONSULTING'",
+   "00:05.8 caption: 'WORK.'",
+   "00:07.8 UI title: 'Create a payment link'",
+   "00:07.8 UI fields: 'Select type: Products or subscriptions', 'Product', 'Add recommended products', 'Options: Collect tax automatically, Collect customers' addresses, Require customers to provide a phone number, Limit the number of payments', 'Advanced options'",
+   "00:07.8 UI preview: 'Digital Brand Marketing Landing', 'Product name', 'A$0.00'",
+   "00:07.8 caption: 'LITERALLY'",
+   "00:11.6 UI modal: 'Add a product', 'Name (required): Consulting Session - 60 Minutes', 'Description: One-on-one Zoom strategy call. Includes a session recording and follow-up notes.', 'Pricing: $299.00 AUD, One-off, Default', 'Cancel', 'Add'",
+   "00:11.6 caption: 'THE CLIENT'",
+   "00:13.6 UI title: 'Consulting Session - 60 Minutes for $299.00 AUD'",
+   "00:13.6 UI: 'https://buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00', 'Copied', 'URL parameters', 'Products: Consulting Session - 60 Minutes, Quantity 1, $299.00 AUD', 'Payment methods: Card, Apple Pay, Klarna'",
+   "00:13.6 caption: 'HERE'S'",
+   "00:17.4 web mockup headline: 'Helping Businesses Leverage AI & Automation to Scale Winning Ad Campaigns'",
+   "00:17.4 web mockup subline: 'Melbourne Based Growth-Driven Digital Marketing Consultant, Rated 5/5 by 20+ clients.'",
+   "00:17.4 web mockup card: 'Book a Consultation', 'Consulting Session - 60 Minutes', 'A$299', 'Book a Consultation'",
+   "00:17.4 caption: 'WEBSITE,'",
+   "00:19.4 phone UI: 'Add link', 'URL: https://buy.stripe.com/test_cNiaEP9ur8Tp4781b4grS00', 'Title: Book Consultation'",
+   "00:19.4 caption: 'SOCIAL'",
+   "00:23.2 checkout UI: 'Pay with link', 'Email', 'Payment method: Card, AU BECS Direct Debit, WeChat, Alipay', 'Generate QR code', 'Powered by stripe | Terms | Privacy'",
+   "00:23.2 caption: 'CARDS,'",
+   "00:25.1 checkout UI: 'Continue with Alipay'",
+   "00:25.1 caption: 'METHODS.'",
+   "00:27.1 dashboard UI: 'Your overview', 'Gross volume A$498.00', 'Net volume from sales A$479.97', 'API keys', 'Publishable key', 'Secret key'",
+   "00:27.1 caption: 'EVERYTHING'",
+   "00:30.9 dashboard UI: 'Failed payments', 'New customers', 'Top customers by spend'",
+   "00:30.9 caption: 'AND'",
+   "00:32.9 caption: 'I WENT'",
+   "00:36.7 caption: 'I PROCESSED'",
+   "00:38.6 caption: 'COUNTRIES.'",
+   "00:42.5 caption: 'PAYMENT'",
+   "00:44.4 caption: 'NEEDS'"
+  ],
+  "summary": "A vertical short-form ad in which a consultant walks viewers through a Stripe Payment Link workflow for selling a 60-minute consulting session at A$299. It alternates talking-head footage with screen recordings of creating a product, copying the link, adding it to a website or social profile, and reviewing checkout payment methods and dashboard metrics. The supplied ad copy asks viewers to try the Payment Link workflow in test mode, share a link, open it as a customer, and complete a first test checkout, with a 'Sign Up' call to action.",
+  "visual_details": [
+   "Talking-head man in a black crewneck with clear rectangular glasses and a grey denim cap with gold lettering, shot close-up against a beige wall with white shelving and a red box, framed vertically (9:16).",
+   "Picture-in-picture layout: screen recordings of Stripe dashboards fill the top half at 00:07.8 to 00:30.9, while the speaker stays in the bottom half.",
+   "Stripe payment link creation flow: product type dropdown, product search field, toggles for tax and address collection, and a blue-highlighted 'Add' button with a cursor.",
+   "Payment link detail page showing a copied URL with a 'Copied' tooltip and a product row for the 60-minute consulting session.",
+   "Branded mockup of a dark-background website with a blue-highlighted 'AI & Automation' phrase, a white booking card with a blue calendar-and-camera icon, and a blue 'Book a Consultation' button.",
+   "Phone mockup at 9:41 showing an 'Add link' screen with the Stripe URL and the title 'Book Consultation'.",
+   "Checkout page mockups with a green 'Pay with link' button, payment method radio options, and a blue CTA that changes from 'Generate QR code' to 'Continue with Alipay'.",
+   "Stripe dashboard overview with purple line charts for gross and net volume, failed payments, new customers, and top customers panels, all with blurred figures.",
+   "Bold white captions in black rounded pill labels appear throughout the spoken segments.",
+   "Overall style is fast-paced, casual, and educational, with quick cuts between webcam footage and screen captures."
+  ]
+ }
+}

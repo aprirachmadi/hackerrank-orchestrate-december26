@@ -1,0 +1,80 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Use the assigned Stripe Payment Link to complete a test-mode checkout.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "frames": [
+     0.05,
+     1.13,
+     2.21,
+     3.29,
+     4.37,
+     5.45,
+     6.53,
+     7.61,
+     8.69,
+     9.77,
+     10.85,
+     11.93,
+     13.01,
+     14.09,
+     15.17,
+     16.25,
+     17.33,
+     18.41,
+     19.49,
+     20.57,
+     21.65,
+     22.73,
+     23.81,
+     24.89
+    ],
+    "md5": "b2ffd793f23471d2c516298555aef268",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Now (00:00.1)",
+   "Now that you can build faster (00:01.1–00:03.3)",
+   "Launch sooner with Stripe (00:04.4–00:05.5)",
+   "Invoice / Subscription / Payment link (00:08.7–00:09.8)",
+   "Payment page / After payment (00:10.8–00:13.0)",
+   "Product (00:10.8–00:13.0)",
+   "Choose existing or add new (00:10.8–00:13.0)",
+   "+ Add new product (00:11.9–00:13.0)",
+   "Lora.app (00:11.9–00:15.2)",
+   "$15.00 USD (00:11.9–00:13.0)",
+   "Lora.app, $15.00, Buy (00:14.1–00:15.2)",
+   "Create link (00:14.1–00:15.2)",
+   "do we have a link to share? (00:16.2–00:17.3)",
+   "here it is! (00:17.3)",
+   "Lora.app / https://buy.stripe.com/aF9Uk (00:17.3)",
+   "Payment Received! / now / 2 minutes ago / 2 hours ago (00:18.4–00:19.5)",
+   "Start selling in minutes with payment links (00:20.6–00:23.8)",
+   "stripe (00:24.9)",
+   "Get started today (00:24.9)"
+  ],
+  "summary": "A short vertical animated ad for Stripe. It opens with a purple motion-graphics intro and the headline 'Now that you can build faster' and 'Launch sooner with Stripe'. It then shows a dashboard flow: choosing Payment link from the plus menu, selecting a $15.00 USD product (Lora.app), and clicking Create link to generate a Buy-button preview. A chat exchange shares the resulting buy.stripe.com link, followed by 'Payment Received!' notifications, the tagline 'Start selling in minutes with payment links', and closes with the Stripe logo and 'Get started today'. The supplied ad copy (test-mode checkout, Learn More CTA) does not appear in any of the frames shown.",
+  "visual_details": [
+   "Solid saturated purple-blue full-frame background in the opening and title sections (00:00.1–00:05.5)",
+   "White sans-serif headline text on purple (00:01.1–00:05.5)",
+   "Thin white line-art circles and a white dot with a ring, animated (00:01.1–00:05.5)",
+   "Curved white line path ending in a dot, suggesting motion (00:05.5)",
+   "Light lavender dashboard UI with a grey icon row: grid-plus, help bubble, bell, gear, and a purple plus button; cursor hovers the plus button (00:06.5–00:07.6)",
+   "Dropdown menu with Invoice, Subscription, and Payment link options; Payment link is highlighted in purple (00:08.7–00:09.8)",
+   "White card with Payment page and After payment tabs and a Product field with a dropdown (00:10.8–00:13.0)",
+   "Product option card showing a purple-gradient app icon name Lora.app priced at $15.00 USD, selected with a purple highlight (00:13.0)",
+   "Payment link preview: purple-gradient square icon with white sound-wave bars and a sparkle, Lora.app, $15.00, dark Buy button, and Visa, Mastercard, Amex and Klarna logos (00:14.1–00:15.2)",
+   "Purple Create link button with checkmark and cursor, with small sparkle particles on click (00:14.1–00:15.2)",
+   "Messaging-style chat: outlined lavender incoming bubble, solid purple outgoing bubble, and a link preview card with the same app icon (00:16.2–00:17.3)",
+   "Stacked white and translucent purple payment notification cards with a wallet icon and a green clover emoji (00:18.4–00:19.5)",
+   "Centered white text on purple gradient (00:20.6–00:23.8)",
+   "Centered white stripe wordmark with Get started today tagline on purple (00:24.9)"
+  ]
+ }
+}

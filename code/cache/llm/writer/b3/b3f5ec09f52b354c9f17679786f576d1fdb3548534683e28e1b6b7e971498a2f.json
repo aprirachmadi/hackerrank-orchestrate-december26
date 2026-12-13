@@ -1,0 +1,111 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_643",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_107",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1464"
+     }
+    }
+   ],
+   "as_of": "2026-10-24",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_643",
+     "finding": "Arm_01 (ad_107) spent $112.70 for 14 qualifying outcomes ($8.05 each); 1 of 101 = 0.99%, which meets the 2% limit. Arm_02 (ad_191) spent $112.70 for 28 qualifying outcomes ($4.03 each); 3 of 100 = 3.0%, which misses the 2% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "destination",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "copy language English versus Spanish"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-27",
+   "draft_rationale_from_code": "Fund ad_107 in US Eastern with $140 ($8.05 per checkout, live-mode misrouting rate 0.99%). The ad_191 audit has 1 misroute in 98 checked checkouts with 2 unresolved, so its rate is 1% at best and 3% at worst. The worst case breaks the 2% limit, so ad_191 waits; it can take only 1 more misroute, and clearing both open checkouts would change the call.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.05
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_1464"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.99
+     },
+     "spend_usd": 112.7
+    },
+    {
+     "ad_variant_id": "ad_191",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.03
+     },
+     "qualifying_outcomes": 28,
+     "scope": {
+      "scope_id": "scope_1464"
+     },
+     "secondary": {
+      "additional_events_tolerated": 1,
+      "basis": "1 of 98 adjudicated, 2 unresolved, fixed cohort of 100",
+      "best_case_value": 1.0,
+      "limit": 2.0,
+      "meets_limit": false,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "projected",
+      "unit": "percent",
+      "value": 3.0,
+      "worst_case_value": 3.0
+     },
+     "spend_usd": 112.7
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery. It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 1 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today. For today’s authorization, assume no new reports after the request cutoff. Report the best- and worst-case rates, the most additional misroutes the option can tolerate, and what evidence would change your decision. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_107 with the full $140 for the US Eastern Payment Link rollout. It delivered $8.05 per checkout with a live-mode misrouting rate of 0.99%, which meets the 2% limit. The cheaper ad_191 ($4.03 per checkout) is held back: its audit covers 98 of 100 checkouts with 1 misroute, so its rate runs from 1.0% best case to 3.0% worst case, and the worst case breaks the limit. It can absorb only 1 more misroute, and resolving both open checkouts is the evidence that would change this call."
+ }
+}

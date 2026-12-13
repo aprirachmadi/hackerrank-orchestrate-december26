@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_234",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_114",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_788"
+     }
+    }
+   ],
+   "as_of": "2026-02-07",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-10",
+   "draft_rationale_from_code": "Fund ad_114 in the Northeast with $145 ($5.25 per project, post publish verification failure rate 6.67%). It beats ad_113 in the Northeast, which also meets the limit but costs $6.36 per project.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.36
+     },
+     "qualifying_outcomes": 190,
+     "scope": {
+      "scope_id": "scope_787"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.45
+     },
+     "spend_usd": 1207.7
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.98
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_787"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.62
+     },
+     "spend_usd": 1207.7
+    },
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 12.08
+     },
+     "qualifying_outcomes": 100,
+     "scope": {
+      "scope_id": "scope_788"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.87
+     },
+     "spend_usd": 1207.7
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.25
+     },
+     "qualifying_outcomes": 230,
+     "scope": {
+      "scope_id": "scope_788"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 1207.7
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for verified first published working projects? Explain which breakdown matters. Count one first published project per builder after its URL and prescribed workflow are verified.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "post_publish_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Put the full $145 into ad_114 in the Northeast, where it delivered verified first published working projects at $5.25 each, against $12.08 for ad_113 there. Its post publish verification failure rate of 6.67% is within the 10% limit, and 230 qualifying outcomes support the result. The region breakdown is what matters: ad_114 costs $10.98 per project in the other region, where ad_113 is cheaper at $6.36, so ranking ads across regions would send money to the wrong place."
+ }
+}

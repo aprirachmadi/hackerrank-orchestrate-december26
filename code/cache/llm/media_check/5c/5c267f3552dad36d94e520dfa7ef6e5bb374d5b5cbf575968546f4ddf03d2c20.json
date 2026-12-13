@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "md5": "a22e8c44b6a8fd981336b75a7f93dcf3"
+   }
+  ],
+  "requirement": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement."
+ },
+ "result": {
+  "evidence": "A single cocoa-dusted, cap-topped CHAGEE cup is the hero, labeled \"tiramisu Boba\", with a Da Hong Pao tea ingredient inset; no matcha drink or second served drink appears.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

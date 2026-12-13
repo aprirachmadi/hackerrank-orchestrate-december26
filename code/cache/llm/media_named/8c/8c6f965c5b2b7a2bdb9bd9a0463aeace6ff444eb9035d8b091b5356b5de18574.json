@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "md5": "5dbec31d1bb388b39ecf5d39e3c9fe37"
+   }
+  ],
+  "requirement": "football-season first-app-session explainer"
+ },
+ "result": {
+  "evidence": "The file name and copy about new users seeing the first app session fit the approved theme, but the visual is a $50,000 winning-lineup promo rather than an explainer of that first session, so the package match is ambiguous.",
+  "timestamp": "N/A",
+  "verdict": "unclear"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "md5": "d8396c94ea364b791c71627392dbf2d0"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "AirPods Max 2 (with Apple logo, top center)"
+  ],
+  "summary": "A minimalist, product-only vertical ad for the AirPods Max 2 headphones. The cream headphones sit centred on a light grey background under the Apple logo and wordmark, with their headband duplicated into a fan of coloured arches that evoke sound waves and colour options. The supplied copy ('Listening. Remastered.', a 5% Target Circle Card offer, and a 'Shop Now' CTA) is not rendered in the image itself.",
+  "visual_details": [
+   "Vertical 9:16 format with a plain light grey background",
+   "Centered, symmetrical front view of AirPods Max 2 over-ear headphones",
+   "Starlight cream/beige ear cups and headband, with a metallic adjuster at each side",
+   "Headband shown as several stacked, offset arches in peach/orange, white, dark slate, lavender, and pale pink, suggesting different colourways or sound waves",
+   "Black Apple logo and 'AirPods Max 2' wordmark above the product, with generous empty space around the product",
+   "No people, hands, or lifestyle setting; product-only composition",
+   "The ad copy, CTA, and Target and Target Circle Card details are not visible in the image; they were supplied separately with the creative"
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_638",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_188",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1453"
+     }
+    }
+   ],
+   "as_of": "2026-05-22",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_638",
+     "finding": "Arm_01 (ad_71) spent $115.62 for 16 qualifying outcomes ($7.23 each); 10 of 109 = 9.17%, which meets the 10% limit. Arm_02 (ad_188) spent $115.62 for 27 qualifying outcomes ($4.28 each); 9 of 107 = 8.41%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "destination",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "copy language English versus Marathi"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-24",
+   "draft_rationale_from_code": "Fund ad_188 in Nashik with $150 ($4.28 per purchase, invalid campaign code rate 8.41%). ad_72 in Parbhani looks cheaper at $3.07 per purchase, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.23
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_1453"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.17
+     },
+     "spend_usd": 115.62
+    },
+    {
+     "ad_variant_id": "ad_188",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.28
+     },
+     "qualifying_outcomes": 27,
+     "scope": {
+      "scope_id": "scope_1453"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.41
+     },
+     "spend_usd": 115.62
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The creative team can ship a signed placement crop before the deadline: display only the top 76% of the image, and keep the copy and CTA unchanged. No other asset changes are approved. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_188 in Nashik with $150, live only after the storefront address is verified as Panchvati and with the signed top-76% crop, copy and CTA unchanged. It cost $4.28 per verified purchase versus $7.23 for ad_71, and both met the 10% invalid campaign code limit (8.41% and 9.17%). Avoid Parbhani's ad_72 at $3.07, which is ineligible and cannot count toward this decision. The historical test isolated English versus Marathi copy, with audience, placement, offer, CTA and spend held fixed. Count one eligible in-store purchase per campaign code, verified by store receipt."
+ }
+}

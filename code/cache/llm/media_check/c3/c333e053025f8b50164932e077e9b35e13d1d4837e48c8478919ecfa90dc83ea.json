@@ -1,0 +1,45 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55
+    ],
+    "md5": "4adb322dfdea67461ebb863e3e6bba05",
+    "window": [
+     0,
+     10005
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played footage runs the full 10 seconds (frames through 00:09.6), exceeding the 4-second slot, even though 'Order ahead in the app' appears at 00:03.0.",
+  "timestamp": "00:10.0",
+  "verdict": "fail"
+ }
+}

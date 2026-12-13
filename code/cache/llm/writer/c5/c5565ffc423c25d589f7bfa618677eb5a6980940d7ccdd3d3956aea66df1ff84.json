@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_631",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_97",
+     "allocation_usd": 80,
+     "scope": {
+      "scope_id": "scope_1451"
+     }
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "allocation_usd": 50,
+     "scope": {
+      "scope_id": "scope_1452"
+     }
+    }
+   ],
+   "as_of": "2026-10-14",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_97",
+      "ad_97 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled first app order from new install and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “does moving the first-order cue earlier reduce low-intent installs?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_97",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (does moving the first-order cue earlier reduce low-intent installs) and keep the rest of ad_97 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "does moving the first-order cue earlier reduce low-intent installs?",
+     "source_id": "ad_97"
+    }
+   ],
+   "decision_deadline": "2026-10-18",
+   "draft_rationale_from_code": "Fund ad_97 in Colorado with $80 ($5.36 per order, seven-day uninstall rate 7.69%) and ad_98 in Texas with $50 ($8.24 per order, seven-day uninstall rate 6.76%). The draft test (“does moving the first-order cue earlier reduce low-intent installs?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_97 that changes only that one element. ad_99 in Colorado is cheaper at $3.83 per order, but its seven-day uninstall rate is 15%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.36
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_1451"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 642.6
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.24
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_1452"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.76
+     },
+     "spend_usd": 642.6
+    },
+    {
+     "ad_variant_id": "ad_99",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.83
+     },
+     "qualifying_outcomes": 168,
+     "scope": {
+      "scope_id": "scope_1451"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.0
+     },
+     "spend_usd": 642.6
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $130 across the two approved markets for fulfilled first app orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘does moving the first-order cue earlier reduce low-intent installs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the timing of the first-order cue in ad_97 to test whether moving it earlier reduces low-intent installs, keeping everything else in ad_97 fixed.",
+    "reason": "This directly answers the draft question 'does moving the first-order cue earlier reduce low-intent installs?' and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_97 in Colorado with $80 and ad_98 in Texas with $50, spending the full $130 today. ad_97 delivers a cost per order of $5.36 with a seven-day uninstall rate of 7.69%, under the 10% limit. The cheaper ad_99 in Colorado at $3.83 per order fails the limit with a 15% uninstall rate, so it is excluded. The cue-timing test is awaiting approval and does not change today's spend; once approved, run it as a two-arm test on ad_97 that changes only the first-order cue timing, and switch only if cost per order drops while the uninstall rate stays at or below 10%."
+ }
+}

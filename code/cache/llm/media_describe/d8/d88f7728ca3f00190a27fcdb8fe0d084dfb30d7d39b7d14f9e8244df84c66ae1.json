@@ -1,0 +1,66 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55
+    ],
+    "md5": "4adb322dfdea67461ebb863e3e6bba05",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "STARBUCKS® REWARDS",
+   "[FUNKY MUSIC]",
+   "Coffee break? We've got you.",
+   "Order ahead in the app",
+   "Pick the time that works for you",
+   "Pickup time",
+   "3-6 mins or schedule",
+   "ASAP in 3-6 mins",
+   "11:10-11:15",
+   "11:15-11:20",
+   "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+   "Download the app and join"
+  ],
+  "summary": "A vertical (9:16) Starbucks Rewards video ad in three parts: a smiling woman holding a green iced drink, a person ordering on a phone outdoors, and a coffee macro with a pickup-time picker UI. It ends on a 'Download the app and join' end card with small-print terms. The on-screen copy covers ordering ahead and choosing a pickup time at participating stores. The supplied ad copy ('On a tight break?...') and 'Install Now' CTA do not appear on screen, so they are not part of the transcribed text.",
+  "visual_details": [
+   "00:00.1: Smiling woman with shoulder-length reddish hair in a dark green knit sweater, holding up a green iced drink with a clear lid and Starbucks siren logo; green nail polish; blurred warm indoor background; dark frame edges.",
+   "00:01.1: Same woman and cup shot; headline 'Coffee break? We've got you.' added in white serif type over the dark upper area.",
+   "00:02.0: Close-up of a person in a light-wash denim jacket holding a phone in one hand with green-painted nails and a key ring with keys; outdoor setting with blurred trees and sky.",
+   "00:03.0: Same phone/keys shot with headline 'Order ahead in the app' in white serif type.",
+   "00:04.0: Macro shot of a latte-style drink with brown and cream swirls, coffee grounds and dark bubbles on the surface; warm amber tones.",
+   "00:05.0: Coffee macro background with headline 'Pick the time that works for you'; white UI card with 'Pickup time' label, dark green dropdown showing clock icon and '3-6 mins or schedule', and a 'ASAP in 3-6 mins' option below.",
+   "00:05.5: Dropdown list expands showing 'ASAP in 3-6 mins' and '11:10-11:15' options.",
+   "00:06.5: Time picker wheel with '11:10-11:15' highlighted in the centre, faded options above and below ('ASAP in 3-6 mins', '11:15-11:20').",
+   "00:07.5: Coffee macro with no headline; small-print legal line appears at the bottom.",
+   "00:08.6: Coffee macro with headline 'Download the app and join' in white serif type over a darkened, blurred background.",
+   "00:09.6: Same end card as 00:08.6, with the Starbucks Rewards wordmark and legal line still visible."
+  ]
+ }
+}

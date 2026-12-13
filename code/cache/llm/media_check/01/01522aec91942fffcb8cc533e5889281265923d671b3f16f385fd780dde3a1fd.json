@@ -1,0 +1,14 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Install Now",
+  "media": [],
+  "requirement": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+ },
+ "result": {
+  "evidence": "The served text-only unit has no image or video, and its copy reads \"choose a pickup time at a participating store\" with the CTA \"Install Now\".",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

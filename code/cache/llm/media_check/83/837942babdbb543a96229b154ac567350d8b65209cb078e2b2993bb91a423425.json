@@ -1,0 +1,36 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Build the assigned starter workflow, check that it works, and verify the URL after you publish.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "frames": [
+     6.35,
+     6.85,
+     7.35,
+     7.85,
+     8.35,
+     8.85,
+     9.35,
+     9.85,
+     10.35,
+     10.85,
+     11.35
+    ],
+    "md5": "2597aa51ef9ae1b442caa4022fc9fd5c",
+    "window": [
+     6300,
+     11500
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The populated weekly shift grid is on screen from the first played frame, with shifts such as \"3–10p Close\" for Maya Chen's row and \"6a–1p Open\" on Fri 13 at 00:06.3, under the \"This week\" heading.",
+  "timestamp": "00:06.3",
+  "verdict": "pass"
+ }
+}

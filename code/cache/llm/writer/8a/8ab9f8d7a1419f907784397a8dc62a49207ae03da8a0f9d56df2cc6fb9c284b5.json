@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_474",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_182",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_231"
+     }
+    }
+   ],
+   "as_of": "2026-06-20",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_474",
+     "finding": "Arm_01 (ad_123) spent $642.32 for 104 qualifying outcomes ($6.18 each); 40 of 605 = 6.61%, which meets the 8% limit. Arm_02 (ad_182) spent $642.32 for 176 qualifying outcomes ($3.65 each); 56 of 744 = 7.53%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_182 copy",
+      "ad_182 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible coastal collection order and coastal collection return rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_182",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+     "source_id": "ad_182"
+    }
+   ],
+   "decision_deadline": "2026-06-23",
+   "draft_rationale_from_code": "Fund ad_182 in New York with $155 (the best net value per dollar, coastal collection return rate 7.53%). The completed test ($6.18 versus $3.65 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_182 copy against ad_182 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3725.68
+     },
+     "qualifying_outcomes": 104,
+     "scope": {
+      "scope_id": "scope_231"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.61
+     },
+     "spend_usd": 642.32
+    },
+    {
+     "ad_variant_id": "ad_182",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6749.68
+     },
+     "qualifying_outcomes": 176,
+     "scope": {
+      "scope_id": "scope_231"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.53
+     },
+     "spend_usd": 642.32
+    }
+   ],
+   "objective": "net_value",
+   "question": "Review the A/B report for net contribution from retained Coastal Collection orders. Can the team apply the proposed creative edit in New York before the next flight? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\" so it names the qualifying step directly, leaving everything else in ad_182 unchanged.",
+    "reason": "Isolating the copy as the only change means any difference in results can be credited to that line."
+   }
+  ],
+  "rationale": "Fund ad_182 in New York with the full $155 and keep its current copy for this flight. It produced $6,749.68 in net value against $3,725.68 for ad_123, and both stayed within the 8% coastal collection return limit (7.53% and 6.61%). Its lower cost per order ($3.65 versus $6.18) matters less because net value is the goal. The rewritten line has not been tested, so it cannot be applied in New York before the 2026-06-23 deadline; run the proposed one-line test first and switch only if it lowers cost per retained eligible coastal collection order while returns stay at or below 8%."
+ }
+}

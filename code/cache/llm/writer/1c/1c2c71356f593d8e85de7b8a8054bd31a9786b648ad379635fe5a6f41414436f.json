@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_364",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1258"
+     }
+    }
+   ],
+   "as_of": "2026-06-21",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-24",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $155 (the best net value per dollar, coastal collection return rate 4.55%). delivery_2207 ran in a New York scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10023.72
+     },
+     "qualifying_outcomes": 266,
+     "scope": {
+      "scope_id": "scope_1258"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.55
+     },
+     "spend_usd": 1148.28
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7671.72
+     },
+     "qualifying_outcomes": 210,
+     "scope": {
+      "scope_id": "scope_1258"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.35
+     },
+     "spend_usd": 1148.28
+    }
+   ],
+   "objective": "net_value",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for net contribution from retained Coastal Collection orders? Use delivery_2207 as the reference extract for this review. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_123 in New York with the full $155 budget. It has the highest net value at $10,023.72 across 266 qualifying orders, versus $7,671.72 for ad_124, and its Coastal Collection return rate of 4.55% is under the 8% limit. The past campaign report does not give a usable benchmark for this client: delivery_2207 ran in a New York scope that is not eligible for this buy, so its stronger-looking results would overstate what to expect here."
+ }
+}

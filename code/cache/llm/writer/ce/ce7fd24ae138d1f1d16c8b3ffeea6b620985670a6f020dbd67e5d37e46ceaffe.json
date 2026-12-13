@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_202",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_09",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_421"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_09 in Twin Cities with $125 (105 confirmed units so far, late gift fulfillment rate 3.85%). Checkout starts and gross orders are earlier steps that include people who never finish, so the budget follows the final unit count.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 105
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_421"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.85
+     },
+     "spend_usd": 590.05
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 75
+     },
+     "qualifying_outcomes": 75,
+     "scope": {
+      "scope_id": "scope_421"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.17
+     },
+     "spend_usd": 590.05
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "The client asks why checkout starts and gross orders and the final result disagree. Where should the next $125 go? Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_09 in Twin Cities with $125, since it has the most confirmed net fulfilled featured Apple units at 105, and its late gift fulfillment rate of 3.85% is under the 6% limit. Checkout starts and gross orders disagree with the final result because they include people who never finish checkout and orders later canceled or returned, while the budget follows only paid-for, fulfilled units. ad_11 reached 75 units at 4.17%, so it is not funded, and no test is proposed because no comparisons were run."
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_27",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_124",
+     "allocation_usd": 84,
+     "scope": {
+      "scope_id": "scope_26"
+     }
+    },
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 86,
+     "scope": {
+      "scope_id": "scope_07"
+     }
+    }
+   ],
+   "as_of": "2026-06-27",
+   "budget_usd": "197.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-29",
+   "draft_rationale_from_code": "Fund ad_124 in New York with $84 (the best net value per dollar, coastal collection return rate 5.88%) and ad_123 in Massachusetts with $86 (the best net value per dollar, coastal collection return rate 6.67%). The other $27 stays unallocated because New York is capped at $84 and Massachusetts is capped at $86, and no other eligible option can take the rest. ad_123 in New York can’t be funded yet because its coastal collection return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_126",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 727.0
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_26"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.39
+     },
+     "spend_usd": 71.0
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 620.0
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_26"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 434.0
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_26"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": null,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 70.0
+    },
+    {
+     "ad_variant_id": "ad_125",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 345.0
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_26"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 75.0
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 688.0
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_07"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.18
+     },
+     "spend_usd": 68.0
+    },
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 536.0
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_07"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_125",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 384.0
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_07"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": null,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 78.0
+    },
+    {
+     "ad_variant_id": "ad_126",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 304.0
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_07"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 74.0
+    }
+   ],
+   "objective": "net_value",
+   "question": "Bose finance wants the Coastal Collection reservations justified after returns. Pick the funded New York and Massachusetts variants and give the observed net contribution for each at the stated unit value. Show the dollar impact if one credited order were reversed in each selected historical cohort. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "7",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 27
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_124 in New York with $84 and ad_123 in Massachusetts with $86, leaving $27 unallocated. Both pass the 7% Coastal Collection return-rate limit with confirmed data, at 5.88% and 6.67%, and their observed net values are $620 and $536. The facts give no per-order value, so I cannot state the dollar impact of reversing one credited order. The traps avoided are ad_126 in New York ($727 net value, 17.39% return rate) and ad_124 in Massachusetts ($688, 18.18%), which have higher net value but fail the limit. ad_123 in New York stays unfunded until its return rate is confirmed, with a decision deadline of 2026-06-29."
+ }
+}

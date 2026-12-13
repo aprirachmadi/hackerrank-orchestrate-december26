@@ -1,0 +1,78 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_470",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-07-24",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-26",
+   "draft_rationale_from_code": "Hold the full $135 for now: no eligible option clears the paid pickup cancellation rate limit (at or below 8%) with settled results and room to spend.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": -44.0
+     },
+     "projected_outcomes": 14,
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_564"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 988.47
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": -35.25
+     },
+     "projected_outcomes": 19,
+     "qualifying_outcomes": 144,
+     "scope": {
+      "scope_id": "scope_564"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.19
+     },
+     "spend_usd": 988.47
+    }
+   ],
+   "objective": "net_value",
+   "question": "The Los Angeles CHAGEE pickup campaign has been asked to pay back its own media cost. Compare the signed whole-order contribution for each approved booking and say whether either is worth reserving. Credit one paid and fulfilled featured tiramisu drink order per order ID. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 135
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Hold the full $135 unallocated: neither approved booking is worth reserving for the Los Angeles CHAGEE pickup campaign. Both ad_101 and ad_102 keep paid pickup cancellations within the 8% limit, at 6.19% and 5.88%, but neither pays back its media cost. Their projected net values are -$35.25 for ad_101 and -$44.00 for ad_102, each on $988.47 of spend. With no positive net value, no ad is funded, and the $135 stays unallocated until a booking projects a positive return."
+ }
+}

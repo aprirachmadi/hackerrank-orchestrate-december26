@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_330",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 67,
+     "scope": {
+      "scope_id": "scope_848"
+     }
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_849"
+     }
+    }
+   ],
+   "as_of": "2026-12-10",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-12",
+   "draft_rationale_from_code": "Fund ad_21 in Greater London with $67 ($6.47 per gift claim, rejected eligible area claim rate 4.08%) and ad_23 in West Midlands with $35 ($19.24 per gift claim, rejected eligible area claim rate 6.12%). The other $33 stays unallocated because ad_21 is capped at $67 by its current ad limit and West Midlands is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.47
+     },
+     "qualifying_outcomes": 140,
+     "scope": {
+      "scope_id": "scope_848"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.08
+     },
+     "spend_usd": 905.5
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.32
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_848"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.26
+     },
+     "spend_usd": 905.5
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 19.24
+     },
+     "qualifying_outcomes": 50,
+     "scope": {
+      "scope_id": "scope_849"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.12
+     },
+     "spend_usd": 962.1
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for confirmed free-gift claims. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 33
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_21 in Greater London with $67 and ad_23 in West Midlands with $35, leaving $33 of the $135 budget unallocated. ad_21 has the lowest cost per confirmed gift claim at $6.47, with a rejected eligible area claim rate of 4.08%, well inside the 8% limit. The trap to avoid is funding ad_23 on the strength of its Greater London result: there it costs $11.32 per claim, and its West Midlands cost of $19.24 is higher, so it is funded only there at $35. The $33 stays unallocated because ad_21 is capped at $67 by its current ad limit, West Midlands is capped at $35, and no other eligible option can take the rest."
+ }
+}

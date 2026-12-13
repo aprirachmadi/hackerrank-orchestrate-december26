@@ -1,0 +1,173 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_78",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_219",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1104"
+     }
+    }
+   ],
+   "as_of": "2026-09-25",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_78",
+     "finding": "Arm_01 (ad_218) spent $518.14 for 69 qualifying outcomes ($7.51 each); 23 of 322 = 7.14%, which meets the 10% limit. Arm_02 (ad_219) spent $518.14 for 93 qualifying outcomes ($5.57 each); 28 of 399 = 7.02%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_219 copy",
+      "ad_219 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible air monarch iv order and eligible air monarch iv return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_219",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+     "source_id": "ad_219"
+    }
+   ],
+   "decision_deadline": "2026-09-28",
+   "draft_rationale_from_code": "Fund ad_219 in California with $125 ($5.57 per order, Air Monarch IV return rate 7.02%). The ad_219 creative that played meets the signed creative note: The still shows a white leather upper with a navy-outlined, silver-filled Swoosh on the side panel, which is a light upper with a contrasting Swoosh…. ad_218 is held back because what played does not meet that note: The served still shows an all-black shoe: the upper is black and the Swoosh is black on black, so it is neither a light upper nor a contrasting Swoosh. The completed test ($7.51 versus $5.57 per order) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_218",
+     "evidence": "The served still shows an all-black shoe: the upper is black and the Swoosh is black on black, so it is neither a light upper nor a contrasting Swoosh.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1104",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_219",
+     "evidence": "The still shows a white leather upper with a navy-outlined, silver-filled Swoosh on the side panel, which is a light upper with a contrasting Swoosh as the note requires.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1104",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_219",
+     "on_screen_text": [
+      "AIR (on the heel midsole)",
+      "Partially legible small print on the heel tab, not fully readable"
+     ],
+     "summary": "A product-only image of the white and navy Nike Air Monarch IV training shoe in side profile on a plain white background. The ad copy (outside the image) reads 'See available sizes for the Nike Air Monarch IV before ordering,' with a 'Shop Now' call to action.",
+     "visual_details": [
+      "White leather low-top sneaker shown in a lateral (outer side) profile view",
+      "Navy blue accents on the swoosh outline, heel collar, lace-area trim, and bottom edge of the sole",
+      "Metallic silver swoosh logo inside a navy outline on the side panel",
+      "Visible Air cushioning unit in the heel, with 'AIR' printed on it",
+      "Perforated detailing on the toe box and side panel",
+      "Thick white midsole with navy trim",
+      "Product-only shot on a plain white background with a soft contact shadow beneath the shoe",
+      "No people, models, or UI elements visible"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_219",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.57
+     },
+     "qualifying_outcomes": 93,
+     "scope": {
+      "scope_id": "scope_1104"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.02
+     },
+     "spend_usd": 518.14
+    },
+    {
+     "ad_variant_id": "ad_218",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.51
+     },
+     "qualifying_outcomes": 69,
+     "scope": {
+      "scope_id": "scope_1104"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 518.14
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still before choosing a budget plan. Explain the result of the completed test and propose a next edit that preserves the approved SKU presentation. Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line 'See available sizes for the Nike Air Monarch IV before ordering' so it names the qualifying step directly, leaving everything else in the ad unchanged.",
+    "reason": "This isolates the copy as the only change in the follow-up test."
+   }
+  ],
+  "rationale": "Fund ad_219 in California with $125 now: it delivered $5.57 per order versus $7.51 for ad_218, with a 7.02% eligible Air Monarch IV return rate under the 10% limit. ad_218 is held back because its served still is an all-black shoe with a black-on-black Swoosh, failing the signed light-upper and contrasting-Swoosh requirement, while ad_219 shows a white leather upper with a navy-outlined, silver Swoosh that passes. The completed test changed only the media asset, with 93 qualifying outcomes for ad_219 and 69 for ad_218 at $518.14 spend each. Next, test one rewritten copy line on ad_219 against the current copy, keeping everything else fixed."
+ }
+}

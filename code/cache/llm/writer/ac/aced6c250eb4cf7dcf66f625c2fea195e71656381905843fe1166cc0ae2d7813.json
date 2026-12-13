@@ -1,0 +1,120 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_572",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_131",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1337"
+     }
+    }
+   ],
+   "as_of": "2026-08-27",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-30",
+   "draft_rationale_from_code": "Fund ad_131 in Texas with $120 ($8.48 per published campaign, first sandbox publish failure rate 7.84%). ad_132 is held back because what played does not meet that note: The served ad is a LinkedIn 'Cut the bullspend' views-without-conversions creative, which is a different package from the required 'first sandbox…. The placement approval requires the first sandbox publish walkthrough copy; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_131",
+     "evidence": "The ad copy describes the sandbox walkthrough from draft to published, but the image headline \"Cut the bullspend.\" is a different theme, and the file name doesn't identify a package.",
+     "requirement": "first sandbox publish walkthrough copy",
+     "scope_id": "scope_1337",
+     "timestamp": "",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_132",
+     "evidence": "The served ad is a LinkedIn 'Cut the bullspend' views-without-conversions creative, which is a different package from the required 'first sandbox publish walkthrough' creative, and nothing in the copy or file name references that walkthrough.",
+     "requirement": "first sandbox publish walkthrough copy",
+     "scope_id": "scope_1337",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_131",
+     "on_screen_text": [
+      "Cut the bull$pend.",
+      "Linkedin"
+     ],
+     "summary": "A portrait-format still ad for LinkedIn showing a man in a red sweater sprawled in a sculptural green chair while working on a laptop. The white headline 'Cut the bull$pend.' and the LinkedIn logo sit over the left side of the image. The supplied ad copy and 'Learn More' CTA are not visible in the image itself.",
+     "visual_details": [
+      "Vertical (portrait) framing, roughly 9:16",
+      "Man in a red-orange knit sweater, navy trousers, and dark shoes, with one leg raised over the chair arm",
+      "Man holds an open laptop or tablet and looks at its screen with a focused expression",
+      "Wristwatch on his left wrist",
+      "Large sculptural sage-green upholstered chair with curved, rounded forms",
+      "Small round green cushion beside him",
+      "Light wooden floor, beige wall, and a window with soft daylight in the background",
+      "White headline text in a large bold sans-serif, left-aligned over the image",
+      "White LinkedIn logo with 'in' icon in the lower left, below the headline"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.48
+     },
+     "qualifying_outcomes": 54,
+     "scope": {
+      "scope_id": "scope_1337"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.84
+     },
+     "spend_usd": 457.8
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.48
+     },
+     "qualifying_outcomes": 54,
+     "scope": {
+      "scope_id": "scope_1337"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.35
+     },
+     "spend_usd": 457.8
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_131 in Texas with the full $120. It has a cost per order of $8.48 across 54 qualifying outcomes and a first sandbox publish failure rate of 7.84%, under the 10% limit. Hold back ad_132 despite its matching $8.48 cost per order, because its served creative is a 'Cut the bullspend' views-without-conversions package, not the required first sandbox publish walkthrough copy. The evidence does not settle whether the draft-to-publish step should come before the benefit: ad_131's copy describes the walkthrough, but its on-screen headline 'Cut the bull$pend.' leads and the step is not visible, so confirm the shipped creative before the August 30 deadline."
+ }
+}

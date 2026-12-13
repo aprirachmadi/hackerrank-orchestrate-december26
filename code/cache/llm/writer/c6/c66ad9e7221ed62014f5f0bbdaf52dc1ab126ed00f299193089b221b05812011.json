@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_425",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_97",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_1287"
+     }
+    }
+   ],
+   "as_of": "2026-10-18",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-22",
+   "draft_rationale_from_code": "Fund ad_97 in Colorado with $130 ($5.66 per order, seven-day uninstall rate 8.51%). delivery_2248 ran in a Colorado scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.66
+     },
+     "qualifying_outcomes": 168,
+     "scope": {
+      "scope_id": "scope_1287"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.51
+     },
+     "spend_usd": 951.36
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.93
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_1287"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.84
+     },
+     "spend_usd": 951.36
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first app orders? Use delivery_2248 as the reference extract for this review. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_97 in Colorado with the full $130 budget. It delivered fulfilled first app orders at $5.66 each on 168 outcomes, below ad_98's $7.93, and its seven-day uninstall rate of 8.51% stays under the 10% limit. The past campaign report (delivery_2248) is not a usable benchmark because it ran in a Colorado scope that is not eligible for this buy, so it is context only. Decide by 2026-10-22."
+ }
+}

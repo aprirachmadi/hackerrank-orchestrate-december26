@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_161",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_208"
+     }
+    }
+   ],
+   "as_of": "2026-09-26",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_161",
+     "finding": "Arm_01 (ad_92) spent $638.85 for 65 qualifying outcomes ($9.83 each); 50 of 535 = 9.35%, which meets the 10% limit. Arm_02 (ad_173) spent $638.85 for 113 qualifying outcomes ($5.65 each); 57 of 545 = 10.46%, which misses the 10% limit.",
+     "held_fixed": [
+      "offer",
+      "CTA",
+      "media",
+      "original body copy",
+      "market",
+      "channel",
+      "mutually exclusive assignment roster",
+      "matched audit window"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_92 copy",
+      "ad_92 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible air monarch iv order and eligible air monarch iv return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_92",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+     "source_id": "ad_92"
+    }
+   ],
+   "decision_deadline": "2026-09-29",
+   "draft_rationale_from_code": "Fund ad_92 in California with $125 ($9.83 per order, Air Monarch IV return rate 9.35%). The completed test ($9.83 versus $5.65 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_92 copy against ad_92 with one rewritten line. ad_173 in California is cheaper at $5.65 per order, but its Air Monarch IV return rate is 10.46%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.83
+     },
+     "qualifying_outcomes": 65,
+     "scope": {
+      "scope_id": "scope_208"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.35
+     },
+     "spend_usd": 638.85
+    },
+    {
+     "ad_variant_id": "ad_173",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.65
+     },
+     "qualifying_outcomes": 113,
+     "scope": {
+      "scope_id": "scope_208"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.46
+     },
+     "spend_usd": 638.85
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "California has a proposed change to the Nike size message. Use the completed comparison and the latest returns review to decide what goes live, and say what the test supports even if the better sales result cannot ship. If needed, propose one way to reduce the return risk in a follow-up. Count one kept eligible Air Monarch IV order after the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"A trainer for days on and off the field.\" in ad_92 to name the qualifying step directly, keeping the rest of the copy fixed.",
+    "reason": "This isolates the copy as the only change, so any result can be credited to it."
+   }
+  ],
+  "rationale": "Fund ad_92 in California with the full $125. It keeps eligible Nike Air Monarch IV returns at 9.35%, within the 10% limit, while ad_173 is cheaper at $5.65 per kept order but returns 10.46%, so it cannot ship. The completed test changed only the opening line of copy, and it shows that line drives both the cost gap ($9.83 for ad_92 versus $5.65 for ad_173) and the return gap. Next, run ad_92 against a version with one rewritten line, and switch only if cost per kept order falls while returns stay at or below 10% after both arms settle, before the 2026-09-29 deadline."
+ }
+}

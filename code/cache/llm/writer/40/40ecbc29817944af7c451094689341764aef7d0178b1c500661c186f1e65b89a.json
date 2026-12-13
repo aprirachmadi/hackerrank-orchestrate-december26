@@ -1,0 +1,170 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_106",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_117",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1118"
+     }
+    }
+   ],
+   "as_of": "2026-07-18",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_117 opening",
+      "ad_117 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per retained eligible soundgear clips order and eligible soundgear clips return rate stays at or below 10% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_117",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 3.40% click rate in delivery_2014, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Anker soundcore ad_122 opens: “The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested.”",
+     "source_id": "ad_122"
+    }
+   ],
+   "decision_deadline": "2026-07-21",
+   "draft_rationale_from_code": "Fund ad_117 in California with $150 ($5.15 per order, Soundgear Clips return rate 8.33%). The Anker soundcore ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested.”. Next, test the opening line of copy on its own: current ad_117 opening against ad_117 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_117",
+     "on_screen_text": [
+      "Being a long",
+      "So I will",
+      "Soundgear Clips because",
+      "and do a 5K",
+      "She also cooked",
+      "I'm so basic",
+      "played and quite literally",
+      "it was the 5K",
+      "a beginner",
+      "open sound technology",
+      "And then sadly",
+      "But yeah",
+      "BRAZIL (on knit sweater, 00:14.4 and 00:23.4)",
+      "JBL (on red banner, 00:37.7)"
+     ],
+     "summary": "A casual, vlog-style social video featuring several women showing JBL Soundgear Clips open-ear earbuds across an airport, a hotel room, a 5K run, and a JBL event. Lavender earbuds in a clear case are shown repeatedly, with on-screen captions narrating the product. The provided ad copy asks whether viewers want to see how open-ear clips look on, points to the fit of the Soundgear Clips, and ends with a 'Shop now' CTA.",
+     "visual_details": [
+      "00:00.1: Woman in navy tee and wide-leg jeans walking in a modern airport terminal with a white curved wall, grey speckled floor, and ceiling lights.",
+      "00:03.6: Close POV of hands holding a tan/olive bag with a red-tipped strap; beige jacket sleeve and jeans visible.",
+      "00:07.2: Hands open a translucent lavender case showing purple clip-on open-ear earbuds, with an olive bag in the background.",
+      "00:10.8: Two women running on a tree-lined road in daylight; one in a pink top and leggings, the other in a black jacket, filmed selfie-style.",
+      "00:14.4: Woman in a green-and-yellow knit crop top with 'BRAZIL' lettering sitting on a bed in a hotel room with a dark wood door.",
+      "00:18.0: Close-up of a woman in a green-and-yellow knit top fitting a lavender earbud, with a second woman in a red mesh top behind her.",
+      "00:23.4: Two women at dusk in front of a dark blue sky; one in a Brazil-style knit top, the other in a red mesh top.",
+      "00:27.0: Two women in a hotel room; one in a mauve sports top holding a blue earbud case, the other in a black zip jacket; purple earbuds visible in ears.",
+      "00:30.6: Two women running on a street in autumn light, one in a pink outfit with a hydration vest, the other in black, selfie angle.",
+      "00:34.1: Woman in a pink outfit and black hydration vest giving a high-five to the camera at a roadside event with a red gas station in the background.",
+      "00:37.7: Outdoor event with a red JBL banner, a DJ table with speakers, and people in casual clothing under a bright sky.",
+      "00:41.3: Two women hugging in an airport corridor, one in a green sweater with a brown bag, the other in a cream jacket and plaid sleeve."
+     ]
+    },
+    {
+     "ad_id": "ad_122",
+     "on_screen_text": [
+      "The Anker"
+     ],
+     "summary": "A vertical close-up of a smiling bearded man in a navy T-shirt holding a black clip-on earbud toward the camera, with a blurred gold-lit background. The single caption 'The Anker' is cyan with a black outline. The image shows no product name, price, or CTA text, so the ad copy and 'Shop now' button supplied with the request do not appear in this frame.",
+     "visual_details": [
+      "Vertical (portrait) frame with shallow depth of field; the foreground hand and earbud are the sharpest area, and the background is heavily blurred",
+      "A man with short dark hair and a beard, smiling broadly and looking toward the camera",
+      "He holds up a small black clip-on earbud in his outstretched hand, pointing it at the camera",
+      "Navy blue crew-neck t-shirt with large white block lettering on the chest, partially legible as 'BSS'",
+      "Orange and red wristband on his wrist",
+      "Blurred warm gold/yellow circular light on a wall behind him, against a pale grey-blue background",
+      "Cyan caption with a black outline centred in the lower third, reading 'The Anker'"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.15
+     },
+     "qualifying_outcomes": 195,
+     "scope": {
+      "scope_id": "scope_1118"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 1003.99
+    },
+    {
+     "ad_variant_id": "ad_118",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.02
+     },
+     "qualifying_outcomes": 143,
+     "scope": {
+      "scope_id": "scope_1118"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 1003.99
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Anker soundcore to set an engagement target for the next creative test? Which client spend still makes sense for retained Soundgear Clips orders? Use delivery_2014 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line in the style of the peer's first line, \"The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested,\" keeping the offer, CTA and audience fixed.",
+    "reason": "The peer ad's 3.40% click rate came from a different flight and offer in the 2014 delivery extract, so it is an idea source, not a target."
+   }
+  ],
+  "rationale": "Fund ad_117 in California with $150: it delivers a $5.15 cost per order and an 8.33% Soundgear Clips return rate, within the 10% limit, and beats ad_118 at $7.02. Anker soundcore can't set an engagement target, because its 3.40% click rate came from a different flight and offer, so we borrow only the short, direct opening-line idea from ad_122. Next, test ad_117's current opening against a peer-style opening, with offer, CTA, audience, placement and spend per arm held fixed. Switch only if cost per retained eligible Soundgear Clips order falls and return rate stays at or below 10% after both arms settle."
+ }
+}

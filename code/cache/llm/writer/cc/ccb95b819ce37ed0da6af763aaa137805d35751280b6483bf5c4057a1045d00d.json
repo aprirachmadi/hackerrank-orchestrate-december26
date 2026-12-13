@@ -1,0 +1,155 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_612",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_197",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1371"
+     }
+    }
+   ],
+   "as_of": "2026-03-13",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_612",
+     "finding": "Arm_01 (ad_197) spent $599.76 for 26 qualifying outcomes ($23.07 each); 24 of 372 = 6.45%, which meets the 10% limit. Arm_02 (ad_196) spent $599.76 for 19 qualifying outcomes ($31.57 each); 25 of 340 = 7.35%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "CTA “Shop Now” versus “Learn More”",
+      "played video window 00:07.2–00:11.6 versus 00:01.7–00:05.4"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:10.3–00:11.6 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per four distinct lines active and ports complete and number transfer failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_197",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:10.3–00:11.6 moment.",
+     "reason": "That segment drew 53 CTA clicks from 7766 playbacks (0.68 per 100) versus 0.32 in the current opening.",
+     "reference": "00:10.3–00:11.6",
+     "source_id": "video-segment_539"
+    }
+   ],
+   "decision_deadline": "2026-03-17",
+   "draft_rationale_from_code": "Fund ad_197 in Dallas–Fort Worth with $145 ($23.07 per four-line switch, number transfer failure rate 6.45%). The ad_197 creative that played meets the signed creative note: On-screen text reads \"starting at $25 mo per line\" and \"for 4 lines\", both legible in the played frames at 00:08.2. ad_196 is held back because what played does not meet that note: Played frames show only \"Same phones. New plan.\" and phone-case imagery; no starting monthly price or four-line qualifier appears as on-screen text at 00:01.7-00:05.4. The completed test ($23.07 versus $31.57 per four-line switch) changed the CTA (“Shop Now” versus “Learn More”) and also the played video window (00:07.2–00:11.6 versus 00:01.7–00:05.4), so the result can’t be credited to one edit.",
+   "media": [
+    {
+     "ad_id": "ad_196",
+     "evidence": "Played frames show only \"Same phones. New plan.\" and phone-case imagery; no starting monthly price or four-line qualifier appears as on-screen text.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1371",
+     "timestamp": "00:01.7-00:05.4",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_197",
+     "evidence": "On-screen text reads \"starting at $25 mo per line\" and \"for 4 lines\", both legible in the played frames.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1371",
+     "timestamp": "00:08.2",
+     "verdict": "pass"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_196",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 31.57
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_1371"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.35
+     },
+     "spend_usd": 599.76
+    },
+    {
+     "ad_variant_id": "ad_197",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 23.07
+     },
+     "qualifying_outcomes": 26,
+     "scope": {
+      "scope_id": "scope_1371"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.45
+     },
+     "spend_usd": 599.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "AT&T needs a Dallas–Fort Worth four-line placement after the inventory handoff. Compare what the two delivered cuts actually show, reconcile the account terms, and decide what to reserve. Explain the historical result and design a useful next test. Credit one household after four eligible lines are active and the required transfers finish within seven days of the ad click. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_197 video with the 00:10.3–00:11.6 moment (video-segment_539).",
+    "reason": "That segment drew 53 CTA clicks from 7766 playbacks (0.68 per 100) versus 0.32 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_197 in Dallas–Fort Worth with $145: its \"starting at $25 mo per line\" and \"for 4 lines\" text is legible at 00:08.2, and it cost $23.07 per four-line switch versus $31.57 for ad_196. Hold ad_196 back because its frames at 00:01.7-00:05.4 show only \"Same phones. New plan.\", with no starting price or four-line qualifier. The completed test changed both the CTA and the video window, so that gap cannot be credited to one edit. Next, test opening ad_197 with the 00:10.3–00:11.6 moment, which drew 0.68 CTA clicks per 100 playbacks versus 0.32, and switch only if cost per four-line switch drops while number transfer failure rate stays at or below 10%."
+ }
+}

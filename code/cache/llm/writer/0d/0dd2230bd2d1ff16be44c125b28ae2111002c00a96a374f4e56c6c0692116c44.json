@@ -1,0 +1,116 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_442",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_13",
+     "allocation_usd": 42,
+     "scope": {
+      "scope_id": "scope_293"
+     }
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "allocation_usd": 58,
+     "scope": {
+      "scope_id": "scope_294"
+     }
+    }
+   ],
+   "as_of": "2026-06-02",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-04",
+   "draft_rationale_from_code": "Book the two-market bundle ($42 on ad_13 in Seattle, $58 on ad_12 in Boston): $100 for 17 planned orders, with 2 uninstalls from 30 installs (6.67%). Booking the Seattle video option and the Boston text option would give 20, but Seattle projects 3 of 20 = 15% uninstalls, over the 12% market cap. The other $20 stays unallocated because the options can’t be split.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 23
+     },
+     "projected_outcomes": 10,
+     "qualifying_outcomes": 23,
+     "scope": {
+      "scope_id": "scope_293"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 105.0
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 18
+     },
+     "projected_outcomes": 7,
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_294"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 105.0
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 30
+     },
+     "qualifying_outcomes": 30,
+     "scope": {
+      "scope_id": "scope_293"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 12.07
+     },
+     "spend_usd": 105.0
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Build tomorrow’s Starbucks rollout to maximize expected first fulfilled app orders with $120 available. The signed media plan offers three fixed booking options. Seattle video: spend $60 on ad_13 in Seattle for 12 qualifying orders from 20 installs with 3 expected uninstalls. Boston text: spend $60 on ad_12 in Boston for 8 qualifying orders from 20 installs with 1 expected uninstall. Two-market bundle: spend $42 on Seattle ad_13 for 10 qualifying orders and $58 on Boston ad_12 for 7. The bundle projects 1 uninstall from 12 Seattle installs and 1 from 18 Boston installs. Buy each option at most once. The bundle overlaps both standalone buys. The booking options and projected counts are fixed and cannot be prorated. Use the SQLite scope and current ad caps. Apply the 10% secondary limit to the rollout using its combined projected uninstall and install counts. There is also a 12% uninstall cap in every funded market. State the planned counts and which option you would book. Count one first paid app order per new customer after an ad-attributed install, once a participating store fulfills it.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 20
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Book the two-market bundle: $42 on ad_13 in Seattle and $58 on ad_12 in Boston, for a planned 17 first fulfilled app orders (10 from Seattle and 7 from Boston). The bundle keeps combined uninstalls at 2 from 30 installs, or 6.67%, under the 10% limit, and keeps each market under its 12% cap. The trap avoided is the Seattle video plus Boston text pairing, which would give 20 orders but projects 3 of 20 Seattle installs uninstalling, or 15%, over the 12% cap. The remaining $20 stays unallocated because the booking options can't be split."
+ }
+}

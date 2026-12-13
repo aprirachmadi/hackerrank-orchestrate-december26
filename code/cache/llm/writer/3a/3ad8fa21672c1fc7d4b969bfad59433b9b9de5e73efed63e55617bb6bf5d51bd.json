@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_142",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_127",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1136"
+     }
+    }
+   ],
+   "as_of": "2026-05-09",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-13",
+   "draft_rationale_from_code": "Fund ad_127 in the Northeast with $160 ($4.74 per order, featured bar substitution rate 8.11%). delivery_2039 ran in a Northeast scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.74
+     },
+     "qualifying_outcomes": 330,
+     "scope": {
+      "scope_id": "scope_1136"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.11
+     },
+     "spend_usd": 1563.3
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.79
+     },
+     "qualifying_outcomes": 270,
+     "scope": {
+      "scope_id": "scope_1136"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.81
+     },
+     "spend_usd": 1563.3
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained orders containing a featured Creme Bar? Use delivery_2039 as the reference extract for this review. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_127 in the Northeast with the full $160 budget. It has the lowest cost per order at $4.74 across 330 qualifying outcomes, and its featured bar substitution rate of 8.11% is within the 10% limit. The older report does not give a usable benchmark: delivery_2039 ran in a Northeast scope that is not eligible for this buy, so it is context only. The alternative, ad_128, came in at $5.79 per order with a 7.81% substitution rate, so it is more expensive per order. No test is proposed."
+ }
+}

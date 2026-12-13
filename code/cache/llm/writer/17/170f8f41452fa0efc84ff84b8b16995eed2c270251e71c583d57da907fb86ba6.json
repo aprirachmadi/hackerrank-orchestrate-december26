@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_485",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_46",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1315"
+     }
+    }
+   ],
+   "as_of": "2026-08-23",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-26",
+   "draft_rationale_from_code": "Fund ad_46 in the Northeast with $120 ($4.80 per download, failed guide delivery rate 4.08%). delivery_2286 ran in a Northeast scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.8
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_1315"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.08
+     },
+     "spend_usd": 383.76
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.0
+     },
+     "qualifying_outcomes": 64,
+     "scope": {
+      "scope_id": "scope_1315"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.12
+     },
+     "spend_usd": 383.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for unique confirmed AI factory guide downloads? Use delivery_2286 as the reference extract for this review. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_46 in the Northeast with the full $120 budget. It delivered unique confirmed AI factory guide downloads at $4.80 each, compared with $6.00 for ad_47, and its failed guide delivery rate of 4.08% is under the 8% limit. The past campaign report (delivery_2286) looks stronger, but it ran in a Northeast scope that is not eligible for this buy, so it is not a usable benchmark for this client. Both ads were measured on $383.76 of spend in the eligible scope, so ad_46 is the stronger choice on the evidence we have. No test is proposed, since the decision deadline is 2026-08-26 and the eligible results already settle the question."
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_371",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_75",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1261"
+     }
+    }
+   ],
+   "as_of": "2026-04-26",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_75 opening",
+      "ad_75 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per attended eligible kangoo e tech test drive and dealer no-show rate stays at or below 18% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_75",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 3.00% click rate in delivery_2211, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Ford Pro UK ad_78 opens: “The E-Transit Custom is the ultimate electrified workhorse.”",
+     "source_id": "ad_78"
+    }
+   ],
+   "decision_deadline": "2026-04-30",
+   "draft_rationale_from_code": "Fund ad_75 in Greater London with $155 ($5.01 per test drive, dealer no-show rate 14.29%). The Ford Pro UK ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “The E-Transit Custom is the ultimate electrified workhorse.”. Next, test the opening line of copy on its own: current ad_75 opening against ad_75 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_75",
+     "on_screen_text": [
+      "RENAULT",
+      "KANGOO VAN",
+      "KANGOO VAN"
+     ],
+     "summary": "A clean studio product shot of a white Renault Kangoo Van on a grey gradient background, with the 'RENAULT KANGOO VAN' title top left and the Renault diamond logo bottom right. The supplied ad copy (about the Kangoo E-Tech electric van and a test drive) and the 'Learn More' CTA are not visible in this still image.",
+     "visual_details": [
+      "Vertical (portrait) still, roughly 9:16 framing, with a grey gradient studio backdrop that darkens toward the bottom.",
+      "Single white Renault Kangoo Van shown in a three-quarter front view, centred slightly right of the frame.",
+      "Van has a black front bumper, silver lower skid plate, a 'KANGOO VAN' badge on the front, and LED headlights.",
+      "Black wing mirror, black roof antenna, and dark alloy-style wheels.",
+      "Soft spotlight and floor shadow beneath the van.",
+      "Large white outlined Renault diamond logo in the lower right.",
+      "White sans-serif headline text in the upper left corner.",
+      "No people, product close-ups, prices, or CTA button visible in the image."
+     ]
+    },
+    {
+     "ad_id": "ad_78",
+     "on_screen_text": [
+      "CLOCK IN, FULLY CHARGED",
+      "Discover more today",
+      "ALL-ELECTRIC FORD E-TRANSIT® CUSTOM™",
+      "READY SET Ford"
+     ],
+     "summary": "A square social ad for the all-electric Ford E-Transit Custom. A night-time photo shows two workers unloading packages from the lit rear of the van on a city street. A black lower band carries the blue headline 'CLOCK IN, FULLY CHARGED', the tagline 'Discover more today', the product name and the Ford logo. The grant wording and 'Learn More' CTA are not visible in the image; they come from the supplied ad copy.",
+     "visual_details": [
+      "Top half: photo of a white Ford E-Transit Custom van with its rear doors open at night, parked on a city street",
+      "Van interior is lit bright white-blue, showing stacked cardboard boxes and a blue-labelled package",
+      "Two people at the open rear: one on the left in a dark vest over a red top and dark trousers, one on the right in a white t-shirt, blue jeans and an apron, handing over a white box or tote",
+      "Warm red tail lights on the van; building facades, a doorway and a red-lit street in the background",
+      "Yellow road markings on the tarmac",
+      "Bottom half: solid black panel with large bold blue all-caps headline, white smaller tagline, and white product name line at lower left",
+      "White 'READY SET Ford' logo with Ford script at lower right",
+      "Square 1:1 format, still image with no animation or timestamps"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.01
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_1261"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 600.88
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.83
+     },
+     "qualifying_outcomes": 88,
+     "scope": {
+      "scope_id": "scope_1261"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.06
+     },
+     "spend_usd": 600.88
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Ford Pro UK to set an engagement target for the next creative test? Which client spend still makes sense for attended eligible Kangoo E-Tech test drives? Use delivery_2211 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change the opening line of ad_75 to a short, direct line in the style of Ford Pro UK's ad_78 opening, \"The E-Transit Custom is the ultimate electrified workhorse.\", while keeping the offer, CTA and audience fixed.",
+    "reason": "The peer ad drew a 3.00% click rate in delivery_2211, but it ran a different flight and offer, so it is an idea source, not a target."
+   }
+  ],
+  "rationale": "Fund ad_75 in Greater London with $155, the full budget, because it delivers attended eligible Kangoo E-Tech test drives at $5.01 each with a 14.29% dealer no-show rate, inside the 18% limit. Ford Pro UK's ad_78 cannot set your target because it ran a different flight and offer, so it is only a source of ideas. Test the opening line alone: current ad_75 opening against ad_75 with the peer-inspired opening, keeping offer, CTA, audience, placement and spend per arm fixed. Switch only if the new opening lowers cost per attended eligible Kangoo E-Tech test drive and dealer no-show stays at or below 18% after both arms settle, with the decision due 2026-04-30."
+ }
+}

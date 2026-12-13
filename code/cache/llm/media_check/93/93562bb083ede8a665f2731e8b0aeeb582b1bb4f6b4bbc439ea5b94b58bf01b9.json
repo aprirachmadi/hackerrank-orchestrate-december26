@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "md5": "f229be779dd8edd035378fc4ed873b72"
+   }
+  ],
+  "requirement": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation."
+ },
+ "result": {
+  "evidence": "The artwork shows only \"RENAULT KANGOO VAN\" and a \"KANGOO VAN\" grille badge; no E-Tech Electric trim text or badge is visible, and the E-Tech mention appears only in the ad copy.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

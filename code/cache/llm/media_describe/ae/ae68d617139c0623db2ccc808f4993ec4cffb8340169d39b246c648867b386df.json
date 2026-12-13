@@ -1,0 +1,63 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "frames": [
+     0.05,
+     1.3,
+     2.55,
+     3.8,
+     5.05,
+     6.3,
+     7.55,
+     8.8,
+     10.06,
+     11.31,
+     12.56,
+     13.81,
+     15.06,
+     16.31,
+     17.56,
+     18.81,
+     20.06,
+     21.31,
+     22.56,
+     23.81,
+     25.06,
+     26.31,
+     27.56,
+     28.82
+    ],
+    "md5": "5a2b71eb0f37e4adca1f17c290f0a310",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Calico Critters® (logo, persistent on every frame)",
+   "00:25.1: \"Dramatization used for advertising purpose.\"",
+   "00:28.8: \"Red Roof Country Home Gift Set~Secret Attic Playroom~\"",
+   "00:28.8: \"Ensemble cadeau Maison de campagne au toit rouge\"",
+   "00:28.8: \"~ Salle de jeux secrète du grenier ~\"",
+   "00:28.8: Product box text reads \"Sylvanian Families\" and \"Red Roof Country Home\" / \"Secret Attic Playroom\"; green \"EPOCH\" logo at lower right"
+  ],
+  "summary": "A vertical holiday-themed video ad for the Calico Critters Red Roof Country Home Gift Set (Secret Attic Playroom). It moves from dollhouse and attic scenes through snowy outdoor and indoor Christmas moments, then ends with a product box shot carrying the set name in English and French and an EPOCH logo. A disclaimer about dramatization appears mid-video. The ad copy and CTA (\"Shop Now\") supplied with the request do not appear as on-screen text in these frames.",
+  "type": "object",
+  "visual_details": [
+   "00:00.1: Blurred cream-and-red dollhouse with a red roof, shown on a red snowflake-patterned border",
+   "00:03.8: Cutaway dollhouse showing an attic with a red roof, a hamster figure in a bathtub, rabbit figures, a ladder, and a table lamp",
+   "00:08.8: Koala figure in a pink dress riding a yellow wagon pulled by a white fennec fox figure in blue bottoms; blurred rabbit in red dress behind",
+   "00:12.6: Outdoor snowy scene with green shrubs; koala, grey cat, white cats, elephant, reindeer and squirrel figures holding wrapped gifts in red, gold, pink and green paper",
+   "00:16.3: Black toy grand piano with sheet music; chocolate rabbit figure in red polka-dot dress, white fennec fox, and elephant figure",
+   "00:20.1: Indoor room with a small decorated Christmas tree, tinsel, pink sofa, and figures including a white cat, grey elephant, rabbit, koala and squirrel",
+   "00:25.1: Night scene through arched windows showing a crescent moon, with two rabbit figures looking out",
+   "00:28.8: Product box on a blurred background with warm bokeh lights and a small green tree edge; box art shows the multi-storey pink-roofed dollhouse with figures",
+   "Overall: Red snowflake-patterned border frame with the logo at top throughout; product shots use a 9:16 vertical layout"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist\nCTA: Schedule a test post",
+  "media": []
+ },
+ "result": {
+  "on_screen_text": [
+   "Schedule a test post",
+   "Open on the scheduled post preview",
+   "Scheduling checklist",
+   "CTA: Schedule a test post"
+  ],
+  "summary": "A text-only ad unit with no visual assets. It contains the headline-style phrase 'Schedule a test post', a note to open on the scheduled post preview, the label 'Scheduling checklist', and a CTA repeating 'Schedule a test post'.",
+  "visual_details": [
+   "No image or video is attached; the creative is text-only, so no product, colours, people, framing, or UI elements can be observed.",
+   "The copy refers to a 'scheduled post preview' and a 'scheduling checklist', but these are described in text only and are not shown."
+  ]
+ }
+}

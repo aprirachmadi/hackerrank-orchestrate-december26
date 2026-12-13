@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_247",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_132",
+     "allocation_usd": 107,
+     "scope": {
+      "scope_id": "scope_451"
+     }
+    }
+   ],
+   "as_of": "2026-08-27",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-30",
+   "draft_rationale_from_code": "Fund ad_132 in Texas with $107 (17 projected published campaigns, first sandbox publish failure rate 7.04%). The other $13 stays unallocated because ad_132 is capped at $107 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 140
+     },
+     "projected_outcomes": 12,
+     "qualifying_outcomes": 140,
+     "scope": {
+      "scope_id": "scope_451"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.92
+     },
+     "spend_usd": 590.1
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 98
+     },
+     "projected_outcomes": 17,
+     "qualifying_outcomes": 98,
+     "scope": {
+      "scope_id": "scope_451"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.04
+     },
+     "spend_usd": 590.1
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "LinkedIn can buy one Texas placement block for the next Campaign Manager exercise. Which signed block should it reserve to get more organizations to their first verified sandbox publish? Count each eligible organization once when its first sandbox campaign is verified as published. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 13
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Reserve the ad_132 block in Texas at $107, leaving $13 unallocated. It projects 17 organizations reaching their first verified sandbox publish, compared with 12 for ad_131. The trap avoided is ad_131's higher raw total of 140 confirmed outcomes, which does not produce more projected publishes per block once the $120 budget is applied. Both ads pass the 10% first sandbox publish failure rate limit, with ad_132 at 7.04% versus 7.92% for ad_131, so ad_132 is eligible and the stronger choice. The $13 remainder cannot fund another eligible block."
+ }
+}

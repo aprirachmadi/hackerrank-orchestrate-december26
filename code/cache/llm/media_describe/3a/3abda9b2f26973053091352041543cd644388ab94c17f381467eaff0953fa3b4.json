@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "md5": "7c96649cfb93ddac7f23788382b8f6cd"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "NIKE (small white logo on the left chest of the polo)"
+  ],
+  "summary": "A studio product photo of a man wearing a black Nike polo shirt with a small white logo on the chest, shown against a plain white background. The image itself contains no promotional text. The supplied ad copy about a first-order offer on Flipkart and the 'Shop Now' CTA are not visible in the image.",
+  "visual_details": [
+   "Model with short, dark twisted or curly hair, looking off to the side of the frame",
+   "Black short-sleeve polo shirt with a collar and a two-button placket",
+   "Small white Nike swoosh logo with 'NIKE' wordmark on the left chest",
+   "Black pants with a faint grid or windowpane pattern",
+   "One hand tucked into a pants pocket, the other arm relaxed at his side",
+   "Plain white seamless studio background with soft, even lighting",
+   "Three-quarter body framing, centered composition, product-focused styling"
+  ]
+ }
+}

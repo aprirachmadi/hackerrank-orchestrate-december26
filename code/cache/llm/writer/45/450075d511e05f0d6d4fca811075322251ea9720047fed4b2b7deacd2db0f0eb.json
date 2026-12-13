@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_41",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_147",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_140"
+     }
+    }
+   ],
+   "as_of": "2026-12-12",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_41",
+     "finding": "Arm_01 (ad_21) spent $665.35 for 77 qualifying outcomes ($8.64 each); 56 of 770 = 7.27%, which meets the 8% limit. Arm_02 (ad_147) spent $665.35 for 175 qualifying outcomes ($3.80 each); 49 of 714 = 6.86%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-14",
+   "draft_rationale_from_code": "Fund ad_147 in Greater London with $135 ($3.80 per gift claim, rejected eligible area claim rate 6.86%). The completed test ($8.64 versus $3.80 per gift claim) changed only the opening line of copy, so the difference can be credited to that change. It can be repeated only in eligible markets (Greater London); West Midlands is not eligible.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.64
+     },
+     "qualifying_outcomes": 77,
+     "scope": {
+      "scope_id": "scope_140"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.27
+     },
+     "spend_usd": 665.35
+    },
+    {
+     "ad_variant_id": "ad_147",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.8
+     },
+     "qualifying_outcomes": 175,
+     "scope": {
+      "scope_id": "scope_140"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.86
+     },
+     "spend_usd": 665.35
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in confirmed free-gift claims. What can we claim and where could we repeat it? A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_147 in Greater London with the full $135 budget. Its confirmed eligible gift claims cost $3.80 each across 175 outcomes, compared with $8.64 each for ad_21 across 77 outcomes, and both kept the rejected eligible area claim rate under the 8% limit (6.86% and 7.27%). The account team can credit the gain to the opening line of copy, because that was the only element varied while audience, platform, placement, media asset, offer, body copy, CTA and spend stayed fixed. Repeat it only in Greater London, since West Midlands is not an eligible market for this result."
+ }
+}

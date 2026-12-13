@@ -1,0 +1,91 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/github/automate-release-notes-1123269653856922.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55,
+     10.05,
+     10.55,
+     11.05,
+     11.55
+    ],
+    "md5": "c4213f1d28ec699d1751e7d8311105ee",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "GITHUB COPILOT APP (00:00.1–00:11.6)",
+   "Put repetitive work on (00:00.6–00:01.1)",
+   "auto-repeat. (00:01.1–00:11.6)",
+   "Automations (sidebar header, 00:00.1–00:11.6)",
+   "New automation (green button, 00:00.1–00:02.5)",
+   "Set up automations (00:00.1–00:01.1)",
+   "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation. (00:00.1–00:01.1)",
+   "Start automating (00:00.1–00:01.1)",
+   "Issue triage / Daily; Review the latest GitHub issues and propose priorities and owners. (00:00.1–00:01.1)",
+   "Changelog draft / Weekly; Summarize key merged PRs this week into a release-note draft. (00:00.1–00:01.1)",
+   "Repo audit / Manual; Audit open PRs and identify blockers or risky changes. (00:00.1–00:01.1)",
+   "Telemetry review / Manual; Review a PR for user-facing changes and suggest required telemetry events and properties. (00:00.1–00:01.1)",
+   "New automation (dialog title, 00:03.0–00:06.0)",
+   "Name: Changelog Draft (00:03.5–00:06.0)",
+   "Trigger: Weekly; Time of day: 10:00 AM; Day of week: Friday (00:03.0–00:06.0)",
+   "Run in the cloud: Run even when your computer is off, triggered by events or on a schedule. (00:03.0–00:06.0)",
+   "Prompt: Summarize key merged PRs this week into a release-note draft. (00:05.0–00:06.0)",
+   "Cancel / Create (00:03.0–00:06.0)",
+   "Changelog draft (page header, 00:06.5–00:11.6)",
+   "Open as session / Edit / Run automation (00:06.5–00:11.6)",
+   "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft. (00:07.5–00:11.6)",
+   "Fetch this week's merged pull requests gh api list --repo github/... 103 lines (00:08.1–00:11.6)",
+   "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather than listing internal refactors or minor polish. (00:09.1–00:11.6)",
+   "Release notes draft — August 17–21, 2026 (00:10.6–00:11.6)",
+   "Highlights (00:10.6–00:11.6)",
+   "More capable pull request workflows: All users now see the complete set of PR checks, merged PR review comments are also surfaced while selecting or navigating code. (00:10.6–00:11.6)",
+   "Better session and project navigation: The redesigned sidebar configuration menu is now available to everyone, standalone sessions gain inter-file links and FinderFile Explorer actions, and commonly used actions such as Manage sessions are easier to find in the command palette. (00:10.6–00:11.6)",
+   "Improved canvas authoring: Canvas Dev Mode is now a standard feature, Mermaid diagrams remain editable alongside surrounding Markdown, and C4-style diagrams render correctly. (00:10.6–00:11.6)",
+   "Stronger Windows and WSL support: WSL workspaces can open in Windows apps and Explorer, Windows-style paths work in Go To File, external links open correctly from WSL, and Windows updates wait for the running app to exit before installing. (00:10.6–00:11.6)",
+   "Sidebar labels: Home, My work, Automations, Customize, Search, Sessions, Chats, github-app, octocap, ascii-motion (00:00.1–00:11.6)",
+   "Rod Botas (bottom-left user label, 00:00.1–00:11.6)"
+  ],
+  "summary": "A short, silent product-demo ad for GitHub Copilot's app that promotes recurring automations. The headline 'Put repetitive work on auto-repeat.' sits above a mockup of the Automations screen. The clip walks through clicking 'New automation', filling in a weekly 'Changelog Draft' automation with a prompt to summarize merged PRs into release notes, clicking Create, and then showing the agent working through PR data and producing a formatted 'Release notes draft' with highlights. The ad copy and 'Download' CTA you supplied do not appear in these frames, so they are not visible on screen.",
+  "visual_details": [
+   "Static white header area with dark monospace kicker 'GITHUB COPILOT APP' followed by a small green square, and a large black sans-serif headline that is revealed in two stages (00:00.1–00:01.1).",
+   "Soft pastel gradient background (lavender, mint, light blue) framing a rounded app-window mockup, shown in the same position across the clip.",
+   "Mac-style window with red, yellow, and green traffic-light buttons and a left sidebar with icons; the Automations item is highlighted in the sidebar (00:00.1–00:02.0).",
+   "Empty-state Automations page with a calendar icon, centered 'Set up automations' heading, body copy, and a green 'Start automating' button; four automation cards in a 2x2 grid below (00:00.1–00:01.1).",
+   "Mouse cursor (black arrow) hovers over the green 'New automation' button at top right, shown enlarged with a zoomed-in crop from 00:02.0 to 00:02.5.",
+   "Modal dialog 'New automation' appears at 00:03.0 with form fields: Name, Trigger dropdown, Time of day dropdown, Day of week dropdown, a 'Run in the cloud' toggle (off), and a multi-line Prompt box with model/mode controls and a repository selector at its base.",
+   "Text is typed into the Name field ('Changelog Draft') and then the Prompt field between 00:03.5 and 00:05.5; the cursor moves within the prompt box at 00:05.5.",
+   "Cursor moves to the green split 'Create' button at bottom right of the dialog at 00:06.0 and clicks it.",
+   "After creation, the screen shows an automation detail page titled 'Changelog draft' with a Weekly badge, the prompt as a right-aligned chat bubble, and an agent response that streams in progressively from 00:07.5 onward.",
+   "Agent activity is shown as small checkbox-style tool-call rows with monospace command text and line counts (00:08.1–00:09.6), followed by a dense paragraph of release notes with blue PR reference links.",
+   "Final frames (00:10.6–00:11.6) show a formatted release-notes document with a bold title, bold section headers, and bulleted paragraphs with inline blue PR-number links; the page scrolls up slightly between 00:10.6 and 00:11.1.",
+   "Muted grey-and-white UI palette with green accent buttons; overall layout is static aside from the typing, cursor movement, and streaming text.",
+   "No product packaging, people, or price is shown. No on-screen 'Download' button or ad-copy text appears in any of the provided frames."
+  ]
+ }
+}

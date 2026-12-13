@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_90",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_09",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_683"
+     }
+    }
+   ],
+   "as_of": "2026-12-19",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-22",
+   "draft_rationale_from_code": "Fund ad_09 in Twin Cities with $125 (38 confirmed units so far, late gift fulfillment rate 3.28%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 38
+     },
+     "qualifying_outcomes": 38,
+     "scope": {
+      "scope_id": "scope_683"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.28
+     },
+     "spend_usd": 188.62
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 22
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_683"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.36
+     },
+     "spend_usd": 188.62
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for net fulfilled featured Apple units? Explain which breakdown matters. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_09 in the Twin Cities with the full $125 budget. It produced 38 confirmed, qualifying net fulfilled featured Apple units on $188.62 of spend, compared with 22 for ad_11 on the same spend. Both ads pass the late gift fulfillment limit of 6%, with ad_09 at 3.28%, so that limit does not separate them; the deciding breakdown is qualifying units against spend. No creative changes or test are proposed, and the decision is due by 2026-12-22."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Schedule a test post\nOpen on the calendar\nCTA: Schedule a test post",
+  "media": [],
+  "requirement": "calendar-first text proof with no checklist"
+ },
+ "result": {
+  "evidence": "The served ad is text-only with no checklist, and its copy opens on the calendar, matching the calendar-first text proof the approval requires.",
+  "timestamp": "n/a",
+  "verdict": "pass"
+ }
+}

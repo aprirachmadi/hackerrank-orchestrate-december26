@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See available sizes for the Nike Air Monarch IV before ordering.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "md5": "33ac297123c90330fe45e4c37e53b2eb"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The served still shows an all-black shoe: the upper is black and the Swoosh is black on black, so it is neither a light upper nor a contrasting Swoosh.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

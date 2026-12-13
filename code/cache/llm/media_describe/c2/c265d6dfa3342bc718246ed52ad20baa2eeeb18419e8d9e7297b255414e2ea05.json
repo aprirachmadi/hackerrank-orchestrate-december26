@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your current phone model and condition for an eligible trade-in estimate.\nCTA: Check trade-in value",
+  "media": [
+   {
+    "file": "media/apple/android-trade-in-1059952120380116.jpg",
+    "md5": "954a190aa248a15b2f774634394792bf"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "No text appears in the image itself apart from the Apple logo on the back. The ad copy and CTA were supplied separately: \"Check your current phone model and condition for an eligible trade-in estimate.\" / \"Check trade-in value\""
+  ],
+  "summary": "A clean studio product shot of a black smartphone (appears to be a recent iPhone Pro-style model) on a white background, showing both back and front. The image carries no marketing text beyond the Apple logo. The supplied ad copy invites viewers to check their current phone model and condition for an eligible trade-in estimate, with a \"Check trade-in value\" call to action. The visual is product-focused and uncluttered, so the message depends on the copy and CTA rather than the image.",
+  "visual_details": [
+   "Still product image of a black smartphone shown front and back, side by side, on a plain white background",
+   "Back view: matte black glass panel with a centred white Apple logo",
+   "Camera module: raised black plateau in the upper left with three lenses in a triangular arrangement and a flash/sensor element",
+   "Front view: black edge-to-edge display with a pill-shaped cutout at the top centre",
+   "Display wallpaper: dark grey abstract design with curved, glowing white-grey ribbon shapes stacked vertically",
+   "Metallic black side rails visible along the edges, with button details on the left side",
+   "Clean studio lighting with soft shadows beneath the device, centred composition, no people or additional props"
+  ]
+ }
+}

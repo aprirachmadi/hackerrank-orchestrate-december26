@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_640",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_189",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1458"
+     }
+    }
+   ],
+   "as_of": "2026-11-20",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_640",
+     "finding": "Arm_01 (ad_85) spent $706.79 for 98 qualifying outcomes ($7.21 each); 60 of 660 = 9.09%, which meets the 10% limit. Arm_02 (ad_189) spent $706.79 for 196 qualifying outcomes ($3.61 each); 77 of 847 = 9.09%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "destination",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "copy language English versus Telugu"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-23",
+   "draft_rationale_from_code": "Fund ad_189 in Hyderabad with $120 ($3.61 per order, first-order delivery failure rate 9.09%). The completed test ($7.21 versus $3.61 per order) changed only the copy language (English versus Telugu), so the difference can be credited to that change.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.21
+     },
+     "qualifying_outcomes": 98,
+     "scope": {
+      "scope_id": "scope_1458"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 706.79
+    },
+    {
+     "ad_variant_id": "ad_189",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.61
+     },
+     "qualifying_outcomes": 196,
+     "scope": {
+      "scope_id": "scope_1458"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 706.79
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Flipkart wants to know whether the Telugu version earned better first-order results in Hyderabad. Where should the next budget go, and what can the team credit to the translation? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_189 in Hyderabad with the full $120. On the same $706.79 of spend, it delivered a cost per order of $3.61 against $7.21 for ad_85, producing 196 first-order outcomes versus 98, and both kept the first-order delivery failure rate at 9.09%, within the 10% limit. Yes, the Telugu version earned better first-order results, and the team can credit the gap to the translation because copy language (English versus Telugu) was the only thing changed, with audience, platform, placement, media asset, offer, destination, CTA and spend held fixed. Check the cost per order for ad_189 against the $3.61 result before adding budget."
+ }
+}

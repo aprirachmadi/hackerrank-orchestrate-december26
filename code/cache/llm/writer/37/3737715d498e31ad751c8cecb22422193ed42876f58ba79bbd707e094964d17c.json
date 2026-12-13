@@ -1,0 +1,171 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_379",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_207",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1268"
+     }
+    }
+   ],
+   "as_of": "2026-10-08",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_379",
+     "finding": "Arm_01 (ad_206) spent $473.16 for 31 qualifying outcomes ($15.26 each); 36 of 402 = 8.96%, which meets the 12% limit. Arm_02 (ad_207) spent $473.16 for 42 qualifying outcomes ($11.27 each); 36 of 414 = 8.7%, which meets the 12% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "CTA “Open the starter exercise” versus “Sign Up”",
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:02.1–00:03 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first submitted review of passing agent change and first exercise test failure rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_207",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:02.1–00:03 moment.",
+     "reason": "That segment drew 38 CTA clicks from 5192 playbacks (0.73 per 100) versus 0.33 in the current opening.",
+     "reference": "00:02.1–00:03",
+     "source_id": "video-segment_602"
+    }
+   ],
+   "decision_deadline": "2026-10-11",
+   "draft_rationale_from_code": "Fund ad_207 in the Northeast with $125 ($11.27 per review, first exercise test failure rate 8.7%). The ad_207 creative that played meets the signed creative note: The presenter sits visibly at an open laptop, looking toward its screen with his hands at the keyboard, across the opening frames at 00:00.1. ad_206 is held back because what played does not meet that note: The opening frames show a presenter seated behind a bare wooden table in a discussion-style setup, with no open laptop visible anywhere in the played… at 00:00.1. The completed test ($15.26 versus $11.27 per review) changed the CTA (“Open the starter exercise” versus “Sign Up”) and also the media asset, so the result can’t be credited to one edit.",
+   "media": [
+    {
+     "ad_id": "ad_206",
+     "evidence": "The opening frames show a presenter seated behind a bare wooden table in a discussion-style setup, with no open laptop visible anywhere in the played footage.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1268",
+     "timestamp": "00:00.1",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_207",
+     "evidence": "The presenter sits visibly at an open laptop, looking toward its screen with his hands at the keyboard, across the opening frames.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1268",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_207",
+     "on_screen_text": [
+      "CURSOR (wordmark, 00:25.3)"
+     ],
+     "summary": "A short, presenter-led video in which a man in a navy sweater alternates between a wide shot at a laptop and tight interview-style close-ups, then closes on a minimal Cursor logo end card. The only legible on-screen text is the 'CURSOR' wordmark at 00:25.3; the ad copy and 'Sign Up' CTA supplied with the request do not appear in any of the sampled frames, so they are presumably spoken, placed elsewhere, or in the ad's metadata rather than shown on screen. Chalkboard diagrams are not legible enough to transcribe.",
+     "visual_details": [
+      "00:00.1-00:04.4 (wide shot, man at laptop): man in a dark navy crew-neck sweater seated at a wooden table behind a dark closed laptop with an Apple logo; dark chalkboard with white diagrams and handwritten marks behind him; framed artworks on a white wall; a potted green plant and shelving at right.",
+      "00:00.1-00:03.4: the man looks at the screen, mostly in profile or three-quarter view, with a neutral to focused expression.",
+      "00:04.4-00:09.9 (close-up interview style): tight framing on the same man against a blurred light grey wall with a framed colour-swatch print at left; he talks to camera, gestures with his hands, and shows varied expressions.",
+      "00:11.0-00:15.4 (wide shot, back at laptop): he gestures with open hands, reacts with a wide-eyed or surprised expression at 00:13.2, and speaks while facing the laptop.",
+      "00:16.5-00:23.1 (close-up interview style): tight framing again, shallow depth of field, hand gestures at bottom edge, mostly downward or sideways glances.",
+      "00:24.2: plain off-white background with a small dark geometric cube-like mark animating in at centre.",
+      "00:25.3 (end card): off-white background, dark hexagonal cube mark with a stylised arrow/cursor shape to the left of the uppercase 'CURSOR' wordmark in a dark sans-serif font, centred."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_206",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 15.26
+     },
+     "qualifying_outcomes": 31,
+     "scope": {
+      "scope_id": "scope_1268"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.96
+     },
+     "spend_usd": 473.16
+    },
+    {
+     "ad_variant_id": "ad_207",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.27
+     },
+     "qualifying_outcomes": 42,
+     "scope": {
+      "scope_id": "scope_1268"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.7
+     },
+     "spend_usd": 473.16
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Northeast Cursor account is choosing which starter exercise promo can be booked. Check the portion viewers saw and the current production clearance. Interpret the existing experiment and propose one change the client could actually test. Count one first submitted review of the assigned agent change after it passes the starter tests. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_207 video with the 00:02.1–00:03 moment.",
+    "reason": "That segment drew 38 CTA clicks from 5192 playbacks (0.73 per 100), versus 0.33 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_207 in the Northeast with $125 today. It cost $11.27 per first submitted review of a passing agent change, versus $15.26 for ad_206, and its first exercise test failure rate of 8.7% is within the 12% limit. ad_206 is held back because its opening at 00:00.1 shows a presenter behind a bare table with no open laptop, outside the signed clearance, while ad_207 shows him visibly at an open laptop. The completed test changed both the CTA (“Open the starter exercise” versus “Sign Up”) and the media asset, so the gap can't be credited to one edit. Next, test opening ad_207 with the 00:02.1–00:03 moment against the current opening, keeping everything else fixed; switch only if cost per review falls and the failure rate stays at or below 12%."
+ }
+}

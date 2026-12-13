@@ -1,0 +1,116 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_267",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_47",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1194"
+     }
+    }
+   ],
+   "as_of": "2026-08-21",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-24",
+   "draft_rationale_from_code": "Fund ad_47 in the Northeast with $120 ($3.88 per download, failed guide delivery rate 6.12%). The ad_47 creative that played meets the signed creative note: The ad copy promotes a guide on cost and capacity considerations for sizing an AI deployment, matching the required cost and capacity sizing guide…. ad_46 is held back because what played does not meet that note: The served ad promotes an NVIDIA DGX overview guide on AI factory systems and infrastructure choices, not the required cost and capacity sizing guide…. The placement approval requires the cost and capacity sizing guide message; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_46",
+     "evidence": "The served ad promotes an NVIDIA DGX overview guide on AI factory systems and infrastructure choices, not the required cost and capacity sizing guide message.",
+     "requirement": "cost and capacity sizing guide message",
+     "scope_id": "scope_1194",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_47",
+     "evidence": "The ad copy promotes a guide on cost and capacity considerations for sizing an AI deployment, matching the required cost and capacity sizing guide message, and the file name reflects AI factory ROI.",
+     "requirement": "cost and capacity sizing guide message",
+     "scope_id": "scope_1194",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_47",
+     "on_screen_text": [],
+     "summary": "The image shows an empty, dimly lit data center aisle lined with black server racks, tan modules, and white raised flooring. It contains no text. The ad copy (\"Sizing your next AI deployment?...\") and the \"Download\" CTA were supplied in the request and do not appear within the image itself.",
+     "visual_details": [
+      "Still image of a data center aisle with black server racks in a one-point perspective that recedes to a vanishing point at the center-right",
+      "Tan or beige rectangular modules mounted on the front of several racks in the foreground",
+      "Dense rows of dark gray rack-mounted units with visible cabling, including green and colored cables near the top of the nearest racks",
+      "White perforated grid flooring (raised floor tiles) in the lower half of the frame",
+      "Overhead ceiling with recessed fluorescent light panels and exposed ceiling fixtures",
+      "Dim, desaturated gray-and-black color palette with cool lighting",
+      "No people visible in the frame",
+      "Square crop (approximately 600x600), eye-level camera angle"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.88
+     },
+     "qualifying_outcomes": 45,
+     "scope": {
+      "scope_id": "scope_1194"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 174.39
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.88
+     },
+     "qualifying_outcomes": 45,
+     "scope": {
+      "scope_id": "scope_1194"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.12
+     },
+     "spend_usd": 174.39
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use cost and capacity sizing guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_47 in the Northeast with the full $120 and keep its creative running as shipped. Both ads show a $3.88 cost per outcome and 45 qualifying outcomes, but only ad_47's served copy promotes the cost and capacity sizing guide that placement approval requires. ad_46 promotes an NVIDIA DGX overview guide instead, so it is held back despite the same cost. ad_47's failed guide delivery rate of 6.12% is within the 8% limit. The data does not show whether naming the audience more explicitly would change results, so no test is proposed for that."
+ }
+}

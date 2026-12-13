@@ -1,0 +1,37 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check delivery for your ZIP code before building your first Amazon Grocery basket.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "frames": [
+     4.95,
+     5.45,
+     5.95,
+     6.45,
+     6.95,
+     7.45,
+     7.95,
+     8.45,
+     8.95,
+     9.45,
+     9.95,
+     10.45
+    ],
+    "md5": "4492de59935eb4f7994d468e5c47aa91",
+    "window": [
+     4900,
+     10500
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames show a family table scene with a woman and several children seated at a dining table laden with sandwiches and fruit, not a solo kitchen-counter sequence.",
+  "timestamp": "00:05.5",
+  "verdict": "fail"
+ }
+}

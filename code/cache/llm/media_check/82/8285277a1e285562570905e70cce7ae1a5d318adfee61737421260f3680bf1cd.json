@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Download the assigned Postman guide to managing API sprawl.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/postman/api-platform-guide-908447204974668.jpg",
+    "md5": "483559cb1efcc1136a3e731941dff993"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The cover reads \"API Platform Engineering: From API Sprawl to Governed by Default\" and shows a bank-building icon and a dollar coin, which suggest financial services, but no on-screen text names a financial-services edition, so I cannot confirm it is the cleared PDF and cover.",
+  "timestamp": "",
+  "verdict": "unclear"
+ }
+}

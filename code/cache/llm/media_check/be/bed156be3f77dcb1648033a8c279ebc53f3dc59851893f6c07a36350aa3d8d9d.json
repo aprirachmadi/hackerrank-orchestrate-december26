@@ -1,0 +1,31 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/github/automate-release-notes-1123269653856922.mp4",
+    "frames": [
+     8.75,
+     9.25,
+     9.75,
+     10.25,
+     10.75,
+     11.25
+    ],
+    "md5": "c4213f1d28ec699d1751e7d8311105ee",
+    "window": [
+     8700,
+     11600
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The output-verification slot requires the generated draft with its Highlights section visible. A setup modal does not count as a result. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The generated \"Release notes draft — August 17–21, 2026\" is on screen with its \"Highlights\" section listed below it.",
+  "timestamp": "00:10.2",
+  "verdict": "pass"
+ }
+}

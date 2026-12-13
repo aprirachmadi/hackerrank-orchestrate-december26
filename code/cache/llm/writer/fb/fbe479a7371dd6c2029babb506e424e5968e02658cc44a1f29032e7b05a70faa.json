@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_211",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_51",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_770"
+     }
+    }
+   ],
+   "as_of": "2026-12-19",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-22",
+   "draft_rationale_from_code": "Fund ad_51 in the Northeast with $125 (the best net value per dollar, late gift delivery rate 4.55%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6437.62
+     },
+     "qualifying_outcomes": 308,
+     "scope": {
+      "scope_id": "scope_769"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.57
+     },
+     "spend_usd": 1570.38
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3525.62
+     },
+     "qualifying_outcomes": 196,
+     "scope": {
+      "scope_id": "scope_769"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 1570.38
+    },
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3161.62
+     },
+     "qualifying_outcomes": 182,
+     "scope": {
+      "scope_id": "scope_770"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.02
+     },
+     "spend_usd": 1570.38
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7893.62
+     },
+     "qualifying_outcomes": 364,
+     "scope": {
+      "scope_id": "scope_770"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.55
+     },
+     "spend_usd": 1570.38
+    }
+   ],
+   "objective": "net_value",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for net contribution from retained eligible playsets? Explain which breakdown matters. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_51 in the Northeast with the full $125 budget. It delivered $7,893.62 in net value from $1,570.38 spent, with 364 qualifying orders from retained eligible playsets, and its late gift delivery rate of 4.55% is within the 8% limit. The trap avoided is ad_50 in the other region, which returned $6,437.62 on the same spend, so the Northeast result is the stronger place for the next dollars."
+ }
+}

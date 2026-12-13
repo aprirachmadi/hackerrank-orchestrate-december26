@@ -1,0 +1,54 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55
+    ],
+    "md5": "4a104c2c889355e26620e2e70e449745",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Send a free gift secretly to someone special. (00:00.1 faded in, fully visible from 00:01.6)",
+   "Cadbury Secret Santa (logo, 00:00.1 onward)",
+   "Search Cadbury Secret Santa (00:00.1 onward)",
+   "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice. (small print, 00:00.1 onward)"
+  ],
+  "summary": "A festive Cadbury Secret Santa video ad on a purple background. The headline 'Send a free gift secretly to someone special.' animates in, a felt-style Santa peeks in and then settles into a shushing pose, and the Cadbury Secret Santa logo and 'Search Cadbury Secret Santa' prompt appear with UK 18+ promo terms. The supplied body copy ('What if you could send a free gift...' and 'Look out for a poster near you...') and the 'Learn More' CTA do not appear in any of the provided frames, so they are not confirmed as on-screen.",
+  "visual_details": [
+   "00:00.1: Solid purple background with a dashed gold border inset around the frame, white dot snowflakes scattered across it, and the headline fading in. The Cadbury Secret Santa logo sits in the lower centre, with the 'Search Cadbury Secret Santa' line and small print below.",
+   "00:01.6: Headline fully visible in white. A stylised felt-cutout Santa with a red hat, white beard and rosy cheeks peeks in from the right edge at mid-height.",
+   "00:03.0: Same layout as 00:01.6, with Santa still partly off the right edge.",
+   "00:05.0: Santa moves to the centre below the headline, with a finger pressed to his lips in a 'shush' gesture, and a white snowflake dot overlapping his hat.",
+   "00:06.5: Santa is centred and slightly larger, with the same shushing pose, and the headline sits slightly higher.",
+   "00:08.1 and 00:09.6: Santa is centred in the same shushing pose as 00:05.0, holding the layout steady until the end.",
+   "Colour palette is purple, white, red and gold. The style is playful, with a paper-cut or felt texture and a bold rounded headline typeface."
+  ]
+ }
+}

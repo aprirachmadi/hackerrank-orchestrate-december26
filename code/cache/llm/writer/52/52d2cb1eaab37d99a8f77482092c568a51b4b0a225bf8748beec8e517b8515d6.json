@@ -1,0 +1,222 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_19",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_82",
+     "allocation_usd": 81,
+     "scope": {
+      "scope_id": "scope_74"
+     }
+    }
+   ],
+   "as_of": "2026-07-07",
+   "budget_usd": "182.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-10",
+   "draft_rationale_from_code": "Fund ad_82 in Atlanta with $81 ($3.45 per order, substitution rate 4.76%). The other $101 stays unallocated because Atlanta is capped at $81, and no other eligible option can take the rest. ad_81 in Atlanta looks cheaper at $2 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_81 in Chicago is cheaper at $2.64 per order, but its substitution rate is 18.52%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.64
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_74"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.52
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.45
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_74"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 69.0
+    },
+    {
+     "ad_variant_id": "ad_84",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.18
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_74"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": null,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 54.0
+    },
+    {
+     "ad_variant_id": "ad_83",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.87
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_74"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.64
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_28"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.52
+     },
+     "spend_usd": 58.0
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.15
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_28"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 63.0
+    },
+    {
+     "ad_variant_id": "ad_84",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.5
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_28"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": null,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 56.0
+    },
+    {
+     "ad_variant_id": "ad_83",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.57
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_28"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 78.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Amazon Grocery is out of Chicago delivery slots. Atlanta has one candidate with a cheaper fulfilled basket and an unfinished substitution review. Commit the dollars that can be backed now, then explain whether that pending candidate would be worth revisiting if its rate cleared. Count one paid and fulfilled first grocery order per eligible customer.",
+   "secondary_limit_pct": "7",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 101
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_82 in Atlanta with $81 now and leave the remaining $101 unallocated, because no other eligible option can absorb it. ad_82 delivers a cost per order of $3.45 across 20 qualifying orders, with a substitution rate of 4.76%, under the 7% limit. Chicago's cheaper ad_81, at $2.64 per order, fails the substitution limit at 18.52%, so it cannot be funded even though Chicago delivery slots are full. Atlanta's ad_84 is cheaper at $3.18 per order, but its substitution review is still pending, so it cannot be backed yet. If ad_84's substitution rate clears 7%, it would be worth revisiting and funding from the unallocated $101, since its lower cost per order would then beat ad_82."
+ }
+}

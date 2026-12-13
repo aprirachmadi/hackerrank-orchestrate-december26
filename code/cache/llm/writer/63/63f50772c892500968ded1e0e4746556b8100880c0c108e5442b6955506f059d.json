@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_380",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_521"
+     }
+    }
+   ],
+   "as_of": "2026-12-11",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-13",
+   "draft_rationale_from_code": "Fund ad_21 in Greater London with $135 ($9.62 per gift claim, approved poster share of QR entries 88.33%). ad_21 in Dublin looks cheaper at $3.35 per gift claim, but that scope isn’t eligible, so only the eligible breakdown counts. ad_23 in Greater London is cheaper at $6.41 per gift claim, but its approved poster share of QR entries is 81.67%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.62
+     },
+     "qualifying_outcomes": 56,
+     "scope": {
+      "scope_id": "scope_521"
+     },
+     "secondary": {
+      "limit": 85.0,
+      "meets_limit": true,
+      "name": "approved_poster_share_of_qr_entries",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 88.33
+     },
+     "spend_usd": 538.79
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.41
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_521"
+     },
+     "secondary": {
+      "limit": 85.0,
+      "meets_limit": false,
+      "name": "approved_poster_share_of_qr_entries",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 81.67
+     },
+     "spend_usd": 538.79
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "One London Secret Santa cut brings in more confirmed gifts, but the retailer contract protects traffic from approved posters. Use the current source audit and pick the lowest-cost eligible cut, or leave the budget open if neither qualifies. Count an eligible gift claim once it is confirmed for dispatch. The audited rate must be at least 85%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+   "secondary_limit_pct": "85",
+   "secondary_metric": "approved_poster_share_of_qr_entries",
+   "secondary_operator": ">=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_21 in Greater London with the full $135 budget. It delivers a cost per confirmed gift claim of $9.62 and an approved poster share of QR entries of 88.33%, which clears the 85% minimum. The cheaper ad_23 at $6.41 per gift claim fails the contract rule with an 81.67% share, and Dublin's $3.35 figure comes from a scope that is not eligible, so neither counts."
+ }
+}

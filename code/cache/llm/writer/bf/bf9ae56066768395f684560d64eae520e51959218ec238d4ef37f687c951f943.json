@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_172",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_406"
+     }
+    }
+   ],
+   "as_of": "2026-04-22",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_75 copy",
+      "ad_75 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per attended eligible kangoo e tech test drive and dealer no-show rate stays at or below 18% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_75",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+     "source_id": "ad_75"
+    }
+   ],
+   "decision_deadline": "2026-04-26",
+   "draft_rationale_from_code": "Fund ad_76 in Greater London with $77 ($12.11 per test drive, dealer no-show rate 15.93%). The other $78 stays unallocated because ad_76 is capped at $77 by its current ad limit, and no other eligible option can take the rest. ad_75 has a settled count of zero, so the follow-up creative test on ad_75 should go ahead. Next, test one line of ad copy on its own: current ad_75 copy against ad_75 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_406"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.57
+     },
+     "spend_usd": 448.88
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 12.11
+     },
+     "qualifying_outcomes": 44,
+     "scope": {
+      "scope_id": "scope_406"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.93
+     },
+     "spend_usd": 533.04
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for attended eligible Kangoo E-Tech test drives. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 78
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_75 copy line to name the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change being tested."
+   }
+  ],
+  "rationale": "Fund ad_76 in Greater London with $77: it produced 44 attended eligible Kangoo E-Tech test drives at $12.11 each, with a 15.93% dealer no-show rate under the 18% limit. Leave the other $78 unallocated, as ad_76 is capped at $77 and no other eligible option can take it. Ad_75 has zero attended eligible test drives after $448.88 spend, so test one line of its copy: the current ad_75 copy against ad_75 with one rewritten line. Switch only if cost per attended eligible test drive falls and dealer no-show stays at or below 18% after both arms settle, by 2026-04-26."
+ }
+}

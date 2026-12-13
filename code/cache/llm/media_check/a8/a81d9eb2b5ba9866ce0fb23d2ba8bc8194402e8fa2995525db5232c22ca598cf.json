@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See available sizes for the Nike Air Monarch IV before ordering.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "md5": "34cfde8d05ad303164c55fa6ec89a905"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The still shows a white leather upper with a navy-outlined, silver-filled Swoosh on the side panel, which is a light upper with a contrasting Swoosh as the note requires.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

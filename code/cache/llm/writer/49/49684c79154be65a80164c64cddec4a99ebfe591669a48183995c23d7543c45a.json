@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_548",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_113",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_609"
+     }
+    }
+   ],
+   "as_of": "2026-02-06",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-09",
+   "draft_rationale_from_code": "Fund ad_113 in the Northeast with $145 ($3.55 per project, post publish verification failure rate 7.29%). Starter projects created are earlier steps that include people who never finish, so the budget follows the final project count.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.55
+     },
+     "qualifying_outcomes": 180,
+     "scope": {
+      "scope_id": "scope_609"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.29
+     },
+     "spend_usd": 638.8
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.32
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_609"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.0
+     },
+     "spend_usd": 638.8
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks why starter projects created and the final result disagree. Where should the next $145 go? Count one first published project per builder after its URL and prescribed workflow are verified.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "post_publish_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_113 in the Northeast with the full $145. It delivers a cost per verified first published project of $3.55, versus $5.32 for ad_114, and its post publish verification failure rate of 7.29% stays under the 10% limit. The mismatch happens because starter projects created counts earlier steps that include builders who never finish, while the budget follows only builders whose project is verified, published and working."
+ }
+}

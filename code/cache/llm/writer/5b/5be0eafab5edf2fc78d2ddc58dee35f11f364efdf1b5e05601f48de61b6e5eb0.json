@@ -1,0 +1,134 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_103",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 108,
+     "scope": {
+      "scope_id": "scope_1115"
+     }
+    }
+   ],
+   "as_of": "2026-01-15",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-19",
+   "draft_rationale_from_code": "Fund ad_55 in the Northeast with $108 ($13.15 per demo, qualified demo no-show rate 16.98%). The other $22 stays unallocated because ad_55 is capped at $108 by its current ad limit, and no other eligible option can take the rest. The ad_55 creative that played meets the signed creative note: On-screen subhead reads \"Trace changes by provider and model.\", explicitly using provider and model as the tracing dimensions. ad_54 is held back because what played does not meet that note: The artwork frames tracing as \"See spend by team, project or key where available\" and never names provider as a dimension; \"Claude Opus 4.6\" appears….",
+   "media": [
+    {
+     "ad_id": "ad_54",
+     "evidence": "The artwork frames tracing as \"See spend by team, project or key where available\" and never names provider as a dimension; \"Claude Opus 4.6\" appears only as a single spend line, not as provider and model dimensions.",
+     "requirement": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+     "scope_id": "scope_1115",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_55",
+     "evidence": "On-screen subhead reads \"Trace changes by provider and model.\", explicitly using provider and model as the tracing dimensions.",
+     "requirement": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.",
+     "scope_id": "scope_1115",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_55",
+     "on_screen_text": [
+      "ramp",
+      "AI spend changed. Know why.",
+      "Trace changes by provider and model.",
+      "Insights",
+      "AI token spend",
+      "Overview",
+      "Briefing",
+      "API keys",
+      "People",
+      "Total spend",
+      "$106K →",
+      "Price per million tokens",
+      "$9.51 →",
+      "Cursor",
+      "$1,090",
+      "2.46B",
+      "Output tokens"
+     ],
+     "summary": "A static 4:5 social ad for Ramp's AI token spend management feature. It uses a blurred green background, a bold headline ('AI spend changed. Know why.'), and a mock dashboard with spend and per-million-token price tiles, a Cursor spend callout, and an output-token count. The supplied ad copy and 'Request a demo' CTA do not appear in the image itself; they come from the brief.",
+     "visual_details": [
+      "Portrait 4:5 image with a blurred sage-green and olive gradient background.",
+      "Ramp logo in white at the top left.",
+      "Large white headline in the upper third, with a lighter grey subheadline below it.",
+      "Main white dashboard card in the lower half, titled 'AI token spend', with a tab row (Overview is underlined).",
+      "Two metric tiles inside the dashboard, each with a small green percentage badge (roughly ↑32% and ↑11%, hard to read at this size).",
+      "Floating white card overlapping the dashboard's top edge showing 'Cursor $1,090' with a blue progress bar.",
+      "Floating white card on the right showing '2.46B' in large type with the label 'Output tokens'.",
+      "No people or photography; the design is entirely UI mockup and typography."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 13.15
+     },
+     "qualifying_outcomes": 24,
+     "scope": {
+      "scope_id": "scope_1115"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.74
+     },
+     "spend_usd": 315.6
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 13.15
+     },
+     "qualifying_outcomes": 24,
+     "scope": {
+      "scope_id": "scope_1115"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 16.98
+     },
+     "spend_usd": 315.6
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Finance wants to reserve the Northeast Ramp follow-up before the review closes. Which supplied ad is actually eligible for that slot and what should remain in the artwork? Check the current sign-off against both the artwork and CTA. Count an attended Token Spend Management demo once per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 22
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_55 in the Northeast with $108 and leave $22 unallocated, because no other eligible ad can absorb it. ad_55 is the only supplied ad whose artwork passes the signed note, since its on-screen subhead reads \"Trace changes by provider and model.\" and names provider and model as the tracing dimensions. The trap is ad_54, which has the same $13.15 cost per demo, but its artwork frames tracing as \"See spend by team, project or key where available\" and never names provider as a dimension. Keep the subhead exactly as shown, and confirm the Request a demo call to action from the brief links to the reserved destination before launch. ad_55 also clears the no-show limit at 16.98% against 20%, across 24 qualifying demos."
+ }
+}

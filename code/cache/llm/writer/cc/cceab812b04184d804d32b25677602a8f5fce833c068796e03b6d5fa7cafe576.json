@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_431",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_24",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_550"
+     }
+    }
+   ],
+   "as_of": "2026-02-20",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-23",
+   "draft_rationale_from_code": "Fund ad_24 in the United States with $140 ($9.44 per download, intended audience share of delivered guides 85.71%). ad_24 in Berlin looks cheaper at $3.99 per download, but that scope isn’t eligible, so only the eligible breakdown counts. ad_25 in the United States is cheaper at $6.92 per download, but its intended audience share of delivered guides is 78.69%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.44
+     },
+     "qualifying_outcomes": 55,
+     "scope": {
+      "scope_id": "scope_550"
+     },
+     "secondary": {
+      "limit": 84.0,
+      "meets_limit": true,
+      "name": "intended_audience_share_of_delivered_guides",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 85.71
+     },
+     "spend_usd": 518.95
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.92
+     },
+     "qualifying_outcomes": 75,
+     "scope": {
+      "scope_id": "scope_550"
+     },
+     "secondary": {
+      "limit": 84.0,
+      "meets_limit": false,
+      "name": "intended_audience_share_of_delivered_guides",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 78.69
+     },
+     "spend_usd": 518.95
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which Postman guide ad can we reserve against the signed US audience audit today? Rank ads that pass the floor by cost per confirmed intended-guide download. The general and finance guides each count only when the advertised PDF is delivered once to an eligible person. The audited rate must be at least 84%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+   "secondary_limit_pct": "84",
+   "secondary_metric": "intended_audience_share_of_delivered_guides",
+   "secondary_operator": ">=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Reserve the full $140 for ad_24 in the United States, the only ad that clears the 84% intended-audience floor. It delivers each confirmed intended guide download at $9.44, with an intended-audience share of 85.71%. Two cheaper options were excluded: ad_25 in the United States, at $6.92 per download, has a 78.69% share and fails the floor, and ad_24 in Berlin, at $3.99, is not eligible for this audit. The full budget is allocated, and the decision is due by 2026-02-23."
+ }
+}

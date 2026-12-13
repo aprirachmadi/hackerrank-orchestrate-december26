@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: 🪄TRIPLE MINT JOY ❄️ Phép màu chẳng ở đâu xa, nằm ngay trong bộ ba Mint Series vừa trở lại Gong Cha!\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+    "md5": "8b78142dcd6d99bf76a43a4b44406741"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Mint"
+  ],
+  "summary": "A festive, holiday-themed product still for Gong Cha's Mint Series. Three mint drinks (a latte, a blended Oreo drink, and an iced milk tea with tapioca pearls) are arranged on a teal surface with Oreo cookies, mint leaves, Christmas ornaments and a red ribbon. The 'Mint' script logo sits at the top. The on-screen text is only the logo; the Vietnamese ad copy ('TRIPLE MINT JOY', announcing the return of the Mint Series trio) was supplied separately and has no CTA.",
+  "visual_details": [
+   "Vertical 720x1280 product still on a light teal background with soft shadows and a faint glow at the top",
+   "Blue cursive script 'Mint' logo with a small red star, placed in the upper center",
+   "Tall glass of pale mint latte with white foam topped with Oreo cookie crumbs, upper center",
+   "Tall glass of blended mint drink with mint-tinted whipped cream and Oreo crumbs, right of center",
+   "Short glass of iced mint drink with ice cubes and black tapioca pearls at the bottom, lower left",
+   "Stacked Oreo cookies and one cookie with cream filling showing, left side",
+   "Red satin ribbon, left edge",
+   "Fresh mint sprigs, lower left",
+   "Teal glitter bauble, upper left; red striped bauble, lower right; blue star ornament, lower center-right",
+   "Red paper honeycomb tree, right edge"
+  ]
+ }
+}

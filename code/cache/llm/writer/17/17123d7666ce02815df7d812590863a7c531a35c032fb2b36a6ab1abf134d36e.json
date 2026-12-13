@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_593",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_139",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_1041"
+     }
+    }
+   ],
+   "as_of": "2026-11-14",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-17",
+   "draft_rationale_from_code": "Fund ad_139 in the Northeast with $130 ($3.76 per workflow, workflow verification failure rate 10.22%). ad_140 in the Northeast looks cheaper at $3.18 per workflow, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_139",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.76
+     },
+     "qualifying_outcomes": 66,
+     "scope": {
+      "scope_id": "scope_1041"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.22
+     },
+     "spend_usd": 248.28
+    },
+    {
+     "ad_variant_id": "ad_140",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.91
+     },
+     "qualifying_outcomes": 42,
+     "scope": {
+      "scope_id": "scope_1041"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.7
+     },
+     "spend_usd": 248.28
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for first verified assigned workflows after install? Explain which breakdown matters. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_139 in the Northeast with the full $130 before the 2026-11-17 deadline. It delivers $3.76 per first verified assigned workflow after install across 66 qualifying outcomes, and its 10.22% workflow verification failure rate is within the 12% limit. The trap avoided is ad_140 in the Northeast, which looks cheaper at $3.18 but comes from an ineligible breakdown, so only its eligible $5.91 result counts. Ad_140 gets no funding because its eligible cost per outcome is higher and it has only 42 qualifying outcomes."
+ }
+}

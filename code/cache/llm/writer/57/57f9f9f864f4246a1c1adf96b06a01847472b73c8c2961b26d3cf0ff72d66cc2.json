@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_539",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_143",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_127"
+     }
+    }
+   ],
+   "as_of": "2026-01-30",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_539",
+     "finding": "Arm_01 (ad_01) spent $668.01 for 84 qualifying outcomes ($7.95 each); 63 of 588 = 10.71%, which meets the 12% limit. Arm_02 (ad_143) spent $668.01 for 182 qualifying outcomes ($3.67 each); 78 of 708 = 11.02%, which meets the 12% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-02",
+   "draft_rationale_from_code": "Fund ad_143 in New York City with $120 ($3.67 per kit request, kit eligibility rejection rate 11.02%). The completed test ($7.95 versus $3.67 per kit request) changed only the opening line of copy, so the difference can be credited to that change. It can be repeated only in eligible markets (New York City); Chicago is not eligible.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.95
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_127"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.71
+     },
+     "spend_usd": 668.01
+    },
+    {
+     "ad_variant_id": "ad_143",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.67
+     },
+     "qualifying_outcomes": 182,
+     "scope": {
+      "scope_id": "scope_127"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.02
+     },
+     "spend_usd": 668.01
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in verified eligible kit requests. What can we claim and where could we repeat it? Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_143 in New York City with $120. Its cost per confirmed eligible kit request was $3.67, against $7.95 for ad_01, on equal spend of $668.01 each, with 182 versus 84 qualifying outcomes. Its kit eligibility rejection rate of 11.02% is within the 12% limit. Only the opening line of copy changed, with audience, platform, placement, media asset, offer, body copy, CTA and spend held fixed, so the improvement can be credited to that single edit. Repeat it only in New York City, because Chicago is not eligible."
+ }
+}

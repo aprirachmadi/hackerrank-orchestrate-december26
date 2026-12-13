@@ -1,0 +1,34 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: 🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+    "md5": "35a0f3a56e87270cb66c7bc9c639949f"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Lindt",
+   "Chocolate Gifts Delivered to your Door",
+   "Lindt (faint watermark on ribbon, centre-left)",
+   "Lindt (faint watermark on ribbon, centre-right)"
+  ],
+  "summary": "A festive, product-led holiday ad for Lindt chocolate gifts. A Christmas tree wrapped in red ribbon and surrounded by wrapped gift boxes sits against a red backdrop, with the gold Lindt logo and the headline \"Chocolate Gifts Delivered to your Door\" overlaid. The image itself contains no CTA or body copy; the ad copy and \"Shop Now\" button were supplied separately and are not visible in this still.",
+  "visual_details": [
+   "Portrait-format still (about 4:5), centred composition, no people",
+   "Deep red backdrop with a red curtain on the left edge and a red wall panel on the right",
+   "Decorated Christmas tree in the centre with a gold star topper and string lights",
+   "Red satin ribbon spirals around the tree, with a Lindt watermark on it",
+   "Gold and red baubles hang from the tree; a gold ornament graphic sits beside the Lindt logo",
+   "Gold metallic Lindt script logo at top, with a gold ornamental flourish to its right",
+   "Gold headline text in a serif font, centred over the tree and ribbon",
+   "Gift boxes at the base: green boxes, a large red box with gold ribbon and bow, a gold-wrapped box with red bow, and a red-and-green box with bow",
+   "Green garland with red berries and ornaments on the right edge",
+   "Warm golden floor reflecting the lighting"
+  ]
+ }
+}

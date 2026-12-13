@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: The world's clearest open-ear clip-on earbuds for calls, Mrwhosetheboss Tested. Anker soundcore AeroClip 2 Clear calls, open ears.\nCTA: Shop now",
+  "media": [
+   {
+    "file": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "md5": "8fc197c4520ec98ff6cfb83eed5546cd"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "The Anker"
+  ],
+  "summary": "A vertical close-up of a smiling bearded man in a navy T-shirt holding a black clip-on earbud toward the camera, with a blurred gold-lit background. The single caption 'The Anker' is cyan with a black outline. The image shows no product name, price, or CTA text, so the ad copy and 'Shop now' button supplied with the request do not appear in this frame.",
+  "visual_details": [
+   "Vertical (portrait) frame with shallow depth of field; the foreground hand and earbud are the sharpest area, and the background is heavily blurred",
+   "A man with short dark hair and a beard, smiling broadly and looking toward the camera",
+   "He holds up a small black clip-on earbud in his outstretched hand, pointing it at the camera",
+   "Navy blue crew-neck t-shirt with large white block lettering on the chest, partially legible as 'BSS'",
+   "Orange and red wristband on his wrist",
+   "Blurred warm gold/yellow circular light on a wall behind him, against a pale grey-blue background",
+   "Cyan caption with a black outline centred in the lower third, reading 'The Anker'"
+  ]
+ }
+}

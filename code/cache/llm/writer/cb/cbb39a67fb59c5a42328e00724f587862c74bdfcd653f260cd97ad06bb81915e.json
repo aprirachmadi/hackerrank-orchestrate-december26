@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_10",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_41",
+     "allocation_usd": 103,
+     "scope": {
+      "scope_id": "scope_42"
+     }
+    },
+    {
+     "ad_variant_id": "ad_41",
+     "allocation_usd": 74,
+     "scope": {
+      "scope_id": "scope_36"
+     }
+    }
+   ],
+   "as_of": "2026-03-21",
+   "budget_usd": "177.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-24",
+   "draft_rationale_from_code": "Fund ad_41 in California with $103 ($4.57 per order, Fold8 switcher return rate 6.67%) and ad_41 in Texas with $74 ($4.92 per order, Fold8 switcher return rate 7.14%). ad_41 in Sydney looks cheaper at $2.07 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_42 in California is cheaper at $3.06 per order, but its Fold8 switcher return rate is 19.05%, outside the limit. ad_43 in California can’t be funded yet because its Fold8 switcher return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.06
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_42"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.05
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.57
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_42"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_43",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.33
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_42"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": null,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 66.0
+    },
+    {
+     "ad_variant_id": "ad_45",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.33
+     },
+     "qualifying_outcomes": 6,
+     "scope": {
+      "scope_id": "scope_42"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 62.0
+    },
+    {
+     "ad_variant_id": "ad_43",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.65
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_36"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.05
+     },
+     "spend_usd": 62.0
+    },
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.92
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_36"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_45",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.56
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_36"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": null,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.43
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_36"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "fold8_switcher_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 12.5
+     },
+     "spend_usd": 59.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A regional buyer can keep the Fold8 creative the same across both bookings if the local evidence supports it. Commit the current budget by market and tell me exactly which placement would still have room if finance released another dollar. Use the approved return cohorts in both markets. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "fold8_switcher_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_41 in California with $103 and ad_41 in Texas with $74, using the full $177 budget. Both pass the Fold8 switcher return rate limit of 8% (6.67% and 7.14%), with cost per order of $4.57 in California and $4.92 in Texas. Ad_42 in California looks cheaper at $3.06 per order, but its Fold8 switcher return rate is 19.05%, so it is ineligible, and ad_41 in Sydney's $2.07 per order is also ineligible. The data does not show which funded placement would absorb an extra dollar; California has the lower cost per order, but that alone doesn't settle it. Ad_43 in California stays unfunded until its Fold8 switcher return rate is confirmed, which should be checked before the 2026-03-24 deadline."
+ }
+}

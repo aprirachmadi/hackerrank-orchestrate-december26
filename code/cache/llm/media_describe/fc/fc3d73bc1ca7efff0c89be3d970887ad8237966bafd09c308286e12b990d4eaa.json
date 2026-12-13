@@ -1,0 +1,81 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\nCTA: Check availability",
+  "media": [
+   {
+    "file": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "frames": [
+     0.05,
+     0.6,
+     1.15,
+     1.69,
+     2.24,
+     2.79,
+     3.34,
+     3.88,
+     4.43,
+     4.98,
+     5.53,
+     6.07,
+     6.62,
+     7.17,
+     7.72,
+     8.26,
+     8.81,
+     9.36,
+     9.91,
+     10.45,
+     11.0,
+     11.55,
+     12.1,
+     12.64
+    ],
+    "md5": "43664256ec2e4d8e3265bec9b88a7824",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "00:00.1 BOSE (logo, top right)",
+   "00:00.1 COASTAL",
+   "00:00.1 LIMITED-EDITION COLLECTION",
+   "00:01.1 BOSE (logo, top right)",
+   "00:01.1 COASTAL",
+   "00:01.1 LIMITED-EDITION COLLECTION",
+   "00:02.2 BOSE (logo, top right)",
+   "00:03.3 BOSE (logo, top right)",
+   "00:03.3 Soak up epic sound",
+   "00:04.4 BOSE (logo, top right)",
+   "00:04.4 Soak up epic sound",
+   "00:05.5 BOSE (logo, top right, partly obscured)",
+   "00:06.6 BOSE (logo, top right, partly obscured)",
+   "00:06.6 QuietComfort Headphones (2nd Gen)",
+   "00:07.2 BOSE (logo, top right, partly obscured)",
+   "00:07.2 QuietComfort Headphones (2nd Gen)",
+   "00:08.3 BOSE (logo, top right)",
+   "00:09.4 BOSE (logo, top right)",
+   "00:10.4 BOSE (centred wordmark over a horizontal line)",
+   "00:11.6 BOSE (centred wordmark over a horizontal line)",
+   "00:12.6 BOSE (centred wordmark over a horizontal line)"
+  ],
+  "summary": "A short vertical (portrait) social video for Bose's limited-edition Coastal collection of QuietComfort Headphones (2nd Gen). It opens with a product hero shot of the pale blue headphones and matching Coastal earbuds with the COASTAL / LIMITED-EDITION COLLECTION title. It then moves to a fashion-style sequence of a young woman in a denim jacket with the taglines 'Soak up epic sound' and 'QuietComfort Headphones (2nd Gen)', followed by a product shot of the headphones on a folded denim jacket, and closes on a wind-blown profile shot with the BOSE wordmark. The palette is blue, denim and white throughout. The supplied ad copy includes the CTA 'Check availability', but that CTA does not appear on any of the frames provided, so I have not transcribed it as on-screen text.",
+  "visual_details": [
+   "00:00.1 Dark-to-mid blue gradient background. Stacked Coastal-edition products: a white-and-orange open-lid earbud case with earbuds, a navy earbud case, and a white earbud with an orange tip, plus a pale blue over-ear headphone with a white headband in the foreground. Reflection on a blue surface below.",
+   "00:01.1 Same product arrangement and background, camera slightly closer; the earbud case lid is more open.",
+   "00:02.2 Young woman with long light-brown hair, looking at the camera, wearing a light blue over-ear headset and a mid-wash denim jacket with the collar turned up. Her hands hold the jacket collar. Plain blue backdrop, medium close-up.",
+   "00:03.3 Same woman and jacket, slightly closer framing, hands at collar. White text in the lower left.",
+   "00:04.4 Woman in a denim jacket with arms raised overhead, head tilted, wearing light blue headphones. Mid-shot, blue backdrop, white text in the lower left.",
+   "00:05.5 Woman in profile-to-camera three-quarter view, denim collar up, pale blue headphone ear cup visible, hand at collar. Blue gradient backdrop.",
+   "00:06.6 Same woman, close three-quarter framing, headphones in pale blue with white headband, hand at collar. White text in the lower left.",
+   "00:07.2 Same woman, slightly tighter framing, hair blowing across the face. White text in the lower left.",
+   "00:08.3 Pale blue headphones with white headband hang over a folded mid-wash denim jacket on a grey-lavender surface. Studio product shot, soft lighting, a small red LED dot on the ear cup.",
+   "00:09.4 Same product shot, camera slightly closer and framing shifted.",
+   "00:10.4 Woman in profile, facing left, hair blown back by wind, wearing pale blue headphones. Denim jacket collar in the lower frame. Blue sky backdrop. Horizontal white line runs across the frame behind the wordmark.",
+   "00:11.6 Same wind-blown profile shot, slightly different crop.",
+   "00:12.6 Same wind-blown profile shot, framing shifted slightly lower."
+  ]
+ }
+}

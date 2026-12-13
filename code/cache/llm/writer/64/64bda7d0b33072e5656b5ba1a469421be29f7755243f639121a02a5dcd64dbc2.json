@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_518",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_127",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_594"
+     }
+    }
+   ],
+   "as_of": "2026-05-07",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-11",
+   "draft_rationale_from_code": "Fund ad_127 in the Northeast with $160 ($70.95 projected net value from 31 orders, featured bar substitution rate 7.69%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 70.95
+     },
+     "projected_outcomes": 31,
+     "qualifying_outcomes": 126,
+     "scope": {
+      "scope_id": "scope_594"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 630.14
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 50.6
+     },
+     "projected_outcomes": 39,
+     "qualifying_outcomes": 154,
+     "scope": {
+      "scope_id": "scope_594"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 630.14
+    }
+   ],
+   "objective": "net_value",
+   "question": "Which Northeast Creme Bar placement offers the larger positive contribution on retained baskets? Finance signed the economics for both options. Use the published offer credit and media cost, and apply the substitution ceiling before ranking. Count one paid and fulfilled order when it still contains an eligible featured Creme Bar after returns and substitutions. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_127 in the Northeast with the full $160 budget. It projects $70.95 in net value from 31 retained orders, ahead of ad_128's projected $50.60 from 39 orders. Ranking by order count would have picked ad_128, which is the trap, because it earns less contribution per retained basket. Both pass the 10% featured Creme Bar substitution ceiling (ad_127 at 7.69%, ad_128 at 7.46%), so net value decides it."
+ }
+}

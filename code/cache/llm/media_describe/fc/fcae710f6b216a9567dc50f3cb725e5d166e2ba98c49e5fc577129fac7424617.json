@@ -1,0 +1,62 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See how JBL Soundgear Clips sit on the ear during an everyday workout.\nCTA: Shop now",
+  "media": [
+   {
+    "file": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "frames": [
+     0.05,
+     2.3,
+     4.54,
+     6.79,
+     9.04,
+     11.29,
+     13.53,
+     15.78,
+     18.03,
+     20.28,
+     22.52,
+     24.77,
+     27.02,
+     29.27,
+     31.51,
+     33.76,
+     36.01,
+     38.26,
+     40.5,
+     42.75,
+     45.0,
+     47.25,
+     49.49,
+     51.74
+    ],
+    "md5": "d924b78b050b4cf9b714c551685cb7a2",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "00:00.1 — \"Signed up for a 5K with my runner sister... accidentally joined training camp\"",
+   "00:13.5 — \"...her two seconds later\"",
+   "00:51.7 — Partial red banner reading \"JBL\" (logo visible)"
+  ],
+  "summary": "A casual, vlog-style social video in which two women share a 5K training story: they sign up for a race and end up at a training camp, with overlaid captions. Scenes move from outdoor street runs and hotel-room prep to a race-day event with a JBL-branded banner. Blue/purple ear clips are visible on the women throughout, consistent with the product being promoted. The supplied ad copy and CTA (\"Shop now\") do not appear as on-screen text in the frames provided.",
+  "visual_details": [
+   "00:00.1 — Outdoor sunny street; woman in mauve sports bra and leggings with a hair bun and a black hydration vest, looking back over her shoulder; blue sky and green tree in background",
+   "00:04.5 — Two women indoors in a hotel room; one in mauve activewear, one in a black zip-up jacket; both wear blue/purple over-ear clips",
+   "00:09.0 — Woman in black zip-up top standing in a hotel room with a bed; second woman in mauve visible in the background mid-motion",
+   "00:13.5 — Close-up of woman in mauve set adjusting a black vest with reflective straps, hotel door behind her",
+   "00:18.0 — Two women in hotel room; one holds a blue object and a phone, the other touches her ear with a hand",
+   "00:22.5 — Close-up; woman in black jacket holds a blue-purple clip near her face, purple ear clip visible",
+   "00:29.3 — Low-angle outdoor shot under bright blue sky; woman in black jacket with hand on chest, white wristband",
+   "00:33.8 — Profile close-up of woman with a blue over-ear clip on her ear, street and parked cars behind",
+   "00:38.3 — Long shadows of two people on pavement, one with a white sneaker in frame",
+   "00:42.8 — Outdoor event; woman in mauve top and vest high-fiving the camera, crowd and parked white car behind",
+   "00:47.2 — Selfie of two women at outdoor event by a wooden fence and tent structure; one wears a black cap and vest, the other a black top with a blue ear clip",
+   "00:51.7 — Outdoor stage/booth with red JBL banner, DJ setup and crowd; hand gesture in foreground"
+  ]
+ }
+}

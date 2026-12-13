@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_149",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_131",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_393"
+     }
+    }
+   ],
+   "as_of": "2026-08-25",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-28",
+   "draft_rationale_from_code": "Fund ad_131 in Texas with $120 ($5.82 per published campaign, first sandbox publish failure rate 7.28%). ad_131 has 19 confirmed published campaigns, above the 8 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.82
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_393"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.28
+     },
+     "spend_usd": 110.51
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.05
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_393"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.14
+     },
+     "spend_usd": 110.51
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $120 today? The client needs verified first sandbox campaigns published and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the last $120 today to ad_131 in Texas. It delivers verified first sandbox campaign publishes at a cost per outcome of $5.82, well below the $11.05 for ad_132, and it has 19 confirmed published campaigns, more than the 8 required before funding. Its first sandbox publish failure rate is 7.28%, inside the 10% limit. No test is proposed because no comparisons were run."
+ }
+}

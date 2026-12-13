@@ -1,0 +1,47 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Find the Stack Leatherette case for your phone model and pick the colour that suits you.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "md5": "3f6bf44b10a962127a242c6ce52ddeed"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "md5": "b1a19731d79740b20d096d29ea6daf27"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "md5": "34316821746844b9e6065b65793e95ac"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "md5": "e24b48b6514a5001734e5e9439a9d317"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "md5": "e2bb39b06e09c6f0bd02ae1cbd05f390"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "md5": "c89ba283bf998cd0186f780282a6b961"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "md5": "bae81c55fee2976353e52f406c594f9b"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "md5": "5b9542ecb5359fcafcfd6b0ad9951fec"
+   }
+  ],
+  "requirement": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+ },
+ "result": {
+  "evidence": "Slide 01 opens the carousel with several case colors (navy, red, tan, black), and a later slide 03 shows a dark-red case held in hand by a woman.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

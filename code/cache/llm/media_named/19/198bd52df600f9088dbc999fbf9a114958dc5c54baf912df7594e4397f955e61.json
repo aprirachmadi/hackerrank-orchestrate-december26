@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "md5": "911a4463e37ede2aee961428d69acfd6"
+   }
+  ],
+  "requirement": "first app order browsing wording and visual"
+ },
+ "result": {
+  "evidence": "The ad copy matches the named first-app-order browsing wording, and the image shows a model holding a phone in a PUMA app-promotion setting, consistent with the app-exclusive-drops file name.",
+  "timestamp": "n/a",
+  "verdict": "pass"
+ }
+}

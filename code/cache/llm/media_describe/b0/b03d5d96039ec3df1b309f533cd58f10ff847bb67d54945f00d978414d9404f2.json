@@ -1,0 +1,55 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Open the assigned starter repository, run the tests, then submit your first review.\nCTA: Sign Up",
+  "media": [
+   {
+    "file": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "frames": [
+     0.05,
+     1.15,
+     2.25,
+     3.35,
+     4.44,
+     5.54,
+     6.64,
+     7.74,
+     8.84,
+     9.94,
+     11.04,
+     12.14,
+     13.23,
+     14.33,
+     15.43,
+     16.53,
+     17.63,
+     18.73,
+     19.83,
+     20.92,
+     22.02,
+     23.12,
+     24.22,
+     25.32
+    ],
+    "md5": "b09555aca7c819637541745623f397c0",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "CURSOR (wordmark, 00:25.3)"
+  ],
+  "summary": "A short, presenter-led video in which a man in a navy sweater alternates between a wide shot at a laptop and tight interview-style close-ups, then closes on a minimal Cursor logo end card. The only legible on-screen text is the 'CURSOR' wordmark at 00:25.3; the ad copy and 'Sign Up' CTA supplied with the request do not appear in any of the sampled frames, so they are presumably spoken, placed elsewhere, or in the ad's metadata rather than shown on screen. Chalkboard diagrams are not legible enough to transcribe.",
+  "visual_details": [
+   "00:00.1-00:04.4 (wide shot, man at laptop): man in a dark navy crew-neck sweater seated at a wooden table behind a dark closed laptop with an Apple logo; dark chalkboard with white diagrams and handwritten marks behind him; framed artworks on a white wall; a potted green plant and shelving at right.",
+   "00:00.1-00:03.4: the man looks at the screen, mostly in profile or three-quarter view, with a neutral to focused expression.",
+   "00:04.4-00:09.9 (close-up interview style): tight framing on the same man against a blurred light grey wall with a framed colour-swatch print at left; he talks to camera, gestures with his hands, and shows varied expressions.",
+   "00:11.0-00:15.4 (wide shot, back at laptop): he gestures with open hands, reacts with a wide-eyed or surprised expression at 00:13.2, and speaks while facing the laptop.",
+   "00:16.5-00:23.1 (close-up interview style): tight framing again, shallow depth of field, hand gestures at bottom edge, mostly downward or sideways glances.",
+   "00:24.2: plain off-white background with a small dark geometric cube-like mark animating in at centre.",
+   "00:25.3 (end card): off-white background, dark hexagonal cube mark with a stylised arrow/cursor shape to the left of the uppercase 'CURSOR' wordmark in a dark sans-serif font, centred."
+  ]
+ }
+}

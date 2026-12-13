@@ -1,0 +1,118 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_614",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 116,
+     "scope": {
+      "scope_id": "scope_1373"
+     }
+    }
+   ],
+   "as_of": "2026-12-11",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-13",
+   "draft_rationale_from_code": "Fund ad_21 in Greater London with $116 ($5.35 per gift claim, rejected eligible area claim rate 5%). The other $19 stays unallocated because ad_21 is capped at $116 by its current ad limit, and no other eligible option can take the rest. The ad_21 creative that played meets the signed creative note: Presenter holds the purple board reading \"Send a free gift secretly\" in front of the physical \"Postal Service\" booth sign at 00:02.0. ad_23 is held back because what played does not meet that note: Every played frame shows only the animated purple Secret Santa card with an illustrated Santa and 'Send a free gift secretly to someone special.'… at 00:00.1-00:09.6. The latest signed placement note (ad-limit_680) says: Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. Those details must survive any refresh.",
+   "media": [
+    {
+     "ad_id": "ad_21",
+     "evidence": "Presenter holds the purple board reading \"Send a free gift secretly\" in front of the physical \"Postal Service\" booth sign.",
+     "requirement": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+     "scope_id": "scope_1373",
+     "timestamp": "00:02.0",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_23",
+     "evidence": "Every played frame shows only the animated purple Secret Santa card with an illustrated Santa and 'Send a free gift secretly to someone special.' There is no physical Postal Service sign and no presenter or physical purple gift message board, which the note requires.",
+     "requirement": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.",
+     "scope_id": "scope_1373",
+     "timestamp": "00:00.1-00:09.6",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_21",
+     "on_screen_text": [
+      "Cadbury Secret Santa Postal Service",
+      "Cadbury Secret Santa",
+      "Send a free gift secretly",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+     ],
+     "summary": "A short vertical Cadbury Secret Santa spot for a UK Christmas promotion. A branded purple 'Postal Service' window opens to show a friendly postal worker holding a card that reads 'Send a free gift secretly', then the blind drops to reveal the campaign logo. The UK 18+ terms are shown throughout. The ad copy asks, 'What if you could send a free gift, in secret, to someone special?', with a prompt to look for a poster nearby and a 'Learn More' call to action.",
+     "visual_details": [
+      "00:00.1: Vertical (9:16) shot of a purple storefront-style window display. Sign reads 'Cadbury Secret Santa Postal Service' with a Santa face illustration holding a finger to his lips. Window blind is down, showing a large silver script 'Cadbury Secret Santa' logo with gold 'Cadbury'. Warm red and green string lights frame the window.",
+      "00:00.6: Blind is partly raised. A man in a grey gilet with a small Cadbury logo over a purple shirt and tie raises one arm in a wave. Christmas tree and shelving with purple parcels are visible behind him.",
+      "00:01.6 to 00:04.0: Man stands centred in the window, holding a purple card with white text 'Send a free gift secretly' with both hands. Shelves of purple Cadbury-branded parcels, a decorated Christmas tree and fairy lights fill the background. Subtle smile and slight gesture changes between frames.",
+      "00:05.0 to 00:05.5: Man is gone and the blind is fully down again, showing the large silver 'Cadbury Secret Santa' logo on purple. Window sill is lit white at the bottom.",
+      "Overall palette: deep purple, gold and silver accents, warm white lights. Small legal text sits in white at the bottom of every frame."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.35
+     },
+     "qualifying_outcomes": 144,
+     "scope": {
+      "scope_id": "scope_1373"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 770.24
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.35
+     },
+     "qualifying_outcomes": 144,
+     "scope": {
+      "scope_id": "scope_1373"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.55
+     },
+     "spend_usd": 770.24
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A Secret Santa placement has opened in Greater London. Use the live production sign-off and the actual footage to decide which current cut can run. Explain what you would keep in a shorter version. Count only eligible gift claims confirmed for dispatch.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 19
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_21 in Greater London with $116 and leave $19 unallocated, since ad_21's ad limit caps it there. It delivered $5.35 per confirmed eligible gift claim across 144 claims, with a 5% rejected eligible area claim rate under the 8% limit. Do not run ad_23: its cost matches, but its footage shows only an animated card, with no physical Postal Service sign or presenter board, so it fails the signed placement note. For a shorter version, keep the 00:02.0 shot of the presenter holding the purple 'Send a free gift secretly' board in front of the Postal Service sign."
+ }
+}

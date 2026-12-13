@@ -1,0 +1,196 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_536",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_204",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1333"
+     }
+    }
+   ],
+   "as_of": "2026-10-23",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_536",
+     "finding": "Arm_01 (ad_204) spent $362.20 for 34 qualifying outcomes ($10.65 each); 0 of 275 = 0.0%, which meets the 2% limit. Arm_02 (ad_205) spent $362.20 for 46 qualifying outcomes ($7.87 each); 0 of 220 = 0.0%, which meets the 2% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "CTA “Learn More” versus “Sign Up”",
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:21.9–00:23.4 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed assigned test-mode checkout and live mode misrouting rate stays at or below 2% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_204",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:21.9–00:23.4 moment.",
+     "reason": "That segment drew 26 CTA clicks from 4292 playbacks (0.61 per 100) versus 0.28 in the current opening.",
+     "reference": "00:21.9–00:23.4",
+     "source_id": "video-segment_586"
+    }
+   ],
+   "decision_deadline": "2026-10-26",
+   "draft_rationale_from_code": "Fund ad_204 in US Eastern with $140 ($10.65 per checkout, live-mode misrouting rate 0%). The ad_204 creative that played meets the signed creative note: The purple title card reads \"Start selling in minutes with payment links\" in white, clearly legible across the played frames, and no checkout capture… at 00:20.8. ad_205 is held back because what played does not meet that note: All played frames (00:21.1–00:25.6) show only Stripe checkout screens with black captions such as \"CAN PAY\" and \"METHODS.\"; no purple Payment Links… at 00:21.0–00:25.8. The completed test ($10.65 versus $7.87 per checkout) changed the CTA (“Learn More” versus “Sign Up”) and also the media asset, so the result can’t be credited to one edit.",
+   "media": [
+    {
+     "ad_id": "ad_204",
+     "evidence": "The purple title card reads \"Start selling in minutes with payment links\" in white, clearly legible across the played frames, and no checkout capture appears.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1333",
+     "timestamp": "00:20.8",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_205",
+     "evidence": "All played frames (00:21.1–00:25.6) show only Stripe checkout screens with black captions such as \"CAN PAY\" and \"METHODS.\"; no purple Payment Links title card is visible, and the note says a checkout capture cannot fill this slot.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1333",
+     "timestamp": "00:21.0–00:25.8",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_204",
+     "on_screen_text": [
+      "Now (00:00.1)",
+      "Now that you can build faster (00:01.1–00:03.3)",
+      "Launch sooner with Stripe (00:04.4–00:05.5)",
+      "Invoice / Subscription / Payment link (00:08.7–00:09.8)",
+      "Payment page / After payment (00:10.8–00:13.0)",
+      "Product (00:10.8–00:13.0)",
+      "Choose existing or add new (00:10.8–00:13.0)",
+      "+ Add new product (00:11.9–00:13.0)",
+      "Lora.app (00:11.9–00:15.2)",
+      "$15.00 USD (00:11.9–00:13.0)",
+      "Lora.app, $15.00, Buy (00:14.1–00:15.2)",
+      "Create link (00:14.1–00:15.2)",
+      "do we have a link to share? (00:16.2–00:17.3)",
+      "here it is! (00:17.3)",
+      "Lora.app / https://buy.stripe.com/aF9Uk (00:17.3)",
+      "Payment Received! / now / 2 minutes ago / 2 hours ago (00:18.4–00:19.5)",
+      "Start selling in minutes with payment links (00:20.6–00:23.8)",
+      "stripe (00:24.9)",
+      "Get started today (00:24.9)"
+     ],
+     "summary": "A short vertical animated ad for Stripe. It opens with a purple motion-graphics intro and the headline 'Now that you can build faster' and 'Launch sooner with Stripe'. It then shows a dashboard flow: choosing Payment link from the plus menu, selecting a $15.00 USD product (Lora.app), and clicking Create link to generate a Buy-button preview. A chat exchange shares the resulting buy.stripe.com link, followed by 'Payment Received!' notifications, the tagline 'Start selling in minutes with payment links', and closes with the Stripe logo and 'Get started today'. The supplied ad copy (test-mode checkout, Learn More CTA) does not appear in any of the frames shown.",
+     "visual_details": [
+      "Solid saturated purple-blue full-frame background in the opening and title sections (00:00.1–00:05.5)",
+      "White sans-serif headline text on purple (00:01.1–00:05.5)",
+      "Thin white line-art circles and a white dot with a ring, animated (00:01.1–00:05.5)",
+      "Curved white line path ending in a dot, suggesting motion (00:05.5)",
+      "Light lavender dashboard UI with a grey icon row: grid-plus, help bubble, bell, gear, and a purple plus button; cursor hovers the plus button (00:06.5–00:07.6)",
+      "Dropdown menu with Invoice, Subscription, and Payment link options; Payment link is highlighted in purple (00:08.7–00:09.8)",
+      "White card with Payment page and After payment tabs and a Product field with a dropdown (00:10.8–00:13.0)",
+      "Product option card showing a purple-gradient app icon name Lora.app priced at $15.00 USD, selected with a purple highlight (00:13.0)",
+      "Payment link preview: purple-gradient square icon with white sound-wave bars and a sparkle, Lora.app, $15.00, dark Buy button, and Visa, Mastercard, Amex and Klarna logos (00:14.1–00:15.2)",
+      "Purple Create link button with checkmark and cursor, with small sparkle particles on click (00:14.1–00:15.2)",
+      "Messaging-style chat: outlined lavender incoming bubble, solid purple outgoing bubble, and a link preview card with the same app icon (00:16.2–00:17.3)",
+      "Stacked white and translucent purple payment notification cards with a wallet icon and a green clover emoji (00:18.4–00:19.5)",
+      "Centered white text on purple gradient (00:20.6–00:23.8)",
+      "Centered white stripe wordmark with Get started today tagline on purple (00:24.9)"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_205",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.87
+     },
+     "qualifying_outcomes": 46,
+     "scope": {
+      "scope_id": "scope_1333"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 362.2
+    },
+    {
+     "ad_variant_id": "ad_204",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.65
+     },
+     "qualifying_outcomes": 34,
+     "scope": {
+      "scope_id": "scope_1333"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 362.2
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Stripe needs one US Eastern Payment Link placement. Compare the video viewers received with the current account clearance, then separate the A/B result from the effect of any single element. Give a controlled follow-up for the approved version. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video with the 00:21.9–00:23.4 moment.",
+    "reason": "That segment drew 26 CTA clicks from 4292 playbacks (0.61 per 100) versus 0.28 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_204 in US Eastern with all $140 today: its 00:20.8 frame shows a legible purple Payment Links title card, meeting the signed creative note, while ad_205's frames at 00:21.0–00:25.8 show only checkout screens and fail it. ad_205 had the lower cost per outcome at $7.87 versus $10.65 for ad_204, but its test also changed the CTA and media asset, so that gap can't be credited to one edit. Both arms kept live mode misrouting at 0%, within the 2% limit. Next, test the 00:21.9–00:23.4 moment as the opening against the current one, switching only if it lowers cost per first completed assigned test-mode checkout and misrouting stays at or below 2%."
+ }
+}

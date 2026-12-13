@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_82",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_135",
+     "allocation_usd": 72,
+     "scope": {
+      "scope_id": "scope_1381"
+     }
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "allocation_usd": 38,
+     "scope": {
+      "scope_id": "scope_1382"
+     }
+    }
+   ],
+   "as_of": "2026-10-06",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_135",
+      "ad_135 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first submitted review of passing agent change and first exercise test failure rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “should the ad show a passing test result before the demo preview?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_135",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (should the ad show a passing test result before the demo preview) and keep the rest of ad_135 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "should the ad show a passing test result before the demo preview?",
+     "source_id": "ad_135"
+    }
+   ],
+   "decision_deadline": "2026-10-09",
+   "draft_rationale_from_code": "Fund ad_135 in the Northeast with $72 ($5.09 per review, first exercise test failure rate 9.09%) and ad_136 in the West Coast with $38 ($8.15 per review, first exercise test failure rate 10.47%). The other $15 stays unallocated because the shared $110 cap on ad_135 and ad_136 is used up. The draft test (“should the ad show a passing test result before the demo preview?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_135 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.09
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_1381"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 407.45
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.15
+     },
+     "qualifying_outcomes": 50,
+     "scope": {
+      "scope_id": "scope_1382"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.47
+     },
+     "spend_usd": 407.45
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $125 left. How many dollars can go into next week’s budget to support first submitted reviews of passing agent changes, and how would you test the second variant later? The shared cap covers ad_135 and ad_136 together. The shared cap published and effective on 2026-09-29 was $133. The shared cap published and effective on 2026-10-05 is $110. The draft creative question is ‘should the ad show a passing test result before the demo preview?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only whether ad_135 shows a passing test result before the demo preview, and keep everything else in ad_135 fixed.",
+    "reason": "It answers the draft question, \"should the ad show a passing test result before the demo preview?\", directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund $110 next week: $72 for ad_135 in the Northeast ($5.09 per review, 9.09% first exercise test failure rate) and $38 for ad_136 in the West Coast ($8.15 per review, 10.47%). Keep the other $15 unspent, because the shared cap is $110, not the superseded $133. Both ads stay under the 12% failure limit, so cost per review decides. Once the test is approved, compare ad_135 against a copy that changes only whether it shows a passing test result before the demo preview, and switch only if cost per review falls while the failure rate stays at or below 12%. The pending test does not change today's spend, and the decision is due 2026-10-09."
+ }
+}

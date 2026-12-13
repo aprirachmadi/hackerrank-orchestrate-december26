@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_468",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_947"
+     }
+    }
+   ],
+   "as_of": "2026-06-18",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-21",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $155 (the best net value per dollar, coastal collection return rate 4.76%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9821.9
+     },
+     "qualifying_outcomes": 253,
+     "scope": {
+      "scope_id": "scope_947"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 804.1
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7049.9
+     },
+     "qualifying_outcomes": 187,
+     "scope": {
+      "scope_id": "scope_948"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.35
+     },
+     "spend_usd": 804.1
+    }
+   ],
+   "objective": "net_value",
+   "question": "Which additional spend can we actually use for net contribution from retained Coastal Collection orders before the next operating cutoff? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_123 in New York with the full $155 budget before the 2026-06-21 deadline. It has the highest net value at $9821.9 from 253 qualifying outcomes, versus $7049.9 for ad_124, and both variants spent the same $804.1. Its coastal collection return rate of 4.76% is still under the 8% limit, but it is higher than ad_124's 4.35%, so a pick based only on returns would have pointed to the wrong variant. No further test is proposed in the data."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_158",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1387"
+     }
+    }
+   ],
+   "as_of": "2026-06-17",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-20",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $155 (the best net value per dollar, coastal collection return rate 5.13%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3843.07
+     },
+     "qualifying_outcomes": 220,
+     "scope": {
+      "scope_id": "scope_1387"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.13
+     },
+     "spend_usd": 996.93
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3403.07
+     },
+     "qualifying_outcomes": 176,
+     "scope": {
+      "scope_id": "scope_1387"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.17
+     },
+     "spend_usd": 996.93
+    }
+   ],
+   "objective": "net_value",
+   "question": "We can run one more $155 block for Bose. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-06-16 are $22 per qualifying unit for ad_123 and $25 for ad_124. These amounts already reflect returns and offer credits. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_123 in the New York region with the full $155 block. Although ad_124 earns more per qualifying unit ($25 versus $22), ad_123 produced 220 qualifying outcomes against 176 and a net value of $3843.07 against $3403.07, so it delivers more retained contribution. Both products stay within the 8% coastal collection return limit, with ad_123 at 5.13% and ad_124 at 4.17%. The trap is choosing ad_124 on its higher per-unit figure alone, which ignores its lower volume."
+ }
+}

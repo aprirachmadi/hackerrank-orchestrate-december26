@@ -1,0 +1,29 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "md5": "f3578d1a97c9ec829165dce224c20c0c"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "You're glowing",
+   "10:01 AM"
+  ],
+  "summary": "A vertical product visual for the HiLight wearable showing its curved black display with glowing light indicators. A green message bubble reading \"You're glowing\" at 10:01 AM, with blue read receipts, overlays the bottom of the screen, illustrating the messaging-glow feature. The ad copy and CTA supplied with the request are not visible in this image.",
+  "visual_details": [
+   "Portrait-orientation still, roughly 640x1136",
+   "Curved, rounded wearable device with a black display, dark bronze/copper metallic casing, and a deep maroon strap or band on the left",
+   "Background split into a dark maroon left half and a salmon-pink right half",
+   "Four oval light blobs on the black screen, shaded purple to teal from left to right, with the rightmost teal glow the brightest",
+   "Dark green chat bubble overlapping the bottom edge of the device screen, with white sans-serif text 'You're glowing'",
+   "Gray timestamp '10:01 AM' and blue double-check (read receipt) marks in the bubble",
+   "Device occupies the left-center of the frame, with the chat bubble anchored near the bottom"
+  ]
+ }
+}

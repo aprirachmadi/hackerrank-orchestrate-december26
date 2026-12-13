@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_122",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_102",
+     "allocation_usd": 68,
+     "scope": {
+      "scope_id": "scope_325"
+     }
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "allocation_usd": 71,
+     "scope": {
+      "scope_id": "scope_326"
+     }
+    }
+   ],
+   "as_of": "2026-07-22",
+   "budget_usd": "176",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_102 copy",
+      "ad_102 with one rewritten line"
+     ],
+     "available_for_test_usd": 37,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled paid featured tiramisu drink order and paid pickup cancellation rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 54,
+     "fits_budget": false,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_102",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+     "source_id": "ad_102"
+    }
+   ],
+   "decision_deadline": "2026-07-24",
+   "draft_rationale_from_code": "Fund ad_102 in Los Angeles with $68 ($5.05 per order, paid pickup cancellation rate 4.17%) and ad_101 in Orange County with $71 ($7.07 per order, paid pickup cancellation rate 6.67%). The other $37 stays unallocated because ad_102 is capped at $68 by its current ad limit and Orange County is capped at $71, and no other eligible option can take the rest. The proposed test costs $54 against $37 left, so it does not fit the budget. ad_101 in Los Angeles is cheaper at $3.79 per order, but its paid pickup cancellation rate is 10.71%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.05
+     },
+     "qualifying_outcomes": 21,
+     "scope": {
+      "scope_id": "scope_325"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.17
+     },
+     "spend_usd": 106.0
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.07
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_326"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 106.0
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.79
+     },
+     "qualifying_outcomes": 28,
+     "scope": {
+      "scope_id": "scope_325"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.71
+     },
+     "spend_usd": 106.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "CHAGEE wants to know whether a larger product crop helps people place and collect an oolong tiramisu drink order. Design a test for the next pickup flight. Use the mature evidence to fund the approved rollout placements in Los Angeles and Orange County up to their applicable caps. Assess a separate test slot in Los Angeles using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 37
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_102 line \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, but the test that would check it costs $54 against the $37 available, so it cannot be funded yet."
+   }
+  ],
+  "rationale": "Fund ad_102 in Los Angeles with $68 and ad_101 in Orange County with $71, since both stay under the 8% paid pickup cancellation limit and cost $5.05 and $7.07 per order. Do not run the proposed copy test yet: each arm needs at least $27, so two arms cost $54 against the $37 left, and the $37 stays unallocated. Ad_101 in Los Angeles is cheapest at $3.79 per order, but its paid pickup cancellation rate is 10.71%, so it is excluded. The evidence does not answer whether a larger product crop helps, so that question needs its own test design."
+ }
+}

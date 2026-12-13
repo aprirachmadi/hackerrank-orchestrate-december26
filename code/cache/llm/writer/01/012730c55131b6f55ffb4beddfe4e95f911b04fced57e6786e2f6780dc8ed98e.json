@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_458",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_159",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_169"
+     }
+    }
+   ],
+   "as_of": "2026-12-19",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_458",
+     "finding": "Arm_01 (ad_50) spent $728.28 for 98 qualifying outcomes ($7.43 each); 43 of 602 = 7.14%, which meets the 8% limit. Arm_02 (ad_159) spent $728.28 for 161 qualifying outcomes ($4.52 each); 48 of 678 = 7.08%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_159 copy",
+      "ad_159 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible playset order and late gift delivery rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_159",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+     "source_id": "ad_159"
+    }
+   ],
+   "decision_deadline": "2026-12-22",
+   "draft_rationale_from_code": "Fund ad_159 in the Northeast with $125 (the best net value per dollar, late gift delivery rate 7.08%). The completed test ($7.43 versus $4.52 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_159 copy against ad_159 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 1819.72
+     },
+     "qualifying_outcomes": 98,
+     "scope": {
+      "scope_id": "scope_169"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 728.28
+    },
+    {
+     "ad_variant_id": "ad_159",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3457.72
+     },
+     "qualifying_outcomes": 161,
+     "scope": {
+      "scope_id": "scope_169"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.08
+     },
+     "spend_usd": 728.28
+    }
+   ],
+   "objective": "net_value",
+   "question": "Review the A/B report for net contribution from retained eligible playsets. Can the team apply the proposed creative edit in Northeast before the next flight? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the opening line of ad_159's copy, \"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order,\" to name the qualifying step directly, and keep the rest of the copy unchanged.",
+    "reason": "This makes the copy the only element changed, so any result can be attributed to the edit."
+   }
+  ],
+  "rationale": "Keep ad_159 funded in the Northeast with the full $125, but do not apply the proposed copy edit there yet. In the completed test, ad_159 returned $3457.72 in net value on $728.28 of spend, versus $1819.72 for ad_50, with late gift delivery at 7.08%, within the 8% limit. That gain came from changing the opening line of copy, and the proposed rewritten line has not been run, so its effect cannot be credited yet. Run the proposed test (current ad_159 copy versus ad_159 with one rewritten line, with audience, placement, offer, media and CTA held fixed) and switch only if cost per retained eligible playset order falls and late gift delivery stays at or below 8% after both arms settle."
+ }
+}

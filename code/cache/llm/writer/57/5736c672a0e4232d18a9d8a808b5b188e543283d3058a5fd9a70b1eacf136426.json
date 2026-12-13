@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_152",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_33",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1139"
+     }
+    }
+   ],
+   "as_of": "2026-05-17",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-19",
+   "draft_rationale_from_code": "Fund ad_33 in Mumbai with $150 ($3.29 per order, case return rate 6.06%). delivery_2043 ran in a Mumbai scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.29
+     },
+     "qualifying_outcomes": 100,
+     "scope": {
+      "scope_id": "scope_1139"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.06
+     },
+     "spend_usd": 328.55
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.11
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_1139"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.82
+     },
+     "spend_usd": 328.55
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for retained eligible case orders? Use delivery_2043 as the reference extract for this review. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_33 in Mumbai with $150. It delivered a cost per order of $3.29 across 100 qualifying orders, with a case return rate of 6.06% that meets the 10% limit, while ad_34 came in at $4.11 per order. The past campaign report is not a usable benchmark for this client, because delivery_2043 ran in a Mumbai scope that is not eligible for this buy, so it is context only. The full $150 is allocated, with nothing left unallocated."
+ }
+}

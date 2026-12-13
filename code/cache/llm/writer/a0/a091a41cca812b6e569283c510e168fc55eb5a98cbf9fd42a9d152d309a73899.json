@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_360",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_68",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_511"
+     }
+    }
+   ],
+   "as_of": "2026-12-20",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-23",
+   "draft_rationale_from_code": "Fund ad_68 in Greater London with $145 ($3.19 per order, stock-related cancellation rate 6%). ad_67 in West Midlands looks cheaper at $2.52 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_67 in Greater London is cheaper at $2.52 per order, but its stock-related cancellation rate is 9%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.52
+     },
+     "qualifying_outcomes": 312,
+     "scope": {
+      "scope_id": "scope_511"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.0
+     },
+     "spend_usd": 786.76
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.19
+     },
+     "qualifying_outcomes": 247,
+     "scope": {
+      "scope_id": "scope_511"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 786.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $145 when the client is optimizing for fulfilled featured multipack orders and caps the stock-related cancellation rate at 8%? Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_68 in Greater London with the full $145. It is the only option that stays within the 8% stock-related cancellation cap, running at 6%, and it delivers fulfilled featured multipack orders at $3.19 each across 247 qualifying orders. ad_67 in Greater London looks cheaper at $2.52 per order, but its 9% stock-related cancellation rate breaks the cap, so it cannot earn this budget."
+ }
+}

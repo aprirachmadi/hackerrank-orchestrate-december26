@@ -1,0 +1,93 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_75",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-01-15",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-19",
+   "draft_rationale_from_code": "Hold the full $130 for now: no eligible ad's served creative meets the signed creative requirement. ad_54 is held back because what played does not meet that note: The visible breakdown is by model (\"Claude Opus 4.6\", \"$598,400\", \"Highest spend\"), with no team, project, or key rows; only the subhead \"See spend…. ad_55 is held back because what played does not meet that note: The still shows only total spend, price per million tokens, output tokens, and a 'Cursor $1,090' provider chip, with no team, project, or key-level….",
+   "media": [
+    {
+     "ad_id": "ad_54",
+     "evidence": "The visible breakdown is by model (\"Claude Opus 4.6\", \"$598,400\", \"Highest spend\"), with no team, project, or key rows; only the subhead \"See spend by team, project or key where available\" mentions ownership.",
+     "requirement": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+     "scope_id": "scope_1102",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_55",
+     "evidence": "The still shows only total spend, price per million tokens, output tokens, and a 'Cursor $1,090' provider chip, with no team, project, or key-level ownership breakdown visible.",
+     "requirement": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action.",
+     "scope_id": "scope_1102",
+     "timestamp": "",
+     "verdict": "fail"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 12.58
+     },
+     "qualifying_outcomes": 40,
+     "scope": {
+      "scope_id": "scope_1102"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.74
+     },
+     "spend_usd": 503.2
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 12.58
+     },
+     "qualifying_outcomes": 40,
+     "scope": {
+      "scope_id": "scope_1102"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 16.98
+     },
+     "spend_usd": 503.2
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Northeast Ramp account has room for another demo push. Which paid unit would you put into the reserved placement once you reconcile the signed placement note with the actual art and button? Say what visual cue must survive a refresh. Credit one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 130
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Hold the full $130 for now, and fund no ad until the placement's artwork is fixed. Neither ad_54 nor ad_55 meets the signed requirement for a team, project or key-level ownership breakdown, since both show only a model or provider view. Both report a cost per outcome of $12.58 and pass the 20% no-show limit, so the numbers look attractive, but that does not fix the artwork mismatch. The reserved placement needs a refreshed visual showing team, project or key-level ownership and keeping the Learn More action, and it can be reconsidered once that re-cut is checked before the 2026-01-19 deadline."
+ }
+}

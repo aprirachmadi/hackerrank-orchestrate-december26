@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_99",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_67",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1111"
+     }
+    }
+   ],
+   "as_of": "2026-12-20",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-23",
+   "draft_rationale_from_code": "Fund ad_67 in Greater London with $145 ($5.58 per order, stock-related cancellation rate 4.44%). delivery_2004 ran in a Greater London scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.58
+     },
+     "qualifying_outcomes": 252,
+     "scope": {
+      "scope_id": "scope_1111"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.44
+     },
+     "spend_usd": 1406.72
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.18
+     },
+     "qualifying_outcomes": 196,
+     "scope": {
+      "scope_id": "scope_1111"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.38
+     },
+     "spend_usd": 1406.72
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled featured multipack orders? Use delivery_2004 as the reference extract for this review. Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_67 in Greater London with the full $145 budget. It delivered fulfilled featured multipack orders at $5.58 per order across 252 qualifying orders, with a stock-related cancellation rate of 4.44%, under the 8% limit. The older delivery_2004 report does not give a usable benchmark, because it ran in a Greater London scope that is not eligible for this buy, so it is context only. Ad_68 cost $7.18 per order with a 6.38% cancellation rate, so it is not funded."
+ }
+}

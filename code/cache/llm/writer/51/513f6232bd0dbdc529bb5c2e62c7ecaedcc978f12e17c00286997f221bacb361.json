@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_512",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_11",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_980"
+     }
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_981"
+     }
+    }
+   ],
+   "as_of": "2026-12-17",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-20",
+   "draft_rationale_from_code": "Fund ad_11 in Twin Cities with $62 (238 confirmed units so far, late gift fulfillment rate 3.7%) and ad_11 in Chicago with $35 (112 confirmed units so far, late gift fulfillment rate 3.45%). The other $28 stays unallocated because ad_11 is capped at $62 by its current ad limit and Chicago is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 154
+     },
+     "qualifying_outcomes": 154,
+     "scope": {
+      "scope_id": "scope_980"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.41
+     },
+     "spend_usd": 1310.68
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 238
+     },
+     "qualifying_outcomes": 238,
+     "scope": {
+      "scope_id": "scope_980"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.7
+     },
+     "spend_usd": 1310.68
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 112
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_981"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.45
+     },
+     "spend_usd": 1392.58
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "The latest performance deck credits one creative for net fulfilled featured Apple units. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 28
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_11 in Twin Cities with $62 and in Chicago with $35, using $97 of the $125 budget. It has the stronger count of net fulfilled featured Apple units, with 238 confirmed in Twin Cities and 112 in Chicago, against 154 for ad_09 in Twin Cities, and both places meet the late gift fulfillment limit of 6% at 3.7% and 3.45%. The remaining $28 stays unallocated because ad_11 is capped at $62 in Twin Cities by its current ad limit, Chicago is capped at $35, and no other eligible option can take the rest. No test is proposed, and the decision is due by 2026-12-20."
+ }
+}

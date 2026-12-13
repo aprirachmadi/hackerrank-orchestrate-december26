@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your dresser model before you request IKEA’s free wall-anchoring kit.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "md5": "0589f1918780f416a15addd948fbd7af"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The still shows a white dresser tilted forward on the left with its top three drawers pulled open and filled with items, as the note requires.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_44",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_50",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1380"
+     }
+    }
+   ],
+   "as_of": "2026-12-16",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-19",
+   "draft_rationale_from_code": "Fund ad_50 in the Northeast with $125 (the best net value per dollar, late gift delivery rate 4.29%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3624.9
+     },
+     "qualifying_outcomes": 200,
+     "scope": {
+      "scope_id": "scope_1380"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.29
+     },
+     "spend_usd": 775.1
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3224.9
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_1380"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.84
+     },
+     "spend_usd": 775.1
+    }
+   ],
+   "objective": "net_value",
+   "question": "We can run one more $125 block for Barnes & Noble. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_50 and $25 for ad_51. These amounts already reflect returns and offer credits. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_50 in the Northeast with the full $125 block for Barnes & Noble. Under the signed contribution terms effective 2026-12-15, ad_50 earns $22 per qualifying unit across 200 qualifying outcomes, while ad_51 earns $25 across only 160, so ad_50 produces the larger retained contribution. The trap avoided is choosing ad_51 for its higher per-unit amount, since its smaller number of qualifying outcomes makes its total lower. Ad_50 also meets the late gift delivery limit at 4.29% against the 8% ceiling. No test is proposed because this evidence settles the choice."
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_270",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_102",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_812"
+     }
+    }
+   ],
+   "as_of": "2026-07-25",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-27",
+   "draft_rationale_from_code": "Fund ad_102 in Los Angeles with $135 ($8.92 per order, paid pickup cancellation rate 5.08%). It beats ad_101 in Los Angeles, which also meets the limit but costs $7.04 per order.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.92
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_812"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.08
+     },
+     "spend_usd": 936.88
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 19.12
+     },
+     "qualifying_outcomes": 49,
+     "scope": {
+      "scope_id": "scope_812"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.5
+     },
+     "spend_usd": 936.88
+    },
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 22.31
+     },
+     "qualifying_outcomes": 42,
+     "scope": {
+      "scope_id": "scope_813"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.17
+     },
+     "spend_usd": 936.88
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.04
+     },
+     "qualifying_outcomes": 133,
+     "scope": {
+      "scope_id": "scope_813"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.58
+     },
+     "spend_usd": 936.88
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled paid featured-drink orders? Explain which breakdown matters. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_102 in Los Angeles with the full $135. It drove 105 fulfilled paid featured tiramisu drink orders at $8.92 each, and its paid pickup cancellation rate of 5.08% stays under the 8% limit. The key trap is the combined view: ad_102 looks weaker than ad_101 across both regions because of its $22.31 result in the other region, so each region must be judged on its own. In Los Angeles, ad_101 costs $19.12 per order from only 49 orders, so ad_102 is the more efficient choice. Ad_101 is cheaper in the other region at $7.04, but that result does not change this allocation."
+ }
+}

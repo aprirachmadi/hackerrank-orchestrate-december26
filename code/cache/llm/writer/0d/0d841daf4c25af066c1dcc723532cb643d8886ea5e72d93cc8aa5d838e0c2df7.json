@@ -1,0 +1,222 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_29",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_132",
+     "allocation_usd": 96,
+     "scope": {
+      "scope_id": "scope_55"
+     }
+    }
+   ],
+   "as_of": "2026-09-08",
+   "budget_usd": "145.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-10",
+   "draft_rationale_from_code": "Fund ad_132 in Texas with $96 ($4 per published campaign, sandbox publish verification rate 93.75%). The other $49 stays unallocated because Texas is capped at $96, and no other eligible option can take the rest. ad_133 in Mexico City looks cheaper at $2.04 per published campaign, but that scope isn’t eligible, so only the eligible breakdown counts. ad_133 in Texas is cheaper at $3 per published campaign, but its sandbox publish verification rate is 80.95%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_133",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_55"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": false,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 80.95
+     },
+     "spend_usd": 51.0
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_55"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": true,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 93.75
+     },
+     "spend_usd": 60.0
+    },
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.2
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_55"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": null,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_134",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.43
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_55"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": false,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 87.5
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_134",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.0
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_47"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": false,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 80.0
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.4
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_47"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": true,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 93.75
+     },
+     "spend_usd": 51.0
+    },
+    {
+     "ad_variant_id": "ad_133",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.09
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_47"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": null,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 56.0
+    },
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.62
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_47"
+     },
+     "secondary": {
+      "limit": 90.0,
+      "meets_limit": false,
+      "name": "sandbox_publish_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 88.89
+     },
+     "spend_usd": 61.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "LinkedIn's account team wants to use an overseas signup report to justify the Texas sandbox buy. Identify the highest verified-publish count in the archive and explain why that scope cannot get this money. Show which Texas delivery both earns and can take the next reservation. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "90",
+   "secondary_metric": "sandbox_publish_verification_rate",
+   "secondary_operator": ">=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 49
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_132 in Texas with $96 and leave the remaining $49 unallocated, because Texas is capped at $96 and no other eligible option can take the rest. It meets the 90% sandbox publish verification limit at 93.75% and costs $4.00 per outcome across 15 qualifying outcomes. The account team's overseas signup report doesn't change this: the highest count in the archive is 17 outcomes for ad_133 in Texas, but it runs at 80.95% verification, below the limit, so it cannot receive funds. The decision deadline is 2026-09-10."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Schedule a test post\nOpen on the calendar\nCTA: Schedule a test post",
+  "media": [],
+  "requirement": "scheduled-post preview wording with checklist"
+ },
+ "result": {
+  "evidence": "The text-only copy has scheduled-post wording (\"Schedule a test post\", \"Open on the calendar\") but no checklist element, and there is no media to confirm it.",
+  "timestamp": "n/a",
+  "verdict": "unclear"
+ }
+}

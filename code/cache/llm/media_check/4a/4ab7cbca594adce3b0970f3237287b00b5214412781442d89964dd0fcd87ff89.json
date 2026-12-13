@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "md5": "3adb9b8e8bdf318724add19d2659b728"
+   }
+  ],
+  "requirement": "The participating shops can safely show the Da Hong Pao with Cap only. Use a single served cocoa-topped cup. An ingredient inset is fine. Two served drinks or any matcha hero are outside the placement."
+ },
+ "result": {
+  "evidence": "The image shows two served drinks, both matcha: a green matcha latte on the left and a green cocoa-capped cup on the right, labeled \"tea'ramisu Matcha Latte with Cap\". The note allows only a single cocoa-topped Da Hong Pao cup.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

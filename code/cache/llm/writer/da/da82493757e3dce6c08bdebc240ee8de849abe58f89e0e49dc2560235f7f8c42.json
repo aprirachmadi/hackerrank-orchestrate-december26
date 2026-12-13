@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_24",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_107",
+     "allocation_usd": 84,
+     "scope": {
+      "scope_id": "scope_38"
+     }
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "allocation_usd": 93,
+     "scope": {
+      "scope_id": "scope_66"
+     }
+    }
+   ],
+   "as_of": "2026-10-08",
+   "budget_usd": "177.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-11",
+   "draft_rationale_from_code": "Fund ad_107 in US Eastern with $84 ($3 per checkout, test checkout misrouting rate 0%) and ad_108 in US Pacific with $93 ($4.82 per checkout, test checkout misrouting rate 3.57%). ad_112 in Dublin looks cheaper at $2.07 per checkout, but that scope isn’t eligible, so only the eligible breakdown counts. ad_111 in US Pacific is cheaper at $2.60 per checkout, but its test checkout misrouting rate is 20%, outside the limit. ad_112 in US Eastern can’t be funded yet because its test checkout misrouting rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_108",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.21
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_38"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": false,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.39
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_38"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": true,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 51.0
+    },
+    {
+     "ad_variant_id": "ad_112",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.31
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_38"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": null,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_111",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.64
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_38"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": false,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_111",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.6
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_66"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": false,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.82
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_66"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": true,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.57
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.07
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_66"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": null,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 71.0
+    },
+    {
+     "ad_variant_id": "ad_112",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.73
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_66"
+     },
+     "secondary": {
+      "limit": 4.0,
+      "meets_limit": false,
+      "name": "test_checkout_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 74.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Stripe handoff shows zero misroutes for one cohort and a blank for another. Decide where to buy the next US Eastern and US Pacific traffic for completed test-mode checkouts. Identify a concrete example of each reporting state and explain how the two states affect today's approval. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "secondary_limit_pct": "4",
+   "secondary_metric": "test_checkout_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_107 in US Eastern with $84 and ad_108 in US Pacific with $93, spending the full $177. ad_107 delivers completed test-mode checkouts at $3.00 with a confirmed 0.0% misrouting rate, and ad_108 delivers them at $4.82 with 3.57%, both within the 4% limit. A confirmed zero counts as a pass, but ad_107 in US Pacific is still pending, so it can't be approved until its misrouting rate is confirmed. The cheaper ad_111 in US Pacific at $2.60 fails at 20%, and ad_108 in US Eastern fails at 17.39%. Proposed test: confirm the pending ad_107 US Pacific and ad_112 US Eastern rates by 2026-10-11, and shift money only if they come in at or under 4%."
+ }
+}

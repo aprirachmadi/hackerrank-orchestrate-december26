@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/meesho/first-order-offer-953573607005202.jpg",
+    "md5": "f7c65ea7d0b1d4a3b6aa1c1e6af4d171"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "s-10022669"
+  ],
+  "summary": "A product image of a red-and-cream traditional children's outfit (embroidered red blouse, cream skirt with gold hem border, and matching gold-bordered dupatta) shown against a white background. The image contains only the product code 's-10022669'; the offer copy (up to 35% off first order, free delivery, cash on delivery, easy returns) and the 'Shop Now' CTA are supplied separately as ad copy and are not visible within the image.",
+  "visual_details": [
+   "Product photo of a girl's two-piece traditional outfit on a plain white background, arranged as a flat-lay with no person or model visible",
+   "Red short-sleeved blouse with a scoop neckline and a gold embroidered floral appliqué with beaded detail at the chest",
+   "Cream/off-white flared skirt with a wide gold-toned border at the hem and a thin red stripe above it",
+   "Red tassels with gold cord tie at the skirt's waistband",
+   "Cream dupatta/chunni with a gold border, folded and placed at the top left of the image",
+   "Small watermark-style product code 's-10022669' in the bottom-left corner",
+   "No Meesho logo, price, discount text, or UI elements are visible in the image itself"
+  ]
+ }
+}

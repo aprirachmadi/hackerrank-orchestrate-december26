@@ -1,0 +1,93 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_625",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-04-24",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-28",
+   "draft_rationale_from_code": "Hold the full $155 for now: no eligible ad's served creative meets the signed creative requirement. ad_75 is held back because what played does not meet that note: The artwork shows only \"RENAULT KANGOO VAN\" and a \"KANGOO VAN\" grille badge; no E-Tech Electric trim text or badge is visible, and the E-Tech mention…. ad_76 is held back because what played does not meet that note: The only trim wording on screen is the burned-in caption 'RENAULT KANGOO E-TECH ELECTRIC'; no E-Tech Electric badge or trim marking on the van itself….",
+   "media": [
+    {
+     "ad_id": "ad_75",
+     "evidence": "The artwork shows only \"RENAULT KANGOO VAN\" and a \"KANGOO VAN\" grille badge; no E-Tech Electric trim text or badge is visible, and the E-Tech mention appears only in the ad copy.",
+     "requirement": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+     "scope_id": "scope_1375",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_76",
+     "evidence": "The only trim wording on screen is the burned-in caption 'RENAULT KANGOO E-TECH ELECTRIC'; no E-Tech Electric badge or trim marking on the van itself is legible, and the note says a caption alone does not establish trim.",
+     "requirement": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+     "scope_id": "scope_1375",
+     "timestamp": "",
+     "verdict": "fail"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.27
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_1375"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.0
+     },
+     "spend_usd": 376.3
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.27
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_1375"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 376.3
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "We need to book the Renault dealer-calendar placement in Greater London today. Compare the copy and artwork of both apparently eligible units to the signed conditions. Which one can be reserved, and what exact cue belongs in future dealer-calendar artwork? Count one attended test drive in the featured electric trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 155
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Hold the full $155 today: neither ad can be reserved for the Greater London dealer-calendar placement. Both ad_75 and ad_76 show a $6.27 cost per outcome and stay under the 18% dealer no-show limit, but both fail the signed requirement that the exact E-Tech Electric trim appear on the van in the artwork itself. ad_75 shows only \"RENAULT KANGOO VAN,\" and ad_76 has the trim only in a burned-in caption, which the terms say does not establish trim. Future dealer-calendar artwork needs a legible E-Tech Electric badge or trim marking on the van, and it must keep the participating-dealer invitation. A corrected unit would need to be submitted before the 2026-04-28 deadline."
+ }
+}

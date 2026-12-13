@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_398",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_135",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_900"
+     }
+    }
+   ],
+   "as_of": "2026-10-07",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-10",
+   "draft_rationale_from_code": "Fund ad_135 in the Northeast with $125 ($4.06 per review, first exercise test failure rate 9.72%). It beats ad_136 in the West Coast, which also meets the limit but costs $5.59 per review.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.06
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_900"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.72
+     },
+     "spend_usd": 446.95
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.59
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_901"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.34
+     },
+     "spend_usd": 446.95
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_135 in the Northeast with the full $125 before the 2026-10-10 deadline. It delivers the lowest cost per first submitted review of passing agent changes at $4.06, based on 110 qualifying reviews from $446.95 of spend. The trap is ad_136 in the West Coast, which also stays within the limit but costs $5.59 per review. ad_135 keeps the first exercise test failure rate at 9.72%, under the 12% limit, so the $125 can go to ad_135 without breaking the quality cap."
+ }
+}

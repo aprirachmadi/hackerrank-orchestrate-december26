@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_486",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_165",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_183"
+     }
+    }
+   ],
+   "as_of": "2026-09-18",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_486",
+     "finding": "Arm_01 (ad_63) spent $614.18 for 91 qualifying outcomes ($6.75 each); 15 of 410 = 3.66%, which meets the 5% limit. Arm_02 (ad_165) spent $614.18 for 189 qualifying outcomes ($3.25 each); 24 of 552 = 4.35%, which meets the 5% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy",
+      "CTA “Install Now” versus “Learn More”"
+     ]
+    },
+    {
+     "arms": [
+      "ad_63 as it ran",
+      "ad_63 with only the opening line of copy changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the opening line of copy only if it lowers cost per eligible attributed first app open with install eligibility rejection rate at or below 5% after both arms settle.",
+     "held_fixed": [
+      "CTA “Install Now”",
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-20",
+   "draft_rationale_from_code": "Fund ad_165 in designated area A with $140 ($3.25 per app open, install eligibility rejection rate 4.35%). The completed test ($6.75 versus $3.25 per app open) changed the opening line of copy and also the CTA (“Install Now” versus “Learn More”), so the result can’t be credited to one edit. It can be repeated only in eligible markets (designated area A); designated area B is not eligible. Next, test the opening line of copy on its own: ad_63 as it ran against ad_63 with only the opening line of copy changed.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.75
+     },
+     "qualifying_outcomes": 91,
+     "scope": {
+      "scope_id": "scope_183"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.66
+     },
+     "spend_usd": 614.18
+    },
+    {
+     "ad_variant_id": "ad_165",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.25
+     },
+     "qualifying_outcomes": 189,
+     "scope": {
+      "scope_id": "scope_183"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.35
+     },
+     "spend_usd": 614.18
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in eligible attributed first app opens. What can we claim and where could we repeat it? Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_165 in designated area A with $140. It delivered $3.25 per eligible attributed first app open against $6.75 for ad_63, with an install eligibility rejection rate of 4.35%, under the 5% limit. We can't credit the gain to one creative edit, because the completed test changed both the opening line of copy and the call to action (\"Install Now\" versus \"Learn More\"). Repeat it only in designated area A, since designated area B is not eligible. Next, run ad_63 as it ran against ad_63 with only the opening line changed, at equal spend per arm, and credit the opening line only if its cost per eligible attributed first app open is lower and the install eligibility rejection rate stays at or below 5% after both arms settle."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Use the assigned Stripe Payment Link to complete a test-mode checkout.\nCTA: Sign Up",
+  "media": [
+   {
+    "file": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "frames": [
+     21.05,
+     21.55,
+     22.05,
+     22.55,
+     23.05,
+     23.55,
+     24.05,
+     24.55,
+     25.05,
+     25.55
+    ],
+    "md5": "810d62b5cbafbafc0673a50a99bb759f",
+    "window": [
+     21000,
+     25800
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "All played frames (00:21.1–00:25.6) show only Stripe checkout screens with black captions such as \"CAN PAY\" and \"METHODS.\"; no purple Payment Links title card is visible, and the note says a checkout capture cannot fill this slot.",
+  "timestamp": "00:21.0–00:25.8",
+  "verdict": "fail"
+ }
+}

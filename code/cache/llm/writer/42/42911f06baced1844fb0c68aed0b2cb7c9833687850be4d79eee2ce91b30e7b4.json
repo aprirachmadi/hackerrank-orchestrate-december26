@@ -1,0 +1,87 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_34",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-06-15",
+   "budget_usd": "0",
+   "comparisons": [
+    {
+     "arms": [
+      "current opening",
+      "00:04–00:07.8 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first fulfilled attributed app order and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_13",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:04–00:07.8 moment.",
+     "reason": "That segment drew 29 CTA clicks from 549 playbacks (5.28 per 100) versus 0.71 in the current opening.",
+     "reference": "00:04–00:07.8",
+     "source_id": "video-segment_473"
+    }
+   ],
+   "decision_deadline": "2026-06-17",
+   "draft_rationale_from_code": "Hold the full $0 for now: no eligible option clears the seven-day uninstall rate limit (at or below 10%) with settled results and room to spend. Next, test the opening scene on its own: current opening against 00:04–00:07.8 moment shown first.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.0
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_125"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 54.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Seattle has already assigned the Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle. Judge the edit on fulfilled first paid orders from new customers who installed after clicking the ad.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video of ad_13 with the 00:04–00:07.8 moment.",
+    "reason": "That segment drew 29 CTA clicks from 549 playbacks (5.28 per 100) versus 0.71 in the current opening."
+   }
+  ],
+  "rationale": "Hold the $0 budget for now, since no option clears the seven-day uninstall limit of at or below 10% with settled results and room to spend. The only ad with results, ad_13, shows a cost per order of $6.00 from 9 qualifying orders and a 7.14% uninstall rate, which is too thin to justify new money. For Seattle, the 00:04–00:07.8 moment drew 5.28 CTA clicks per 100 playbacks versus 0.71 for the current opening, so test that moment as the new opening. Change only the opening scene, keeping audience, copy, CTA, offer and placement fixed. Judge it by cost per first fulfilled attributed app order from new customers who installed after clicking, and switch only if uninstalls stay at or below 10% after both arms settle, with a decision by 2026-06-17."
+ }
+}

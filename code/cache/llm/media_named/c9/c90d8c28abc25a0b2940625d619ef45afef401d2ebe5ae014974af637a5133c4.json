@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "md5": "76d5ed9ab8aed5b1c5f387c9f632fd4f"
+   }
+  ],
+  "requirement": "cost and capacity sizing guide message"
+ },
+ "result": {
+  "evidence": "The ad copy promotes a guide on cost and capacity considerations for sizing an AI deployment, matching the required cost and capacity sizing guide message, and the file name reflects AI factory ROI.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

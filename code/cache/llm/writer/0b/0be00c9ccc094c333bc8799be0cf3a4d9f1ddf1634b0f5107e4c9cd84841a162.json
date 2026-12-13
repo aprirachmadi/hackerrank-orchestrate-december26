@@ -1,0 +1,143 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_304",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_124",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1227"
+     }
+    }
+   ],
+   "as_of": "2026-06-19",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-22",
+   "draft_rationale_from_code": "Fund ad_124 in New York with $155 (the best net value per dollar, coastal collection return rate 4.84%). The ad_124 creative that played meets the signed creative note: The video shows the Bose QuietComfort Headphones in the light blue Coastal limited-edition colorway with the COASTAL LIMITED-EDITION COLLECTION title… at 00:00.1. ad_123 is held back because what played does not meet that note: The approved package is QuietComfort Coastal Collection headphones, but the served ad shows and names Bose Sport Open Earbuds in the Coastal…. The placement approval requires the QuietComfort Coastal Collection headphones creative; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_123",
+     "evidence": "The approved package is QuietComfort Coastal Collection headphones, but the served ad shows and names Bose Sport Open Earbuds in the Coastal Collection, a different product line.",
+     "requirement": "QuietComfort Coastal Collection headphones creative",
+     "scope_id": "scope_1227",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_124",
+     "evidence": "The video shows the Bose QuietComfort Headphones in the light blue Coastal limited-edition colorway with the COASTAL LIMITED-EDITION COLLECTION title card, matching the file name, ad copy, and named package.",
+     "requirement": "QuietComfort Coastal Collection headphones creative",
+     "scope_id": "scope_1227",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_124",
+     "on_screen_text": [
+      "00:00.1 BOSE (logo, top right)",
+      "00:00.1 COASTAL",
+      "00:00.1 LIMITED-EDITION COLLECTION",
+      "00:01.1 BOSE (logo, top right)",
+      "00:01.1 COASTAL",
+      "00:01.1 LIMITED-EDITION COLLECTION",
+      "00:02.2 BOSE (logo, top right)",
+      "00:03.3 BOSE (logo, top right)",
+      "00:03.3 Soak up epic sound",
+      "00:04.4 BOSE (logo, top right)",
+      "00:04.4 Soak up epic sound",
+      "00:05.5 BOSE (logo, top right, partly obscured)",
+      "00:06.6 BOSE (logo, top right, partly obscured)",
+      "00:06.6 QuietComfort Headphones (2nd Gen)",
+      "00:07.2 BOSE (logo, top right, partly obscured)",
+      "00:07.2 QuietComfort Headphones (2nd Gen)",
+      "00:08.3 BOSE (logo, top right)",
+      "00:09.4 BOSE (logo, top right)",
+      "00:10.4 BOSE (centred wordmark over a horizontal line)",
+      "00:11.6 BOSE (centred wordmark over a horizontal line)",
+      "00:12.6 BOSE (centred wordmark over a horizontal line)"
+     ],
+     "summary": "A short vertical (portrait) social video for Bose's limited-edition Coastal collection of QuietComfort Headphones (2nd Gen). It opens with a product hero shot of the pale blue headphones and matching Coastal earbuds with the COASTAL / LIMITED-EDITION COLLECTION title. It then moves to a fashion-style sequence of a young woman in a denim jacket with the taglines 'Soak up epic sound' and 'QuietComfort Headphones (2nd Gen)', followed by a product shot of the headphones on a folded denim jacket, and closes on a wind-blown profile shot with the BOSE wordmark. The palette is blue, denim and white throughout. The supplied ad copy includes the CTA 'Check availability', but that CTA does not appear on any of the frames provided, so I have not transcribed it as on-screen text.",
+     "visual_details": [
+      "00:00.1 Dark-to-mid blue gradient background. Stacked Coastal-edition products: a white-and-orange open-lid earbud case with earbuds, a navy earbud case, and a white earbud with an orange tip, plus a pale blue over-ear headphone with a white headband in the foreground. Reflection on a blue surface below.",
+      "00:01.1 Same product arrangement and background, camera slightly closer; the earbud case lid is more open.",
+      "00:02.2 Young woman with long light-brown hair, looking at the camera, wearing a light blue over-ear headset and a mid-wash denim jacket with the collar turned up. Her hands hold the jacket collar. Plain blue backdrop, medium close-up.",
+      "00:03.3 Same woman and jacket, slightly closer framing, hands at collar. White text in the lower left.",
+      "00:04.4 Woman in a denim jacket with arms raised overhead, head tilted, wearing light blue headphones. Mid-shot, blue backdrop, white text in the lower left.",
+      "00:05.5 Woman in profile-to-camera three-quarter view, denim collar up, pale blue headphone ear cup visible, hand at collar. Blue gradient backdrop.",
+      "00:06.6 Same woman, close three-quarter framing, headphones in pale blue with white headband, hand at collar. White text in the lower left.",
+      "00:07.2 Same woman, slightly tighter framing, hair blowing across the face. White text in the lower left.",
+      "00:08.3 Pale blue headphones with white headband hang over a folded mid-wash denim jacket on a grey-lavender surface. Studio product shot, soft lighting, a small red LED dot on the ear cup.",
+      "00:09.4 Same product shot, camera slightly closer and framing shifted.",
+      "00:10.4 Woman in profile, facing left, hair blown back by wind, wearing pale blue headphones. Denim jacket collar in the lower frame. Blue sky backdrop. Horizontal white line runs across the frame behind the wordmark.",
+      "00:11.6 Same wind-blown profile shot, slightly different crop.",
+      "00:12.6 Same wind-blown profile shot, framing shifted slightly lower."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3132.78
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_1227"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 395.22
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3132.78
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_1227"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.84
+     },
+     "spend_usd": 395.22
+    }
+   ],
+   "objective": "net_value",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_124 in New York with the full $155. It matches ad_123 on net value ($3132.78 from 84 qualifying outcomes) and has a lower coastal collection return rate, 4.84% against the 8% limit. Keep the opening frame visible as shipped: the pale blue QuietComfort Headphones (2nd Gen) in the Coastal limited-edition colorway under the COASTAL LIMITED-EDITION COLLECTION title, which passes placement approval. ad_123 is held back because it shows and names Bose Sport Open Earbuds instead. The data does not test whether leading with SKU availability helps, so there is no evidence to change the opening."
+ }
+}

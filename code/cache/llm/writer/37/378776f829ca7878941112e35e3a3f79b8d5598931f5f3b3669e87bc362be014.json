@@ -1,0 +1,93 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_162",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-04-24",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-28",
+   "draft_rationale_from_code": "Hold the full $155 for now: no eligible ad's served creative meets the signed creative requirement. ad_75 is held back because what played does not meet that note: The only on-screen text is \"RENAULT KANGOO VAN\" and the \"KANGOO VAN\" bumper badge; no caption asks how the electric trim fits a route. ad_76 is held back because what played does not meet that note: The only burned-in text reads 'RENAULT KANGOO E-TECH ELECTRIC'; no caption asking how the electric trim fits a route appears.",
+   "media": [
+    {
+     "ad_id": "ad_75",
+     "evidence": "The only on-screen text is \"RENAULT KANGOO VAN\" and the \"KANGOO VAN\" bumper badge; no caption asks how the electric trim fits a route.",
+     "requirement": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.",
+     "scope_id": "scope_1146",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_76",
+     "evidence": "The only burned-in text reads 'RENAULT KANGOO E-TECH ELECTRIC'; no caption asking how the electric trim fits a route appears.",
+     "requirement": "The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.",
+     "scope_id": "scope_1146",
+     "timestamp": "",
+     "verdict": "fail"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.33
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_1146"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.0
+     },
+     "spend_usd": 455.64
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.33
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_1146"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 455.64
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Renault client is opening a Greater London consideration slot. Use its signed creative and destination conditions to decide which existing unit to reserve. Say what the caption and button need to retain. Credit an eligible business once it attends a Kangoo E-Tech drive in the featured trim.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 155
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Hold the full $155 and reserve no existing unit for the Greater London consideration slot. ad_75 and ad_76 both look efficient, with a cost per outcome of $6.33 and dealer no-show rates of 14.0% and 14.29%, both under the 18% limit, but neither has a caption asking how the exact electric trim fits a route, so neither meets the signed creative requirement. Reserving on those numbers would ignore that gap. Before the 2026-04-28 deadline, the client could supply a Learn More caption asking how the exact electric trim fits a route, then have the unit re-reviewed."
+ }
+}

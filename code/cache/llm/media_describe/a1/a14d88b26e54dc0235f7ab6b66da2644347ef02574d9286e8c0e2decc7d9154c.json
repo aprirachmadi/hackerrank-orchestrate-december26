@@ -1,0 +1,51 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55
+    ],
+    "md5": "73dbf416854a4fa736226eb32eec514c",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Red Bull gives you wiiings.",
+   "Red Bull (on can, 00:05.0 and 00:05.5)",
+   "ZERO CALORIES (on Zero can, 00:05.0 and 00:05.5)",
+   "THE PINK EDITION SUGARFREE (on Pink Edition can, 00:05.0 and 00:05.5)",
+   "Forest Fruits (on Pink Edition can, 00:05.0 and 00:05.5)",
+   "ENERGY DRINK (partially visible on Pink Edition can, 00:05.0 and 00:05.5)",
+   "Red Bull (partial logo on can at 00:02.0, 00:03.0, 00:03.5)"
+  ],
+  "summary": "This is a short, animated holiday-themed Red Bull ad in a whimsical hand-drawn style. Dancing people with antler headbands and angel wings, plus reindeer in festive accessories, celebrate with Red Bull cans under string lights. It ends on a static product shot of the Zero and Pink Edition Sugarfree cans on a sleigh with the tagline 'Red Bull gives you wiiings.' The supplied ad copy and CTA ('Learn more') do not appear in the frames provided.",
+  "visual_details": [
+   "00:00.1: Hand-drawn, watercolour-style cartoon on a white background with floating music notes and a string of multicoloured fairy lights across the top. A woman in antler headband, red jacket and angel wings dances on a reindeer wearing a Santa hat and sunglasses. A man in a yellow sweater and jeans, with angel wings, holds a silver Red Bull can.",
+   "00:00.6: Same scene from a different angle. The man holds the can aloft, and the reindeer are mid-dance.",
+   "00:01.6: The woman raises one arm and holds a can. The man holds a can at chest height. A reindeer in a red harness with a bell dances in the foreground.",
+   "00:02.0: Close-up of a large Red Bull can held by a reindeer in the foreground. The woman and man raise cans above their heads.",
+   "00:03.0: Rear view of a reindeer wearing a pink-and-white striped scarf, holding a Red Bull can in one hand.",
+   "00:03.5: Rear close-up of the same reindeer, holding a can with the Red Bull logo visible.",
+   "00:04.0: Rear view of the reindeer with a gold jingle bell/ornament at left and a partial letter 'R' visible.",
+   "00:05.0 to 00:05.5: Static end card. A silver Red Bull Zero can and a pink Red Bull Pink Edition Sugarfree can sit on a pink sleigh with a green ribbon bow and gold trim, against a white background, with motion lines behind the sleigh. The tagline is set in black type below.",
+   "Palette: soft pastels with red, pink, blue and gold accents."
+  ]
+ }
+}

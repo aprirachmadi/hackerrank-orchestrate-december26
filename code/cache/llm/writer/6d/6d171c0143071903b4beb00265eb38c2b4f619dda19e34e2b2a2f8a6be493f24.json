@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_288",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_28",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1220"
+     }
+    }
+   ],
+   "as_of": "2026-03-15",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-19",
+   "draft_rationale_from_code": "Fund ad_28 in Dallas–Fort Worth with $145 ($5.40 per four-line switch, number transfer failure rate 6.67%). delivery_2155 ran in a Dallas–Fort Worth scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.4
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_1220"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 566.5
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.66
+     },
+     "qualifying_outcomes": 85,
+     "scope": {
+      "scope_id": "scope_1220"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 566.5
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_2155 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_28 in Dallas–Fort Worth with the full $145 budget. It delivered a cost per outcome of $5.40 across 105 qualifying households, with a number transfer failure rate of 6.67%, within the 10% limit. The stronger-looking past campaign, delivery_2155, ran in a Dallas–Fort Worth scope that is not eligible for this buy, so it is not a usable benchmark for this client and was treated as context only. ad_29 is not funded because its cost per outcome of $6.66 is higher."
+ }
+}

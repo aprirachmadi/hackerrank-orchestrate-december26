@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_351",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_38",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_865"
+     }
+    }
+   ],
+   "as_of": "2026-11-07",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-11",
+   "draft_rationale_from_code": "Fund ad_38 in California with $155 ($3.91 per trade-in estimate, invalid estimate rate 6.06%). It beats ad_37 in California, which also meets the limit but costs $12.39 per trade-in estimate.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_37",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 12.39
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_865"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.3
+     },
+     "spend_usd": 743.3
+    },
+    {
+     "ad_variant_id": "ad_38",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.91
+     },
+     "qualifying_outcomes": 190,
+     "scope": {
+      "scope_id": "scope_865"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.06
+     },
+     "spend_usd": 743.3
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for first completed eligible trade-in estimates? Explain which breakdown matters. Count the first completed trade-in estimate for a supported device and condition.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_38 in California with the full $155 before the 2026-11-11 deadline. It delivered the lowest cost per trade-in estimate at $3.91 across 190 qualifying first completed eligible estimates, while ad_37 cost $12.39 across 60 on the same $743.3 spend. The trap avoided is choosing on the limit check alone: ad_37 also passes, but ad_38's invalid estimate rate of 6.06% sits under the 8% limit, so the cost per estimate settles it, and California is the breakdown that matters because that is where both ads were compared."
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_12",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_53",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_101"
+     }
+    },
+    {
+     "ad_variant_id": "ad_53",
+     "allocation_usd": 50,
+     "scope": {
+      "scope_id": "scope_46"
+     }
+    }
+   ],
+   "as_of": "2026-12-16",
+   "budget_usd": "125.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-18",
+   "draft_rationale_from_code": "Fund ad_53 in the Midwest with $75 (the best net value per dollar, playset return rate 6.25%) and ad_53 in the Northeast with $50 (the best net value per dollar, playset return rate 5.88%). ad_52 in the Northeast can’t be funded yet because its playset return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 436.0
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_46"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": false,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.39
+     },
+     "spend_usd": 58.0
+    },
+    {
+     "ad_variant_id": "ad_53",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 343.0
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_46"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": true,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_52",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 232.0
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_46"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": null,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 80.0
+    },
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 150.0
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_46"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": true,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.11
+     },
+     "spend_usd": 58.0
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 392.0
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_101"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": false,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.18
+     },
+     "spend_usd": 76.0
+    },
+    {
+     "ad_variant_id": "ad_53",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 329.0
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_101"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": true,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 61.0
+    },
+    {
+     "ad_variant_id": "ad_52",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 266.0
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_101"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": null,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 132.0
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_101"
+     },
+     "secondary": {
+      "limit": 13.0,
+      "meets_limit": true,
+      "name": "playset_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.11
+     },
+     "spend_usd": 76.0
+    }
+   ],
+   "objective": "net_value",
+   "question": "Barnes & Noble has $125 to commit before the playset shipping cutoff. Use the stated retained-order value to show net contribution per dollar of observed ad spend for each bookable winner. Give the buyer the order in which to reserve the eligible Northeast and Midwest inventory. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "13",
+   "secondary_metric": "playset_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_53 with $75 in the Midwest and $50 in the Northeast, using the full $125 before the 2026-12-18 deadline. Reserve the Midwest first: it returned $329 in net value on $61 of ad spend (playset return rate 6.25%), compared with $343 on $73 in the Northeast (playset return rate 5.88%), so it delivers more net value per dollar. The trap avoided is ad_51, which shows the highest raw net value ($436 in the Northeast, $392 in the Midwest) but fails the 13% playset return limit at 17.39% and 18.18%. ad_52 stays unfunded because its playset return rate is still pending at the cutoff. No test is proposed, since the existing results settle the choice."
+ }
+}

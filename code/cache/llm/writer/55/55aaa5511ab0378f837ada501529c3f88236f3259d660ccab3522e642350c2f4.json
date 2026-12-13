@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_150",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_50",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_723"
+     }
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_724"
+     }
+    }
+   ],
+   "as_of": "2026-12-17",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-20",
+   "draft_rationale_from_code": "Fund ad_50 in the Northeast with $62 (the best net value per dollar, late gift delivery rate 5.88%) and ad_51 in the Midwest with $35 (the best net value per dollar, late gift delivery rate 5.43%). The other $28 stays unallocated because ad_50 is capped at $62 by its current ad limit and the Midwest is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4194.8
+     },
+     "qualifying_outcomes": 184,
+     "scope": {
+      "scope_id": "scope_723"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 589.2
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2946.8
+     },
+     "qualifying_outcomes": 136,
+     "scope": {
+      "scope_id": "scope_723"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.45
+     },
+     "spend_usd": 589.2
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2286.0
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_724"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.43
+     },
+     "spend_usd": 626.0
+    }
+   ],
+   "objective": "net_value",
+   "question": "The latest performance deck credits one creative for net contribution from retained eligible playsets. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 28
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_50 in the Northeast with $62 and ad_51 in the Midwest with $35, leaving $28 of the $125 budget unallocated. ad_50 produced $4194.8 in net value from 184 retained eligible playset orders on $589.2 spend, and its late gift delivery rate of 5.88% is within the 8.0% limit. ad_51 in the Midwest produced $2286.0 in net value on $626.0 spend, with a late gift delivery rate of 5.43%, also within the limit. The $28 stays unallocated because no other eligible option can absorb it under the current ad limit and Midwest cap."
+ }
+}

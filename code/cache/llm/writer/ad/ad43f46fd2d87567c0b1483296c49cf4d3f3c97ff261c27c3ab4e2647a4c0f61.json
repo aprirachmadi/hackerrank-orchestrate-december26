@@ -1,0 +1,156 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_88",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_01",
+     "allocation_usd": 81,
+     "scope": {
+      "scope_id": "scope_289"
+     }
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "allocation_usd": 68,
+     "scope": {
+      "scope_id": "scope_290"
+     }
+    }
+   ],
+   "as_of": "2026-01-27",
+   "budget_usd": "166",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_01 copy",
+      "ad_01 with one rewritten line"
+     ],
+     "available_for_test_usd": 17,
+     "available_per_arm": 34,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per confirmed eligible kit request and kit eligibility rejection rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 50,
+     "fits_budget": false,
+     "fits_deadline": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "result_date": "2026-01-31",
+     "sample_size_per_arm": 15,
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_01",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+     "source_id": "ad_01"
+    }
+   ],
+   "decision_deadline": "2026-01-30",
+   "draft_rationale_from_code": "Fund ad_01 in New York City with $81 ($4.33 per kit request, kit eligibility rejection rate 8.33%) and ad_05 in Chicago with $68 ($6.07 per kit request, kit eligibility rejection rate 8.89%). The other $17 stays unallocated because ad_01 is capped at $81 by its current ad limit and Chicago is capped at $68, and no other eligible option can take the rest. The proposed test costs $50 against $17 left, so it does not fit the budget, and results would land on Jan 31, in time for the deadline. ad_05 in New York City is cheaper at $3.25 per kit request, but its kit eligibility rejection rate is 14.29%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.33
+     },
+     "qualifying_outcomes": 21,
+     "scope": {
+      "scope_id": "scope_289"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 91.0
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.07
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_290"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.89
+     },
+     "spend_usd": 91.0
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.25
+     },
+     "qualifying_outcomes": 28,
+     "scope": {
+      "scope_id": "scope_289"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 91.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Approve the next IKEA bookings in New York City and Chicago, then tell us whether the balance can buy the model-check opening test in New York City. Use the current signed quote, with the setup and settlement included, and give the decision if the January 31 result deadline cannot be met. Only confirmed fulfilled requests for eligible dresser models count.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 17
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_01 copy line, starting from \"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\", so it names the qualifying step directly and keeps everything else fixed.",
+    "reason": "This isolates the copy as the only change."
+   }
+  ],
+  "rationale": "Approve $81 for ad_01 in New York City and $68 for ad_05 in Chicago, leaving $17 unallocated because both ads are at their current caps. ad_01 has the lowest cost per confirmed eligible kit request among compliant options at $4.33, with a kit eligibility rejection rate of 8.33%, under the 12% limit. ad_05 in New York City is cheaper at $3.25, but its 14.29% rejection rate breaks the limit, so it is excluded. The balance cannot buy the copy test, which costs $50 against $17 left, so keep the current ad_01 copy; if the test were ever funded, its results would land on Jan 31."
+ }
+}

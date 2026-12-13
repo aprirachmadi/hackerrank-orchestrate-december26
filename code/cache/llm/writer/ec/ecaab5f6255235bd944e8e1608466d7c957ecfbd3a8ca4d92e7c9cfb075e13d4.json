@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_28",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_127",
+     "allocation_usd": 76,
+     "scope": {
+      "scope_id": "scope_81"
+     }
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "allocation_usd": 78,
+     "scope": {
+      "scope_id": "scope_22"
+     }
+    }
+   ],
+   "as_of": "2026-05-18",
+   "budget_usd": "177.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-21",
+   "draft_rationale_from_code": "Fund ad_127 in the Northeast with $76 ($2.70 per order, featured bar substitution rate 4.76%) and ad_128 in the Midwest with $78 ($4.10 per order, featured bar substitution rate 4.76%). The other $23 stays unallocated because the Northeast is capped at $76 and the Midwest is capped at $78, and no other eligible option can take the rest. ad_128 in the Midwest looks cheaper at $1.66 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_130 in the Northeast can’t be funded yet because its featured bar substitution rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.73
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_81"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.52
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.7
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_81"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 54.0
+    },
+    {
+     "ad_variant_id": "ad_130",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_81"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": null,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 51.0
+    },
+    {
+     "ad_variant_id": "ad_129",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.93
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_81"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 69.0
+    },
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.78
+     },
+     "qualifying_outcomes": 23,
+     "scope": {
+      "scope_id": "scope_22"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.86
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.1
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_22"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 82.0
+    },
+    {
+     "ad_variant_id": "ad_130",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.47
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_22"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": null,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 67.0
+    },
+    {
+     "ad_variant_id": "ad_129",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.77
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_22"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 62.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Hershey's is checking whether the next Northeast and Midwest Creme Bar buys have enough room for a substitution error. Commit only to the strongest eligible placements. For each booked cohort, test whether a second substitution inside the same reviewed sample would still meet the limit. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "secondary_limit_pct": "9",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 23
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_127 in the Northeast with $76 and ad_128 in the Midwest with $78, and leave the other $23 of the $177 budget unallocated until the 2026-05-21 deadline. Both are the only eligible placements with a featured bar substitution rate of 4.76%, well under the 9% limit, at $2.70 and $4.10 per order. The trap is ad_128 in the Northeast (18.52%) and ad_127 in the Midwest (17.86%), which fail the limit despite their cost. ad_130 in the Northeast stays unfunded because its substitution rate is still pending. The current data does not show whether a second substitution in the same sample would still meet the 9% limit, so rerun that check on both funded placements before releasing the $23."
+ }
+}

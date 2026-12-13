@@ -1,0 +1,268 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_03",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_06",
+     "allocation_usd": 73,
+     "scope": {
+      "scope_id": "scope_76"
+     }
+    }
+   ],
+   "as_of": "2026-12-11",
+   "budget_usd": "185.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-13",
+   "draft_rationale_from_code": "Fund ad_06 in Chicago with $73 (15 confirmed units so far, late gift fulfillment rate 4.17%). The other $112 stays unallocated because Chicago is capped at $73, and no other eligible option can take the rest. ad_11 in Twin Cities can’t be funded yet because its late gift fulfillment rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_08",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 17
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_115"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.05
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_06",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 14
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_115"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 11
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_115"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": null,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 8
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_115"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.11
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_07",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 6
+     },
+     "qualifying_outcomes": 6,
+     "scope": {
+      "scope_id": "scope_115"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_08",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 19
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_76"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.39
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_06",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 15
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_76"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.17
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 13
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_76"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": null,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 9
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_76"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_07",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 5
+     },
+     "qualifying_outcomes": 5,
+     "scope": {
+      "scope_id": "scope_76"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": false,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 16.67
+     },
+     "spend_usd": 64.0
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Target has a Chicago holiday pickup slot open. The Chicago creative with the most eligible fulfilled units also logged late orders. Work out the largest number of late orders that its reviewed cohort could tolerate under the limit. Then book the slot and account for the Twin Cities balance. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 112
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_06 in Chicago with $73 and leave the other $112 of the $185 budget unallocated, since Chicago is capped at $73 and no other eligible option can take the rest. The trap to avoid is ad_08 in Chicago, which logged more confirmed outcomes (19) but has a late gift fulfillment rate of 17.39%, well above the 6% limit. ad_06 has 15 confirmed units in Chicago at a 4.17% late rate, which is the only Chicago creative that passes the limit, so the cohort can absorb only a small share of late orders. ad_11 in Twin Cities stays unfunded because its late gift fulfillment rate is still pending at the cutoff."
+ }
+}

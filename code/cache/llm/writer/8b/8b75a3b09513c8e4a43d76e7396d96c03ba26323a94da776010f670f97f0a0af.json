@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_626",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_81",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_649"
+     }
+    }
+   ],
+   "as_of": "2026-07-03",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-07",
+   "draft_rationale_from_code": "Fund ad_81 in Atlanta with $160 ($109.10 projected net value from 26 orders, substitution rate 8%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 109.1
+     },
+     "projected_outcomes": 26,
+     "qualifying_outcomes": 96,
+     "scope": {
+      "scope_id": "scope_649"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 589.6
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 27.0
+     },
+     "projected_outcomes": 34,
+     "qualifying_outcomes": 128,
+     "scope": {
+      "scope_id": "scope_649"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.23
+     },
+     "spend_usd": 589.6
+    }
+   ],
+   "objective": "net_value",
+   "question": "The Atlanta grocery team now needs a booking that justifies its spend after the first-order credit. Which full placement yields the highest positive contribution from qualifying baskets without breaching substitution limits? Credit the first paid and fulfilled grocery order once per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_81 in Atlanta with the full $160 budget. It projects $109.10 in net value from 26 first grocery orders, the highest positive result of the two full-budget options, and its 8% substitution rate meets the 10% limit. The trap avoided is ad_82, which reaches more qualifying orders (128) but projects only $27.0 in net value, so volume alone would have been the wrong pick. Ad_82 was not funded."
+ }
+}

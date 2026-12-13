@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\nCTA: Try the campaign exercise",
+  "media": [
+   {
+    "file": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "md5": "4440c0e3a7510f095aca5ce2970abcaf"
+   }
+  ],
+  "requirement": "first sandbox publish walkthrough copy"
+ },
+ "result": {
+  "evidence": "The served ad is a LinkedIn 'Cut the bullspend' views-without-conversions creative, which is a different package from the required 'first sandbox publish walkthrough' creative, and nothing in the copy or file name references that walkthrough.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

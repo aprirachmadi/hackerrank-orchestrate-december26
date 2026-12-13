@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_598",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_33",
+     "allocation_usd": 60,
+     "scope": {
+      "scope_id": "scope_303"
+     }
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "allocation_usd": 82,
+     "scope": {
+      "scope_id": "scope_304"
+     }
+    }
+   ],
+   "as_of": "2026-05-13",
+   "budget_usd": "207",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_33 copy",
+      "ad_33 with one rewritten line"
+     ],
+     "available_for_test_usd": 65,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible stack case order and eligible case return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 56,
+     "fits_budget": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_33",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+     "source_id": "ad_33"
+    }
+   ],
+   "decision_deadline": "2026-05-15",
+   "draft_rationale_from_code": "Fund ad_33 in Mumbai with $60 ($5 per order, case return rate 6.38%) and ad_34 in Delhi NCR with $82 ($7.14 per order, case return rate 6.82%). The other $65 stays unallocated because ad_33 is capped at $60 by its current ad limit and Delhi NCR is capped at $82, and no other eligible option can take the rest. The proposed test costs $56 against $65 left, so it fits the budget. ad_34 in Mumbai is cheaper at $3.70 per order, but its case return rate is 12.73%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.0
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_303"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.38
+     },
+     "spend_usd": 100.0
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.14
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_304"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.82
+     },
+     "spend_usd": 100.0
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.7
+     },
+     "qualifying_outcomes": 27,
+     "scope": {
+      "scope_id": "scope_303"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 12.73
+     },
+     "spend_usd": 100.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "DailyObjects wants buyers to check their phone model before picking a colour. What A/B test would show whether leading with compatibility helps? Use the mature evidence to fund the approved rollout placements in Mumbai and Delhi NCR up to their applicable caps. Assess a separate test slot in Mumbai using the balance after those rollout allocations. A useful comparison requires at least $20 of media per arm plus a one-time $16 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 65
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' so it names the phone-model check directly, keeping everything else in ad_33 fixed.",
+    "reason": "Changing only this one line keeps the test fair, so any difference in results can be attributed to the wording."
+   }
+  ],
+  "rationale": "Fund ad_33 in Mumbai with $60 and ad_34 in Delhi NCR with $82, and run a one-line copy test on ad_33 from the remaining $65. Both funded ads meet the 10% eligible case return rate limit (6.38% and 6.82%), so ad_34 in Mumbai is excluded even though its cost per order of $3.70 is lower, because its eligible case return rate is 12.73%. The test costs $56 ($20 per arm plus a $16 setup fee), which fits the $65 left. It answers the question directly: keep the current copy unless the rewritten line that names the qualifying step lowers cost per retained eligible stack case order while the eligible case return rate stays at or below 10% after both arms settle. The decision deadline is 2026-05-15."
+ }
+}

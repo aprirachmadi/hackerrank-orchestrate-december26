@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_482",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_101",
+     "allocation_usd": 67,
+     "scope": {
+      "scope_id": "scope_574"
+     }
+    }
+   ],
+   "as_of": "2026-07-22",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_102 copy",
+      "ad_102 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled paid featured tiramisu drink order and paid pickup cancellation rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_102",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+     "source_id": "ad_102"
+    }
+   ],
+   "decision_deadline": "2026-07-24",
+   "draft_rationale_from_code": "Fund ad_101 in Los Angeles with $67 ($11.25 per order, paid pickup cancellation rate 5.94%). The other $68 stays unallocated because ad_101 is capped at $67 by its current ad limit, and no other eligible option can take the rest. ad_102 has a settled count of zero, so the follow-up creative test on ad_102 should go ahead. Next, test one line of ad copy on its own: current ad_102 copy against ad_102 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_574"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 454.72
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.25
+     },
+     "qualifying_outcomes": 48,
+     "scope": {
+      "scope_id": "scope_574"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.94
+     },
+     "spend_usd": 540.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for fulfilled paid featured-drink orders. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero. Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 68
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "In ad_102's ad copy, rewrite the line \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change being tested against the current version."
+   }
+  ],
+  "rationale": "Fund ad_101 in Los Angeles with $67; the other $68 stays unallocated because ad_101's ad limit caps it at $67 and no other eligible option can take the rest. ad_101 delivered 48 fulfilled paid featured tiramisu drink orders at $11.25 each, with a 5.94% paid pickup cancellation rate under the 8% limit. Do not read ad_102 as failing: it has zero settled fulfilled orders, so its cost per order is unavailable and no creative rewrite should be committed yet. Test one rewritten line of ad_102 copy against the current copy, holding everything else fixed; switch only if cost per fulfilled paid featured tiramisu drink order falls and cancellations stay at or below 8% after both arms settle, decided by 2026-07-24."
+ }
+}

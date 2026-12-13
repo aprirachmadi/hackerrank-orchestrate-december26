@@ -1,0 +1,37 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check delivery for your ZIP code before building your first Amazon Grocery basket.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "frames": [
+     4.95,
+     5.45,
+     5.95,
+     6.45,
+     6.95,
+     7.45,
+     7.95,
+     8.45,
+     8.95,
+     9.45,
+     9.95,
+     10.45
+    ],
+    "md5": "4492de59935eb4f7994d468e5c47aa91",
+    "window": [
+     4900,
+     10500
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The shared meal table is clearly visible, with sandwiches, an apple bowl, strawberries, oranges and grapes, and a family seated around it.",
+  "timestamp": "00:06.0",
+  "verdict": "pass"
+ }
+}

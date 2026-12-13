@@ -1,0 +1,214 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_13",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-01-19",
+   "budget_usd": "200.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-22",
+   "draft_rationale_from_code": "Hold the full $200 for now: no eligible option clears the qualified demo no-show rate limit (at or below 15%) with settled results and room to spend. ad_57 in the Northeast is cheaper at $4.69 per demo, but its qualified demo no-show rate is 25%, outside the limit. ad_56 in the Northeast can’t be funded yet because its qualified demo no-show rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_57",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.69
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_105"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": false,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 25.0
+     },
+     "spend_usd": 75.0
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.92
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_105"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": false,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 28.57
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_56",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.12
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_105"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": null,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 65.0
+    },
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.57
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_105"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": false,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 25.0
+     },
+     "spend_usd": 60.0
+    },
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.64
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_25"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": null,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 79.0
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.58
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_25"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": null,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 79.0
+    },
+    {
+     "ad_variant_id": "ad_56",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.0
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_25"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": null,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_57",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.86
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_25"
+     },
+     "secondary": {
+      "limit": 15.0,
+      "meets_limit": null,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 55.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Ramp needs a signed media plan before the demo-buy deadline. Explain separately what blocks the Northeast and West Coast. Find one pending Northeast candidate the buyer could revisit before the deadline and state what it would need to clear. Give the amount that can be committed today. Count one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "15",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 200
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Hold the full $200 today: commit $0 until a candidate has a settled qualified demo no-show rate at or below 15%. No option meets that limit yet. The cheapest Northeast option, ad_57 at $4.69 per demo, has a 25% no-show rate, so funding it would break the limit. The Northeast is blocked only by ad_56, whose no-show rate is still pending; it is the candidate to revisit before the 2026-01-22 deadline, and it would need to settle at or below 15% (its cost per demo is $8.12) to be funded. The West Coast is blocked differently: all four of its variants (ad_54, ad_55, ad_56, ad_57) still have pending no-show rates, so none can be judged yet."
+ }
+}

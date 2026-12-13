@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Find the Stack Leatherette case for your phone model and pick the colour that suits you.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "md5": "34316821746844b9e6065b65793e95ac"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [],
+  "summary": "A studio lifestyle shot of a woman in dark tailored clothing holding a burgundy leatherette phone case that matches the phone's camera layout. The muted palette makes the case's deep red colour the focal point. The image has no visible on-screen text or call to action; the only copy is the separate ad text provided.",
+  "visual_details": [
+   "Still photo, portrait orientation, cropped at the woman's chin so her face is partly out of frame",
+   "Woman wears a black blazer over a dark brown top and dark brown trousers",
+   "She holds a burgundy/oxblood phone case, facing the back of the case toward the camera, with her head tilted down to look at it",
+   "The case has a smooth textured finish and a raised lip around the camera area",
+   "Camera cutouts show three lenses in a triangular arrangement, with a fourth small lens or sensor opening visible",
+   "Four small circular recesses in a row on the lower-left of the case back, and a small logo mark near the bottom edge (too small to read)",
+   "Silver ring on her left ring finger",
+   "Brown leather watch strap with a silver watch face on her left wrist",
+   "Plain light grey background with soft, even studio lighting"
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_452",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_72",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1297"
+     }
+    }
+   ],
+   "as_of": "2026-05-21",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-23",
+   "draft_rationale_from_code": "Fund ad_72 in Parbhani with $150 ($5.09 per purchase, invalid campaign code rate 8%). The ad_72 creative that played meets the signed creative note: The served still shows an Amul parlour storefront with 'Amul Parlour now open at Vidya Nagar, Nandkheda Road, Parbhani' wording, and the ad copy…. ad_71 is held back because what played does not meet that note: The served ad is a Nashik scooping parlour creative (file name and Panchvati, Nashik copy) with a Sambhajinagar address, not the Parbhani…. The placement approval requires the Parbhani participating parlour wording and storefront creative; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_71",
+     "evidence": "The served ad is a Nashik scooping parlour creative (file name and Panchvati, Nashik copy) with a Sambhajinagar address, not the Parbhani participating-parlour wording and storefront the placement requires.",
+     "requirement": "Parbhani participating parlour wording and storefront creative",
+     "scope_id": "scope_1296",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_72",
+     "evidence": "The served still shows an Amul parlour storefront with 'Amul Parlour now open at Vidya Nagar, Nandkheda Road, Parbhani' wording, and the ad copy references a participating Amul parlour in Parbhani, matching the named package.",
+     "requirement": "Parbhani participating parlour wording and storefront creative",
+     "scope_id": "scope_1297",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_72",
+     "on_screen_text": [
+      "ALL OF AMUL.",
+      "ALL IN ONE PLACE.",
+      "Amul",
+      "Amul Milk",
+      "Amul",
+      "Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+     ],
+     "summary": "A static social-style ad for Amul Parlour in Parbhani, Maharashtra. It shows a red Amul kiosk with a striped awning, Amul Milk banners and staff against a light blue sky, with the headline 'ALL OF AMUL. ALL IN ONE PLACE.' and the address 'VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401'. The supplied ad copy (not visible in the image) reads: 'Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.' The CTA is 'Learn more'.",
+     "visual_details": [
+      "Light blue sky background with two white stylised clouds",
+      "Red Amul kiosk, front-on and centred, with a red 'Amul' sign board on top",
+      "Red-and-white striped awning over the kiosk front",
+      "Cartoon girl mascot in a white polka-dot dress holding a tray, on the sign",
+      "Two 'Amul Milk' banners with a blue-haired cartoon child, one on each side of the counter opening",
+      "Two staff in red shirts and red caps behind the counter",
+      "Shelves stocked with jars and packaged products inside the kiosk, plus a glass display fridge with packs at the lower right",
+      "Red map-pin icon above the address text",
+      "White curved band holding the text, with a red-and-white polka-dot border along the bottom",
+      "Red, white and blue colour palette throughout"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.09
+     },
+     "qualifying_outcomes": 96,
+     "scope": {
+      "scope_id": "scope_1296"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 488.52
+    },
+    {
+     "ad_variant_id": "ad_72",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.09
+     },
+     "qualifying_outcomes": 96,
+     "scope": {
+      "scope_id": "scope_1297"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 488.52
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would showing the correct parlour name first reduce location errors? Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_72 in Parbhani with the full $150 and keep its Amul Parlour storefront and 'Amul Parlour now open at Vidya Nagar, Nandkheda Road, Parbhani' wording visible exactly as shipped. It is the only ad whose served creative meets the Parbhani placement requirement. ad_71 is held back because its served creative is a Nashik parlour with a Sambhajinagar address, even though its $5.09 cost per purchase and 7.69% invalid campaign code rate look similar. ad_72 delivered 96 qualifying outcomes at $5.09 each, with an 8.0% invalid campaign code rate against a 10% limit. This evidence does not test whether showing the correct parlour name first reduces location errors, so that question remains unanswered."
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_355",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_187",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_248"
+     }
+    }
+   ],
+   "as_of": "2026-11-14",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_355",
+     "finding": "Arm_01 (ad_139) spent $425.85 for 65 qualifying outcomes ($6.55 each); 30 of 276 = 10.87%, which meets the 12% limit. Arm_02 (ad_187) spent $425.85 for 120 qualifying outcomes ($3.55 each); 55 of 525 = 10.48%, which meets the 12% limit.",
+     "held_fixed": [
+      "offer",
+      "CTA",
+      "media",
+      "original body copy",
+      "market",
+      "channel",
+      "mutually exclusive assignment roster",
+      "matched audit window"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-17",
+   "draft_rationale_from_code": "Fund ad_187 in the Northeast with $130 ($3.55 per workflow, workflow verification failure rate 10.48%). The completed test ($6.55 versus $3.55 per workflow) changed only the opening line of copy, so the difference can be credited to that change.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_139",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.55
+     },
+     "qualifying_outcomes": 65,
+     "scope": {
+      "scope_id": "scope_248"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.87
+     },
+     "spend_usd": 425.85
+    },
+    {
+     "ad_variant_id": "ad_187",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.55
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_248"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.48
+     },
+     "spend_usd": 425.85
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "For the Northeast GitHub exercise, reconstruct the opening-line experiment before we assign the next spend. Does the new line improve verified completion for this cohort, and what part of the design would you change if the evidence is inconclusive? Credit a developer’s first verified result for the assigned workflow after installation.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_187 in the Northeast with the full $130 budget. Each ad spent $425.85 in the test, and ad_187 produced verified assigned workflows at $3.55 each versus $6.55 for ad_139, with 120 completions to 65. Both stayed under the 12% workflow verification failure limit, with ad_187 at 10.48%. The two ads differed only in the opening line of copy, with offer, CTA, media, body copy, market, channel and audit window held fixed, so the new line can be credited for the gain and the evidence is conclusive enough that no design change is needed before funding."
+ }
+}

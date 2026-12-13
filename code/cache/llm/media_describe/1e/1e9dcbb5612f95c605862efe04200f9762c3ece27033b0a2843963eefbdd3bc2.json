@@ -1,0 +1,68 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Build the assigned starter workflow, check that it works, and verify the URL after you publish.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "frames": [
+     0.05,
+     0.68,
+     1.3,
+     1.93,
+     2.55,
+     3.18,
+     3.8,
+     4.43,
+     5.06,
+     5.68,
+     6.31,
+     6.93,
+     7.56,
+     8.19,
+     8.81,
+     9.44,
+     10.06,
+     10.69,
+     11.31,
+     11.94,
+     12.57,
+     13.19,
+     13.82,
+     14.44
+    ],
+    "md5": "2597aa51ef9ae1b442caa4022fc9fd5c",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Still sorting (00:00.1)",
+   "Still sorting shifts in the group chat? (00:00.7 onward)",
+   "Damson & Rye crew · 10 (00:00.1)",
+   "Anyone take my Thu close? / Running 10 late / Off Fri–Mon? (00:00.1)",
+   "Ask Lovable... (00:01.3)",
+   "Create a shared shift schedule with attendance and leave (00:02.5 to 00:05.1)",
+   "Damson & Rye Shifts / This week / Thu, Nov 12 to Sun, Nov 15 (00:06.3 onward)",
+   "Today 2 of 2 in / Time off: Priya Nair, Fri, Nov 13 to Mon, Nov 16 · 4 days / Approved (00:09.4 onward)",
+   "One schedule the whole team can see (00:10.1 to 00:11.9)",
+   "Off Leave (00:09.4 onward)",
+   "Build what you need with (00:13.2)",
+   "Lovable (00:13.8 to 00:14.4)"
+  ],
+  "summary": "A short vertical ad for Lovable, an AI app-building tool. It opens on a chaotic group chat about swapping shifts, then shows a user typing the prompt 'Create a shared shift schedule with attendance and leave' into Lovable. The result is a shared weekly shift dashboard that the whole team can see, with time-off approvals and check-ins. It closes on a black end card reading 'Build what you need with Lovable'. The supplied ad copy (build the assigned starter workflow, check it works, verify the URL after publishing) is not visible in the frames, and no CTA is shown on screen.",
+  "visual_details": [
+   "00:00.1: Black-to-purple gradient background; a group chat card with overlapping avatars, three chat bubbles from Maya, Sam and Priya, on a white rounded panel.",
+   "00:01.3: Dark rounded prompt box with a blinking text cursor, a plus button at lower left, a microphone icon and an up-arrow send button at lower right.",
+   "00:02.5–00:04.4: Prompt text typed character by character; the send button turns white once text is entered.",
+   "00:05.1: Cursor hovers over the send button; the prompt is complete.",
+   "00:06.3–00:08.2: Light-themed scheduling dashboard with a crew grid of names, roles and shift blocks (e.g. 6a–1p Open, 3–10p Close, Off Leave), a Today panel with check-in status and a Time off card with Approve/Decline buttons. The cursor moves across the grid and clicks Check in state.",
+   "00:09.4–00:10.7: Leave days appear as beige 'Off Leave' cells; the Time off card shows Approved; green status dots mark checked-in staff.",
+   "00:10.1 onward: Large white headline sits over the dashboard, which is framed in a white card on the gradient background.",
+   "00:11.9–00:12.x: Dashboard slides down and fades slightly as the frame transitions.",
+   "00:13.2–00:14.4: Solid black end card with white centred text and a gradient heart logo, then the Lovable wordmark."
+  ]
+ }
+}

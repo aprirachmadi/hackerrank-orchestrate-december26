@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_124",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_114",
+     "allocation_usd": 72,
+     "scope": {
+      "scope_id": "scope_381"
+     }
+    }
+   ],
+   "as_of": "2026-02-04",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_113 copy",
+      "ad_113 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per verified first published working project and post publish verification failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_113",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+     "source_id": "ad_113"
+    }
+   ],
+   "decision_deadline": "2026-02-07",
+   "draft_rationale_from_code": "Fund ad_114 in the Northeast with $72 ($9.10 per project, post publish verification failure rate 7.48%). The other $73 stays unallocated because ad_114 is capped at $72 by its current ad limit, and no other eligible option can take the rest. ad_113 has a settled count of zero, so the follow-up creative test on ad_113 should go ahead. Next, test one line of ad copy on its own: current ad_113 copy against ad_113 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_381"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 383.05
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.1
+     },
+     "qualifying_outcomes": 50,
+     "scope": {
+      "scope_id": "scope_381"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.48
+     },
+     "spend_usd": 454.85
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for verified first published working projects. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_113 only if the current cohort has a settled count of zero. Count one first published project per builder after its URL and prescribed workflow are verified.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "post_publish_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 73
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_113 line \"Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the ad copy as the only change, so any difference in results can be traced to the rewritten line."
+   }
+  ],
+  "rationale": "Fund ad_114 in the Northeast with $72 and leave $73 unallocated, since its ad limit caps it at $72 and no other eligible option can take the rest. It delivered $9.10 per verified first published working project across 50 outcomes, with a post publish verification failure rate of 7.48%, under the 10% limit. Ad_113 has zero verified projects after $383.05 in spend, so its launch cannot show whether the copy is at fault, and we should not revise creative on that alone. Test one copy line on ad_113 with audience, placement, offer, media, CTA and spend per arm held fixed, switching only if cost per verified project falls and the failure rate stays at or below 10%. Decide by 2026-02-07."
+ }
+}

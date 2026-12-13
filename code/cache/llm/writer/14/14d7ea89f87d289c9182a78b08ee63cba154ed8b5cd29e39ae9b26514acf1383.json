@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_209",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_425"
+     }
+    }
+   ],
+   "as_of": "2026-01-15",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-19",
+   "draft_rationale_from_code": "Fund ad_55 in the Northeast with $130 ($3.73 per demo, target company share of booked demos 82.5%). ad_54 in Singapore looks cheaper at $2.36 per demo, but that scope isn’t eligible, so only the eligible breakdown counts. ad_54 in the Northeast is cheaper at $2.84 per demo, but its target company share of booked demos is 77.5%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.84
+     },
+     "qualifying_outcomes": 150,
+     "scope": {
+      "scope_id": "scope_425"
+     },
+     "secondary": {
+      "limit": 80.0,
+      "meets_limit": false,
+      "name": "target_company_share_of_booked_demos",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 77.5
+     },
+     "spend_usd": 425.46
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.73
+     },
+     "qualifying_outcomes": 114,
+     "scope": {
+      "scope_id": "scope_425"
+     },
+     "secondary": {
+      "limit": 80.0,
+      "meets_limit": true,
+      "name": "target_company_share_of_booked_demos",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 82.5
+     },
+     "spend_usd": 425.46
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Ramp’s Northeast team is nearly out of demo slots. Reserve the ad that buys attended Token Spend Management demos most efficiently after checking whether the audited bookings reached the intended buyers. Count one attended demo per eligible company. The audited rate must be at least 80%. Divide audited bookings from companies with at least two supported AI providers and an attending budget owner identified at booking by all audited demo bookings. This booking audit includes people who later did not attend.",
+   "secondary_limit_pct": "80",
+   "secondary_metric": "target_company_share_of_booked_demos",
+   "secondary_operator": ">=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_55 in the Northeast with the full $130 budget. It delivers attended Token Spend Management demos at $3.73 each, and its 82.5% target company share of booked demos clears the 80% minimum. The cheaper ad_54 in the Northeast, at $2.84 per demo, fails the audit with a 77.5% share, so it cannot be funded. ad_54's $2.36 figure from Singapore is not eligible and was excluded."
+ }
+}

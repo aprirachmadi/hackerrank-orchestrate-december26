@@ -1,0 +1,75 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check which of your household’s unlocked phones qualify before transferring four lines.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55,
+     10.05,
+     10.55,
+     11.05,
+     11.55
+    ],
+    "md5": "a2789738e90c4bdc44d0dea65de752cf",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Same phones.",
+   "New plan.",
+   "AT&T",
+   "Learn how to get",
+   "AT&T unlimited",
+   "starting at",
+   "$25",
+   "mo",
+   "per line",
+   "for 4 lines",
+   "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rests apply."
+  ],
+  "summary": "A short AT&T social-style video (about 12 seconds) with a cyan background and white/navy type. It opens with the AT&T globe logo, then the tagline 'Same phones. New plan.' and a hand showing four colourful phone cases. It closes with an offer card: AT&T unlimited starting at $25 mo per line for 4 lines, with a small-print disclaimer about slowed data speeds, taxes and fees, and terms. The ad's supplied copy about checking which unlocked phones qualify and the 'Learn More' CTA do not appear in the sampled frames as on-screen text, so they are not transcribed here.",
+  "type": "object",
+  "visual_details": [
+   "00:00.1: Solid cyan-blue background with a faint, semi-transparent striped AT&T globe at center.",
+   "00:00.6: White AT&T globe centered on blue background.",
+   "00:01.1: Larger white AT&T globe, centered slightly low, on blue.",
+   "00:01.6: White bold text 'Same phones. New plan.' centered on blue.",
+   "00:02.5: 'plan' in 'New plan.' is mid-transition, with its letters changing from white to dark blue.",
+   "00:03.0–00:03.5: 'New plan.' is dark navy and 'Same phones.' is white, on blue.",
+   "00:04.0–00:05.0: A hand with pink manicured nails and rings holds a fan of four phone cases (orange, purple, green, white) that enter from the upper right and partly cover the text.",
+   "00:05.5: Motion-blurred hand and phone cases sweep across the text.",
+   "00:06.0: Plain blue frame with no content.",
+   "00:06.5: Small white AT&T logo at top center with a faint light wave along the lower third.",
+   "00:07.0: 'Learn how to get' appears under the AT&T logo; hands with phone cases begin entering from the bottom.",
+   "00:07.5: Text 'AT&T unlimited starting at $25 mo per line' is shown; blurred hands holding phone cases (white, green, orange) rise from the bottom.",
+   "00:08.1: Four hands hold phones in checkered, green, orange, and yellow-back cases; layout is centered text with phones at bottom.",
+   "00:08.6: 'for 4 lines' and the small-print disclaimer appear beneath the price; phones and hands remain at bottom.",
+   "00:09.1–00:11.1: Static end card with text, logo, and the four-hand phone image at bottom; subtle light wave across the lower third.",
+   "00:11.6: Phones and hands exit the frame with motion blur, leaving the lower portion mostly empty."
+  ]
+ }
+}

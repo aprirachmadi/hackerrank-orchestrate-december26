@@ -1,0 +1,37 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "md5": "8f897d455e87ab991fe7597635927743"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Amul",
+   "Real Milk. Real Ice Cream.",
+   "Amul",
+   "अमूल",
+   "Ice-cream Parlour",
+   "The Taste of India",
+   "Real Milk Real Ice-cream",
+   "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+   "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+  ],
+  "summary": "An Amul ice-cream parlour promotional graphic. A photo of the storefront and interior sits above a dark blue panel with the headline 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and a full address in Sambhajinagar, Maharashtra. Decorative circular ice-cream icons and a light blue top band frame the design. The Marathi ad copy and 'Learn more' CTA were supplied with the request and do not appear in the image itself.",
+  "visual_details": [
+   "Light blue sky background with white cloud shapes at top and right, and a small Indian flag icon at top right.",
+   "Amul logo with tagline 'Real Milk. Real Ice Cream.' at top left.",
+   "Photo of an Amul ice-cream parlour storefront with a dark blue fascia sign showing the Amul logo in white script and Devanagari 'अमूल'.",
+   "Glass storefront with a pink 'Ice-cream Parlour' badge and a wall graphic reading 'The Taste of India'.",
+   "Interior with orange bean-bag style seats, small round tables, and a menu board with coloured circular items.",
+   "Dark blue lower panel with white bold uppercase headline centred over the storefront photo.",
+   "Decorative circular icons: a pink circle with an ice-cream cup at left, a purple circle with spoons at right, and an orange circle with an ice-cream cup at bottom centre, plus a small ice-cream icon above the address.",
+   "White address text in the bottom centre of the blue panel."
+  ]
+ }
+}

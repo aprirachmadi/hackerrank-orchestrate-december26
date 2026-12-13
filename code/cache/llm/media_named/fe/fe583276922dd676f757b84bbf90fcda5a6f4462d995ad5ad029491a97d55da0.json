@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/puma/app-early-access-1829335934289583.jpg",
+    "md5": "c1a0c47ed682ee222c2f5d1acd1d0972"
+   }
+  ],
+  "requirement": "first app order browsing wording and visual"
+ },
+ "result": {
+  "evidence": "The copy and file name match the app early-access first-order wording, but the image is a lifestyle shot of models with no visible app browsing screen, so the required browsing visual can't be confirmed.",
+  "timestamp": "n/a",
+  "verdict": "unclear"
+ }
+}

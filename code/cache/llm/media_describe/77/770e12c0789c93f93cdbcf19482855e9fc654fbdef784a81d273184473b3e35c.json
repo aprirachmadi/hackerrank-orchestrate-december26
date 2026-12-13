@@ -1,0 +1,28 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "md5": "911a4463e37ede2aee961428d69acfd6"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "No text is visible in the image itself. The PUMA logo (cat mark) appears at top right, without words."
+  ],
+  "summary": "A vertical ad shows a woman in a black-and-white PUMA track jacket holding a smartphone against a purple-lit studio set. The PUMA cat logo is the only graphic element in the frame. The supplied ad copy (\"Shopping PUMA on your phone? Open the app to browse what's available and place your first app order.\") and the \"Install Now\" CTA are not visible in this still image, so they could not be verified against the creative.",
+  "visual_details": [
+   "Vertical (portrait) 9:16-style framing, shot from a low angle",
+   "Woman with hair pulled back, looking toward the camera with mouth slightly open as if speaking",
+   "Black track jacket with white side stripes and a small white PUMA logo on the chest, worn over a white top",
+   "Holding a black smartphone in one hand, with the other hand resting near the phone",
+   "Leaning on a white cube or platform",
+   "Studio set with a lavender/pink-purple backdrop, white walls, and studio lighting stands in the background",
+   "White PUMA cat logo floating at upper right"
+  ]
+ }
+}

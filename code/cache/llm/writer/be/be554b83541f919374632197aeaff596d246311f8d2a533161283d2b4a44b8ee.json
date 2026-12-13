@@ -1,0 +1,124 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_52",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_71",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_191"
+     }
+    }
+   ],
+   "as_of": "2026-05-22",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_52",
+     "finding": "Arm_01 (ad_71) spent $352.23 for 48 qualifying outcomes ($7.34 each); 30 of 327 = 9.17%, which meets the 10% limit. Arm_02 (ad_167) spent $211.32 for 24 qualifying outcomes ($8.80 each); 15 of 180 = 8.33%, which meets the 10% limit (delivery_623 ran outside the eligible scope and is not pooled). The arms are not a clean comparison: receipts cannot be matched across deliveries.",
+     "held_fixed": [
+      "offer",
+      "CTA",
+      "media",
+      "original body copy",
+      "market",
+      "channel"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "ad_71 as it ran",
+      "ad_71 with only the opening line of copy changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the opening line of copy only if it lowers cost per verified eligible in-store purchase with invalid campaign code rate at or below 10% after both arms settle.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm",
+      "one assignment roster, eligible scope only"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-24",
+   "draft_rationale_from_code": "Fund ad_71 in Nashik with $150 ($7.34 per purchase, invalid campaign code rate 9.17%). The completed test ($7.34 versus $8.80 per purchase) isn’t a clean comparison because receipts cannot be matched across deliveries, so its lift can’t be credited; a rerun should assign everyone from one roster in the eligible scope. Next, test the opening line of copy on its own: ad_71 as it ran against ad_71 with only the opening line of copy changed.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.34
+     },
+     "qualifying_outcomes": 48,
+     "scope": {
+      "scope_id": "scope_191"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.17
+     },
+     "spend_usd": 352.23
+    },
+    {
+     "ad_variant_id": "ad_167",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.8
+     },
+     "qualifying_outcomes": 24,
+     "scope": {
+      "scope_id": "scope_191"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 211.32
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Use the Nashik receipt pilot to reserve the next slot. The treatment looks better on the dashboard. Reconcile the assignment audit, paid receipts and rejected codes, state what can be credited to the new opening line, and give a clean comparison if needed. Count one paid receipt-verified purchase per eligible campaign code. Check the signed storefront artwork clearance for the next booking and say what must be displayed if you fund either supplied caption.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_71 in Nashik with $150 before the 2026-05-24 deadline, since it delivered 48 qualifying outcomes at $7.34 each with an invalid campaign code rate of 9.17%, under the 10% limit. The completed test against ad_167 cannot credit the new opening line, because receipts cannot be matched across deliveries. No signed storefront artwork clearance or supplied caption is on file, so none is funded. Next, run ad_71 as it ran against ad_71 with only the opening line changed, from one roster in the eligible scope, and credit the line only if cost per verified eligible in-store purchase falls while the invalid campaign code rate stays at or below 10%."
+ }
+}

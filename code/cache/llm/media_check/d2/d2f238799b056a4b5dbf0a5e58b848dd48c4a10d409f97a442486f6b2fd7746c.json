@@ -1,0 +1,37 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check delivery for your ZIP code before building your first Amazon Grocery basket.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "frames": [
+     4.95,
+     5.45,
+     5.95,
+     6.45,
+     6.95,
+     7.45,
+     7.95,
+     8.45,
+     8.95,
+     9.45,
+     9.95,
+     10.45
+    ],
+    "md5": "87d8b4b8a445c9876fc657dadaefca5c",
+    "window": [
+     4900,
+     10500
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "A dark wooden table is visible with a woman seated at it holding a white mug, and later a man in a kitchen with a green drink and strawberries and cucumber on a counter, but no clearly shared meal table with food set for multiple people is shown.",
+  "timestamp": "00:06.5",
+  "verdict": "unclear"
+ }
+}

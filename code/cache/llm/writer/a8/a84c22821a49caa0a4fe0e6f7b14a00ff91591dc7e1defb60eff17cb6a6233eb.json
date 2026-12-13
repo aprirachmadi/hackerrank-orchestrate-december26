@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_607",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_37",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1367"
+     }
+    }
+   ],
+   "as_of": "2026-11-08",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-12",
+   "draft_rationale_from_code": "Fund ad_37 in California with $155 ($5.47 per trade-in estimate, invalid estimate rate 5.41%). delivery_2356 ran in a California scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_37",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.47
+     },
+     "qualifying_outcomes": 165,
+     "scope": {
+      "scope_id": "scope_1367"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.41
+     },
+     "spend_usd": 903.21
+    },
+    {
+     "ad_variant_id": "ad_38",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.46
+     },
+     "qualifying_outcomes": 121,
+     "scope": {
+      "scope_id": "scope_1367"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 903.21
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for first completed eligible trade-in estimates? Use delivery_2356 as the reference extract for this review. Count the first completed trade-in estimate for a supported device and condition.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_37 in California with the full $155 budget. It has the lower cost per outcome at $5.47, against $7.46 for ad_38, and its invalid estimate rate of 5.41% is under the 8% limit. The past campaign delivery_2356 looks stronger, but it ran in a California scope that is not eligible for this buy, so it is context only and not a usable benchmark for this client. The ad_37 result rests on 165 qualifying first completed eligible trade-in estimates from $903.21 of spend. The decision is due by 2026-11-12."
+ }
+}

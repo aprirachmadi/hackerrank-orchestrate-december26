@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_641",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_190",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1460"
+     }
+    }
+   ],
+   "as_of": "2026-11-20",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_641",
+     "finding": "Arm_01 (ad_85) spent $723.84 for 112 qualifying outcomes ($6.46 each); 72 of 792 = 9.09%, which meets the 10% limit. Arm_02 (ad_190) spent $723.84 for 224 qualifying outcomes ($3.23 each); 80 of 904 = 8.85%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "destination",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "copy language English versus Telugu",
+      "CTA “Shop Now” versus “Learn More”"
+     ]
+    },
+    {
+     "arms": [
+      "ad_85 as it ran",
+      "ad_85 with only the copy language English versus Telugu changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the copy language English versus Telugu only if it lowers cost per first paid delivered eligible app order with first-order delivery failure rate at or below 10% after both arms settle.",
+     "held_fixed": [
+      "CTA “Shop Now”",
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "copy language English versus Telugu"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-23",
+   "draft_rationale_from_code": "Fund ad_190 in Hyderabad with $120 ($3.23 per order, first-order delivery failure rate 8.85%). The completed test ($6.46 versus $3.23 per order) changed the copy language (English versus Telugu) and also the CTA (“Shop Now” versus “Learn More”), so the result can’t be credited to one edit. Next, test the copy language (English versus Telugu) on its own: ad_85 as it ran against ad_85 with only the copy language English versus Telugu changed.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.46
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_1460"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 723.84
+    },
+    {
+     "ad_variant_id": "ad_190",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.23
+     },
+     "qualifying_outcomes": 224,
+     "scope": {
+      "scope_id": "scope_1460"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.85
+     },
+     "spend_usd": 723.84
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Flipkart wants to know whether the Telugu version earned better first-order results in Hyderabad. Where should the next budget go, and what can the team credit to the translation? A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_190 in Hyderabad with the full $120 budget. It delivered $3.23 per first paid delivered eligible app order versus $6.46 for ad_85, with a first-order delivery failure rate of 8.85%, under the 10% limit. The completed test changed both the copy language (English versus Telugu) and the CTA (“Shop Now” versus “Learn More”), so the gap cannot be credited to the translation, and the team should not claim the Telugu version won. To settle that, run ad_85 as it ran against ad_85 with only the copy language changed, keeping the CTA at “Shop Now” and spend per arm fixed. Credit the translation only if cost per order is lower and delivery failure stays at or below 10% after both arms settle."
+ }
+}

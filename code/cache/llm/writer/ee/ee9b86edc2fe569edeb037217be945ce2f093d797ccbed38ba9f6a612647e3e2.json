@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_168",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_29",
+     "allocation_usd": 72,
+     "scope": {
+      "scope_id": "scope_404"
+     }
+    }
+   ],
+   "as_of": "2026-03-11",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_28 copy",
+      "ad_28 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per four distinct lines active and ports complete and number transfer failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_28",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+     "source_id": "ad_28"
+    }
+   ],
+   "decision_deadline": "2026-03-15",
+   "draft_rationale_from_code": "Fund ad_29 in Dallas–Fort Worth with $72 ($9.32 per four-line switch, number transfer failure rate 7.55%). The other $73 stays unallocated because ad_29 is capped at $72 by its current ad limit, and no other eligible option can take the rest. ad_28 has a settled count of zero, so the follow-up creative test on ad_28 should go ahead. Next, test one line of ad copy on its own: current ad_28 copy against ad_28 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_404"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.87
+     },
+     "spend_usd": 470.7
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.32
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_404"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.55
+     },
+     "spend_usd": 558.95
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 73
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_28 line so it names the qualifying step directly, keeping everything else fixed, starting from the current line: \"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan.\"",
+    "reason": "Changing only this one line isolates the copy as the single variable in the test, so any difference in results can be attributed to the wording."
+   }
+  ],
+  "rationale": "Fund ad_29 in Dallas–Fort Worth with $72 now. It produced 60 qualifying households at $9.32 per four-line switch, with a number transfer failure rate of 7.55%, under the 10% limit. Leave the other $73 unallocated, since ad_29 is capped at $72 by its current ad limit and no other eligible option can take the rest. Ad_28 has zero qualifying outcomes after $470.7 in spend, so its cost per outcome cannot be judged yet and the current data does not justify changing it. Because the settled count is zero, run the follow-up creative test on ad_28: current copy against one rewritten line, with audience, placement, offer, media, CTA and spend per arm held fixed. Switch only if cost per four-line switch falls and the number transfer failure rate stays at or below 10% after both arms settle, and keep the current copy otherwise."
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_570",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_12",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_1335"
+     }
+    }
+   ],
+   "as_of": "2026-06-04",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_12 copy",
+      "ad_12 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first fulfilled attributed app order and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_12",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+     "source_id": "ad_12"
+    }
+   ],
+   "decision_deadline": "2026-06-06",
+   "draft_rationale_from_code": "Fund ad_12 in Seattle with $130 ($7.04 per order, seven-day uninstall rate 6.52%). The ad_12 creative that played meets the signed creative note: The served text-only unit has no image or video, and its copy reads \"choose a pickup time at a participating store\" with the CTA \"Install Now\". ad_13 is held back because what played does not meet that note: The served creative is a multi-second video with people, a drink, and phone footage, but the note says caption-only placement with no attached image… at 00:00.1. The latest signed placement note (ad-limit_632) says: Show the pickup-time promise in copy with Install Now and send no attached image or video. Those details must survive any refresh.",
+   "media": [
+    {
+     "ad_id": "ad_12",
+     "evidence": "The served text-only unit has no image or video, and its copy reads \"choose a pickup time at a participating store\" with the CTA \"Install Now\".",
+     "requirement": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.",
+     "scope_id": "scope_1335",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_13",
+     "evidence": "The served creative is a multi-second video with people, a drink, and phone footage, but the note says caption-only placement with no attached image or video.",
+     "requirement": "Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.",
+     "scope_id": "scope_1335",
+     "timestamp": "00:00.1",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_12",
+     "on_screen_text": [
+      "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+      "Install Now"
+     ],
+     "summary": "Text-only ad unit with no image or video. The copy promotes ordering through the Starbucks app and choosing a pickup time at a participating store, with an \"Install Now\" call to action.",
+     "visual_details": []
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.04
+     },
+     "qualifying_outcomes": 104,
+     "scope": {
+      "scope_id": "scope_1335"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.84
+     },
+     "spend_usd": 732.08
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.04
+     },
+     "qualifying_outcomes": 104,
+     "scope": {
+      "scope_id": "scope_1335"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.52
+     },
+     "spend_usd": 732.08
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we fill Seattle’s pickup placement without commissioning a new asset? Confirm which current version meets the signed placement note, even if the other version has more creative evidence. Suggest one wording change if we test this placement later. Count one first fulfilled paid app order per attributed new install.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, so the test shows whether the wording alone lowers cost per order."
+   }
+  ],
+  "rationale": "Fund ad_12 in Seattle with $130, since it is the version that matches the signed placement note: text-only, with the pickup-time promise in copy and the Install Now call to action. ad_13 posted the same $7.04 per order and 104 orders, but its multi-second video with people and a drink fails that note, so it is held back. ad_12 delivered 104 first fulfilled paid app orders at $7.04 each with a seven-day uninstall rate of 6.52%, under the 10% limit, so Seattle's pickup placement can be filled without a new asset. Test one rewritten line of ad_12's copy with audience, placement, offer, CTA and spend per arm held fixed, and switch only if cost per order drops while uninstalls stay at or below 10%, deciding by 2026-06-06."
+ }
+}

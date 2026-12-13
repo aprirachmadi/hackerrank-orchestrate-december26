@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_551",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_136",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_613"
+     }
+    }
+   ],
+   "as_of": "2026-10-10",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-13",
+   "draft_rationale_from_code": "Fund ad_136 in the Northeast with $125 ($6.03 per review, first exercise test failure rate 10%). ad_135 in the West Coast looks cheaper at $4.58 per review, but that scope isn’t eligible, so only the eligible breakdown counts. ad_135 in the Northeast is cheaper at $4.66 per review, but its first exercise test failure rate is 13%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.66
+     },
+     "qualifying_outcomes": 66,
+     "scope": {
+      "scope_id": "scope_613"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.0
+     },
+     "spend_usd": 307.74
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.03
+     },
+     "qualifying_outcomes": 51,
+     "scope": {
+      "scope_id": "scope_613"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 307.74
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $125 when the client is optimizing for first submitted reviews of passing agent changes and caps the first exercise test failure rate at 12%? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_136 in the Northeast with the full $125. It is the only option in the Northeast that meets the 12% cap on first exercise test failure rate, at a 10% failure rate and $6.03 per first submitted review of a passing agent change. The trap is ad_135 in the Northeast, which is cheaper at $4.66 per review but has a 13% failure rate, above the limit. The West Coast ad_135 looks cheaper at $4.58, but that region is not eligible, so it doesn't count."
+ }
+}

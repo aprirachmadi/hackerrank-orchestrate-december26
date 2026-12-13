@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_366",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_29",
+     "allocation_usd": 72,
+     "scope": {
+      "scope_id": "scope_517"
+     }
+    }
+   ],
+   "as_of": "2026-03-11",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-15",
+   "draft_rationale_from_code": "Fund ad_29 in Dallas–Fort Worth with $72 ($10.26 per four-line switch, number transfer failure rate 7.55%). The other $73 stays unallocated because ad_29 is capped at $72 by its current ad limit, and no other eligible option can take the rest. ad_28’s count hasn’t settled yet, so hold the follow-up test until it does. ad_28 in Dallas–Fort Worth can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_517"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.87
+     },
+     "spend_usd": 518.6
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.26
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_517"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.55
+     },
+     "spend_usd": 615.8
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for households with four active lines and completed ports. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_28 only if the current cohort has a settled count of zero. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 73
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_29 in Dallas–Fort Worth with $72 now and leave the remaining $73 unallocated, because ad_29 is capped at $72 by its current ad limit and no other eligible option can take the rest. ad_29 is confirmed at a $10.26 cost per outcome across 60 qualifying outcomes, with a number transfer failure rate of 7.55%, under the 10% limit. Do not revise the creative or fund ad_28 yet, since its cost per outcome is still pending and it cannot be judged against ad_29. Run a follow-up creative test for ad_28 only if its settled count of qualifying outcomes comes back at zero by the 2026-03-15 decision deadline."
+ }
+}

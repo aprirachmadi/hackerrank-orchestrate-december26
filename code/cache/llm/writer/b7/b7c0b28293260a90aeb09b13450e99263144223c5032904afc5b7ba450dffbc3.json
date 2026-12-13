@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_76",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_353"
+     }
+    }
+   ],
+   "as_of": "2026-12-11",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-13",
+   "draft_rationale_from_code": "Fund ad_23 in Greater London with $135 ($6.43 per gift claim, approved poster share of QR entries 88.18%). ad_21 in Dublin looks cheaper at $3.35 per gift claim, but that scope isn’t eligible, so only the eligible breakdown counts. ad_21 in Greater London is cheaper at $4.29 per gift claim, but its approved poster share of QR entries is 83.33%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.29
+     },
+     "qualifying_outcomes": 288,
+     "scope": {
+      "scope_id": "scope_353"
+     },
+     "secondary": {
+      "limit": 88.0,
+      "meets_limit": false,
+      "name": "approved_poster_share_of_qr_entries",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 83.33
+     },
+     "spend_usd": 1234.08
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.43
+     },
+     "qualifying_outcomes": 192,
+     "scope": {
+      "scope_id": "scope_353"
+     },
+     "secondary": {
+      "limit": 88.0,
+      "meets_limit": true,
+      "name": "approved_poster_share_of_qr_entries",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 88.18
+     },
+     "spend_usd": 1234.08
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Cadbury wants the London budget to support the participating Secret Santa poster network. Check the source audit before comparing cost per confirmed gift claim. Count only eligible claims confirmed for dispatch. The audited rate must be at least 88%. Divide audited QR sessions initiated at signed Greater London campaign posters by all audited QR sessions attributed to the ad, including sessions that never submitted a claim.",
+   "secondary_limit_pct": "88",
+   "secondary_metric": "approved_poster_share_of_qr_entries",
+   "secondary_operator": ">=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_23 in Greater London with the full $135 budget. It is the only Greater London option that meets the audited poster rule, with 88.18% of QR entries from approved posters against the 88% minimum, at $6.43 per confirmed gift claim across 192 qualifying outcomes. The trap is ad_21 in Greater London, which looks cheaper at $4.29 per claim but falls short at 83.33% poster share, so its low price doesn't count. For Cadbury's question, ad_23 is the eligible choice for the London poster network, and ad_21 is not."
+ }
+}

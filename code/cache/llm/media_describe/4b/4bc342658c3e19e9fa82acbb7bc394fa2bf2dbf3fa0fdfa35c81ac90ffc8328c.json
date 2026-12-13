@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See available sizes for the Nike Air Monarch IV before ordering.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "md5": "33ac297123c90330fe45e4c37e53b2eb"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "See available sizes for the Nike Air Monarch IV before ordering.",
+   "Shop Now",
+   "AIR (on heel sole unit)"
+  ],
+  "summary": "A studio product shot of the black Nike Air Monarch IV, shown in a clean side profile on white. The ad copy invites viewers to check available sizes before ordering, with a \"Shop Now\" call to action. The creative is minimal, relying on the product itself with no price or promotional text visible in the image.",
+  "visual_details": [
+   "Single black Nike Air Monarch IV training shoe shown in a medial side profile, toe pointing left",
+   "Monochrome all-black colourway with black leather upper, black laces, and black sole",
+   "Nike swoosh logo on the side panel, with small perforations on the toe-side panel",
+   "Lace-up front with a padded tongue and collar, and a loop pull tab at the heel",
+   "Thick black rubber midsole and outsole with a visible Air cushioning unit at the heel",
+   "Plain white studio background with a soft grounding shadow beneath the shoe",
+   "Centred, full-shoe framing with no people, models, or lifestyle context",
+   "No discount badges, prices, or UI elements visible in the image"
+  ]
+ }
+}

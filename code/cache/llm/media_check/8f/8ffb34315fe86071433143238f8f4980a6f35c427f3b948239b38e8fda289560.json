@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "md5": "245bc03d23a7d365d3bba02be3e43207"
+   }
+  ],
+  "requirement": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+ },
+ "result": {
+  "evidence": "The artwork frames tracing as \"See spend by team, project or key where available\" and never names provider as a dimension; \"Claude Opus 4.6\" appears only as a single spend line, not as provider and model dimensions.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

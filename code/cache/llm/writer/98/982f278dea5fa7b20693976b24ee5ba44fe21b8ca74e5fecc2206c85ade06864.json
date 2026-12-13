@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_116",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_72",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_373"
+     }
+    }
+   ],
+   "as_of": "2026-05-23",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-25",
+   "draft_rationale_from_code": "Fund ad_72 in Parbhani with $150 ($6.52 per purchase, invalid campaign code rate 10%). ad_72 in Nashik looks cheaper at $5.82 per purchase, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_72",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.52
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_373"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 586.98
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.78
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_374"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 586.98
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $150 when the client is optimizing for receipt-verified eligible in-store purchases and caps the invalid campaign-code rate at 10%? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_72 in Parbhani with the full $150. It delivered a cost per purchase of $6.52 across 90 eligible, receipt-verified purchases, and its invalid campaign code rate of 10% sits right at the 10% limit without breaching it. The cheaper-looking $5.82 per purchase for ad_72 in Nashik does not count because that location is not eligible, so only the eligible Parbhani figures settle the choice. ad_71 costs $9.78 per purchase across 60 outcomes, making it the weaker option for this budget."
+ }
+}

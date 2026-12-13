@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_153",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_54",
+     "allocation_usd": 80,
+     "scope": {
+      "scope_id": "scope_309"
+     }
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 73,
+     "scope": {
+      "scope_id": "scope_310"
+     }
+    }
+   ],
+   "as_of": "2026-01-13",
+   "budget_usd": "196",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_54 copy",
+      "ad_54 with one rewritten line"
+     ],
+     "available_for_test_usd": 43,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per attended qualified token spend demo and qualified demo no-show rate stays at or below 20% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 60,
+     "fits_budget": false,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_54",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+     "source_id": "ad_54"
+    }
+   ],
+   "decision_deadline": "2026-01-17",
+   "draft_rationale_from_code": "Fund ad_54 in the Northeast with $80 ($4.08 per demo, qualified demo no-show rate 17.31%) and ad_55 in the West Coast with $73 ($5.10 per demo, qualified demo no-show rate 18%). The other $43 stays unallocated because ad_54 is capped at $80 by its current ad limit and the West Coast is capped at $73, and no other eligible option can take the rest. The proposed test costs $60 against $43 left, so it does not fit the budget. ad_55 in the Northeast is cheaper at $3.19 per demo, but its qualified demo no-show rate is 23.33%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.08
+     },
+     "qualifying_outcomes": 25,
+     "scope": {
+      "scope_id": "scope_309"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.31
+     },
+     "spend_usd": 102.0
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.1
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_310"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.0
+     },
+     "spend_usd": 102.0
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.19
+     },
+     "qualifying_outcomes": 32,
+     "scope": {
+      "scope_id": "scope_309"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": false,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 23.33
+     },
+     "spend_usd": 102.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Ramp wants more qualified demo attendees from finance teams. Design a comparison that tests whether a concrete cost-ownership example makes the offer clearer. Use the mature evidence to fund the approved rollout placements in Northeast and West Coast up to their applicable caps. Assess a separate test slot in Northeast using the balance after those rollout allocations. A useful comparison requires at least $24 of media per arm plus a one-time $12 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 43
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_54 copy line that reads \"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "Changing only this line would isolate the copy as the sole variable, but the test costs $60 against $43 available, so it cannot run yet."
+   }
+  ],
+  "rationale": "Fund ad_54 in the Northeast with $80 ($4.08 per demo, 17.31% qualified demo no-show rate) and ad_55 in the West Coast with $73 ($5.10 per demo, 18% no-show rate), leaving $43 unallocated because both placements have reached their caps. The proposed copy test needs $60 ($24 per arm for two arms plus a $12 setup fee), which exceeds the $43 left, so it cannot run and the budget does not settle whether a cost-ownership example helps. ad_55 in the Northeast looks cheaper at $3.19 per demo, but its 23.33% no-show rate breaks the 20% limit, so we avoid it. Add at least $17 before the 2026-01-17 decision deadline to fund the test, or keep the current copy."
+ }
+}

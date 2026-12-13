@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_402",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_67",
+     "allocation_usd": 52,
+     "scope": {
+      "scope_id": "scope_1425"
+     }
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "allocation_usd": 83,
+     "scope": {
+      "scope_id": "scope_1426"
+     }
+    }
+   ],
+   "as_of": "2026-12-16",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_67",
+      "ad_67 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled featured multipack order and stock related cancellation rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “should retailer availability appear before the festive montage?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_67",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (should retailer availability appear before the festive montage) and keep the rest of ad_67 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "should retailer availability appear before the festive montage?",
+     "source_id": "ad_67"
+    }
+   ],
+   "decision_deadline": "2026-12-19",
+   "draft_rationale_from_code": "Fund ad_67 in Greater London with $52 ($7.02 per order, stock-related cancellation rate 5.33%) and ad_68 in West Midlands with $83 ($10.54 per order, stock-related cancellation rate 4.88%). The other $10 stays unallocated because ad_67 is capped at $52 by its current ad limit and ad_68 is capped at $83 by its current ad limit, and no other eligible option can take the rest. The draft test (“should retailer availability appear before the festive montage?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_67 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.02
+     },
+     "qualifying_outcomes": 231,
+     "scope": {
+      "scope_id": "scope_1425"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.33
+     },
+     "spend_usd": 1622.61
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.54
+     },
+     "qualifying_outcomes": 154,
+     "scope": {
+      "scope_id": "scope_1426"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.88
+     },
+     "spend_usd": 1622.61
+    },
+    {
+     "ad_variant_id": "ad_70",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.09
+     },
+     "qualifying_outcomes": 319,
+     "scope": {
+      "scope_id": "scope_1425"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.04
+     },
+     "spend_usd": 1622.61
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $145 across the two approved markets for fulfilled featured multipack orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should retailer availability appear before the festive montage?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 10
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Make only the change this question describes (retailer availability appearing before the festive montage) and keep the rest of ad_67 fixed.",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_67 in Greater London with $52 and ad_68 in West Midlands with $83, leaving $10 unallocated because each ad is capped by its current limit and no other eligible option can take the rest. Ad_70 has the lowest cost per order at $5.09, but its stock-related cancellation rate of 13.04% breaks the 8% limit, so it is excluded; ad_67 ($7.02, 5.33%) and ad_68 ($10.54, 4.88%) both pass. The retailer availability creative question is awaiting approval and does not change today's spend; if approved, run it as a two-arm test on ad_67 that changes only that element, and switch only if cost per fulfilled featured multipack order drops while stock-related cancellation stays at or below 8%."
+ }
+}

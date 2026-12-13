@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_221",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_139",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_1396"
+     }
+    },
+    {
+     "ad_variant_id": "ad_140",
+     "allocation_usd": 40,
+     "scope": {
+      "scope_id": "scope_1397"
+     }
+    }
+   ],
+   "as_of": "2026-11-11",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_139",
+      "ad_139 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first verified assigned workflow after install and workflow verification failure rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “can a result verification cue improve completed practice runs?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_139",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (can a result verification cue improve completed practice runs) and keep the rest of ad_139 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "can a result verification cue improve completed practice runs?",
+     "source_id": "ad_139"
+    }
+   ],
+   "decision_deadline": "2026-11-14",
+   "draft_rationale_from_code": "Fund ad_139 in the Northeast with $75 ($5.97 per workflow, workflow verification failure rate 9.15%) and ad_140 in the West Coast with $40 ($7.97 per workflow, workflow verification failure rate 8.93%). The other $15 stays unallocated because the shared $115 cap on ad_139 and ad_140 is used up. The draft test (“can a result verification cue improve completed practice runs?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_139 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_139",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.97
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_1396"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.15
+     },
+     "spend_usd": 717.0
+    },
+    {
+     "ad_variant_id": "ad_140",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.97
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_1397"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.93
+     },
+     "spend_usd": 717.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $130 left. How many dollars can go into next week’s budget to support first verified assigned workflows after install, and how would you test the second variant later? The shared cap covers ad_139 and ad_140 together. The shared cap published and effective on 2026-11-04 was $138. The shared cap published and effective on 2026-11-10 is $115. The draft creative question is ‘can a result verification cue improve completed practice runs?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the element the draft question asks about, a result verification cue, to test whether it can improve completed practice runs, and keep the rest of ad_139 fixed.",
+    "reason": "This answers the draft question (\"can a result verification cue improve completed practice runs?\") directly and isolates one change."
+   }
+  ],
+  "rationale": "Put $115 into next week's budget: ad_139 in the Northeast and ad_140 in the West Coast, and hold back the remaining $15. The shared cap dropped from $138 to $115 on 2026-11-10, so the $130 left cannot all be spent. ad_139 is cheaper per first verified assigned workflow after install at $5.97, versus $7.97 for ad_140, and both stay within the 12% workflow verification failure rate limit (9.15% and 8.93%). Once the test is approved (decision deadline 2026-11-14), run two arms on ad_139 that change only the verification cue, hold audience, placement, offer, media, CTA and spend per arm fixed, and switch only if cost per verified workflow falls while the failure rate stays at or below 12%."
+ }
+}

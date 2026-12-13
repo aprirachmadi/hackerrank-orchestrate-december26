@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_609",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_140",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_646"
+     }
+    }
+   ],
+   "as_of": "2026-11-11",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-14",
+   "draft_rationale_from_code": "Fund ad_140 in the Northeast with $65 ($8.84 per workflow, workflow verification failure rate 9.82%). The other $65 stays unallocated because ad_140 is capped at $65 by its current ad limit, and no other eligible option can take the rest. ad_139 in the Northeast can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_139",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_646"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.53
+     },
+     "spend_usd": 106.09
+    },
+    {
+     "ad_variant_id": "ad_140",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.84
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_646"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.82
+     },
+     "spend_usd": 106.09
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $130 today? The client needs first verified assigned workflows after install and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "unallocated_budget_usd": 65
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_140 in the Northeast with $65 today and leave the other $65 unallocated. We cannot commit the full $130, because ad_140 is capped at $65 by its current ad limit and no other eligible option can absorb the rest. ad_140 has 12 confirmed verified assigned workflows at $8.84 each and a 9.82% workflow verification failure rate, which passes the 12% limit. We avoided funding ad_139 in the Northeast because its results are still pending, so it has not reached the 10 confirmed outcome threshold; revisit it before the 2026-11-14 deadline once its results confirm."
+ }
+}

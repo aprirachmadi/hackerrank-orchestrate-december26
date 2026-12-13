@@ -1,0 +1,138 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_61",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_64",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1087"
+     }
+    }
+   ],
+   "as_of": "2026-09-17",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-19",
+   "draft_rationale_from_code": "Fund ad_64 in designated area A with $140 ($8.14 per app open, install eligibility rejection rate 2.27%). ad_63 is held back because what played does not meet that note: The ad introduces the Battle Royale format under a Battle Royale file name, not a football-season first-app-session explainer; the only football cue… at n/a (still image). The placement approval requires the football-season first-app-session explainer; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_63",
+     "evidence": "The ad introduces the Battle Royale format under a Battle Royale file name, not a football-season first-app-session explainer; the only football cue is the NFL partner logo.",
+     "requirement": "football-season first-app-session explainer",
+     "scope_id": "scope_1087",
+     "timestamp": "n/a (still image)",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_64",
+     "evidence": "The file name and copy about new users seeing the first app session fit the approved theme, but the visual is a $50,000 winning-lineup promo rather than an explainer of that first session, so the package match is ambiguous.",
+     "requirement": "football-season first-app-session explainer",
+     "scope_id": "scope_1087",
+     "timestamp": "N/A",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_64",
+     "on_screen_text": [
+      "DRAFT KINGS",
+      "Official Daily Fantasy Partner of the NFL",
+      "THIS PLAYER WON",
+      "$50,000",
+      "WITH ONE $3 LINEUP",
+      "Could your lineup be next?",
+      "Play for BIG weekly prizes.",
+      "Winning lineup for NFL Play-Action contest!",
+      "WINNING LINEUP!",
+      "NFL $750K Play-Action Contest",
+      "PLAYER",
+      "FPTS",
+      "FANTASY POINTS 243.64",
+      "29.74",
+      "22.70",
+      "17.30",
+      "35.30",
+      "32.10",
+      "23.30",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "*Prize won in an NFL Classic contest on 10/11/20. As of 11/10/20, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Paid performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results."
+     ],
+     "summary": "Portrait social/display ad for DraftKings' NFL daily fantasy product. It promotes a $50,000 win from a $3 lineup in an NFL Play-Action contest, shown via a phone-style leaderboard mockup with player headshots and fantasy points totalling 243.64. The image has no visible 'Install Now' button or app-download copy; those appear only in the supplied ad copy and CTA. The bottom third carries gambling-help hotlines, 18+ and eligibility notices, and a footnote on average net winnings, which is partly legible at this resolution. Some player names in the leaderboard are too small to read reliably and are omitted.",
+     "visual_details": [
+      "Dark charcoal background with a stylised football field and white yard lines and numbers across the lower half",
+      "Orange and white headline text, with 'ONE $3 LINEUP' and 'Could your lineup be next?' in orange",
+      "DraftKings wordmark with orange crown logo at top left, and NFL shield logo at top right",
+      "Phone-style app screenshot in the upper right showing a contest leaderboard with a table of player headshots in team jerseys, names, and fantasy point scores",
+      "Circular orange 'WINNING LINEUP!' badge overlapping the app screenshot",
+      "Small white disclaimer and gambling-help text block centred near the bottom",
+      "Portrait orientation, flat graphic layout with no people photographed in the foreground beyond the small player headshots in the app screenshot"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.14
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_1087"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 1.67
+     },
+     "spend_usd": 635.16
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.14
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_1087"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.27
+     },
+     "spend_usd": 635.16
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would explaining the first session more plainly improve verified opens? Placement approval requires the shipped creative to use football-season first-app-session explainer. Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_64 with the full $140 in the designated area and keep its creative visible exactly as shipped. Its file name and copy fit the approved football-season first-app-session theme, though its visual is a $50,000 winning-lineup promo rather than an explainer, and it returns $8.14 per eligible first app open with a 2.27% install eligibility rejection rate, under the 5% limit. Ad_63 is held back because it fails the placement review: it introduces the Battle Royale format, and its only football cue is the NFL partner logo. The data includes no comparison, so it does not show whether a plainer first-session explainer would improve verified opens, and no test is proposed."
+ }
+}

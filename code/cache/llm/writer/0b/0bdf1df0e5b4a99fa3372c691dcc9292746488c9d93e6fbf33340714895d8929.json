@@ -1,0 +1,156 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_138",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 58,
+     "scope": {
+      "scope_id": "scope_295"
+     }
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_296"
+     }
+    }
+   ],
+   "as_of": "2026-12-09",
+   "budget_usd": "181",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_21 copy",
+      "ad_21 with one rewritten line"
+     ],
+     "available_for_test_usd": 46,
+     "available_per_arm": 24,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per confirmed eligible gift claim and rejected eligible area claim rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 46,
+     "fits_budget": true,
+     "fits_deadline": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "result_date": "2026-12-13",
+     "sample_size_per_arm": 19,
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_21",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+     "source_id": "ad_21"
+    }
+   ],
+   "decision_deadline": "2026-12-11",
+   "draft_rationale_from_code": "Fund ad_21 in Greater London with $58 ($4.67 per gift claim, rejected eligible area claim rate 5.88%) and ad_23 in West Midlands with $77 ($6.22 per gift claim, rejected eligible area claim rate 6.25%). The other $46 stays unallocated because ad_21 is capped at $58 by its current ad limit and West Midlands is capped at $77, and no other eligible option can take the rest. The proposed test costs $46 against $46 left, so it fits the budget, and results would land on Dec 13, in time for the deadline. ad_23 in Greater London is cheaper at $3.61 per gift claim, but its rejected eligible area claim rate is 10.17%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.67
+     },
+     "qualifying_outcomes": 24,
+     "scope": {
+      "scope_id": "scope_295"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 112.0
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.22
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_296"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 112.0
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.61
+     },
+     "qualifying_outcomes": 31,
+     "scope": {
+      "scope_id": "scope_295"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.17
+     },
+     "spend_usd": 112.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Cadbury’s Secret Santa team wants to try an earlier prompt to find a participating poster. Fund the supported London and West Midlands rollout first. Price the London video experiment from the signed production note and say whether both arms can settle by December 13. Count a gift claim once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 46
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_21 copy line to name the qualifying step directly, keeping everything else unchanged.",
+    "reason": "This isolates the copy as the only change, so any difference in results comes from the rewritten line."
+   }
+  ],
+  "rationale": "Fund ad_21 in Greater London with $58 and ad_23 in West Midlands with $77, leaving $46 unallocated. Both meet the 8% limit on rejected eligible area claims (5.88% and 6.25%), at $4.67 and $6.22 per confirmed eligible gift claim. The trap is ad_23 in Greater London, which is cheapest at $3.61 per confirmed eligible gift claim but has a 10.17% rejected eligible area claim rate, above the 8% limit. The $46 test is a one-line ad_21 copy edit, not a video, so the data cannot price the London video. The test is listed to settle on December 13, two days after the December 11 decision deadline, so it cannot inform this decision in time."
+ }
+}

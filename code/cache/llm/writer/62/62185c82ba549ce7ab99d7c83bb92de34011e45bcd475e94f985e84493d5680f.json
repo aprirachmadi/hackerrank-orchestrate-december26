@@ -1,0 +1,120 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_237",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_1181"
+     }
+    }
+   ],
+   "as_of": "2026-12-11",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-13",
+   "draft_rationale_from_code": "Fund ad_23 in Greater London with $135 ($5.14 per gift claim, rejected eligible area claim rate 4.55%). The ad_23 creative that played meets the signed creative note: At 00:00.1 the search line \"Search Cadbury Secret Santa\" is clearly shown, and the gift promise \"Send a free gift secretly to someone special.\" is… at 00:00.1. ad_21 is held back because what played does not meet that note: A live performer in a grey vest appears in the postal window within the first second, and the gift promise \"Send a free gift secretly\" is not visible… at 00:00.6.",
+   "media": [
+    {
+     "ad_id": "ad_21",
+     "evidence": "A live performer in a grey vest appears in the postal window within the first second, and the gift promise \"Send a free gift secretly\" is not visible until 00:01.6, outside the first second.",
+     "requirement": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.",
+     "scope_id": "scope_1181",
+     "timestamp": "00:00.6",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_23",
+     "evidence": "At 00:00.1 the search line \"Search Cadbury Secret Santa\" is clearly shown, and the gift promise \"Send a free gift secretly to someone special.\" is visible, though still fading in. All frames are silent graphic artwork with no live performer.",
+     "requirement": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking.",
+     "scope_id": "scope_1181",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_23",
+     "on_screen_text": [
+      "Send a free gift secretly to someone special. (00:00.1 faded in, fully visible from 00:01.6)",
+      "Cadbury Secret Santa (logo, 00:00.1 onward)",
+      "Search Cadbury Secret Santa (00:00.1 onward)",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice. (small print, 00:00.1 onward)"
+     ],
+     "summary": "A festive Cadbury Secret Santa video ad on a purple background. The headline 'Send a free gift secretly to someone special.' animates in, a felt-style Santa peeks in and then settles into a shushing pose, and the Cadbury Secret Santa logo and 'Search Cadbury Secret Santa' prompt appear with UK 18+ promo terms. The supplied body copy ('What if you could send a free gift...' and 'Look out for a poster near you...') and the 'Learn More' CTA do not appear in any of the provided frames, so they are not confirmed as on-screen.",
+     "visual_details": [
+      "00:00.1: Solid purple background with a dashed gold border inset around the frame, white dot snowflakes scattered across it, and the headline fading in. The Cadbury Secret Santa logo sits in the lower centre, with the 'Search Cadbury Secret Santa' line and small print below.",
+      "00:01.6: Headline fully visible in white. A stylised felt-cutout Santa with a red hat, white beard and rosy cheeks peeks in from the right edge at mid-height.",
+      "00:03.0: Same layout as 00:01.6, with Santa still partly off the right edge.",
+      "00:05.0: Santa moves to the centre below the headline, with a finger pressed to his lips in a 'shush' gesture, and a white snowflake dot overlapping his hat.",
+      "00:06.5: Santa is centred and slightly larger, with the same shushing pose, and the headline sits slightly higher.",
+      "00:08.1 and 00:09.6: Santa is centred in the same shushing pose as 00:05.0, holding the layout steady until the end.",
+      "Colour palette is purple, white, red and gold. The style is playful, with a paper-cut or felt texture and a bold rounded headline typeface."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.14
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_1181"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 554.64
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.14
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_1181"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.55
+     },
+     "spend_usd": 554.64
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "We need a London Cadbury Secret Santa placement that works without sound. Check the signed production note against what is actually visible in the first seconds. Which version is bookable, and which on-screen wording must be retained? A claim counts after an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_23 in Greater London with the full $135 budget. It is the only bookable version: ad_23 is the silent graphic cut with no live performer, while ad_21 shows a live performer in a grey vest within the first second, which breaches the signed production note. Both cost $5.14 per gift claim, so compliance decides it, and ad_23's rejected eligible area claim rate of 4.55% is within the 8.0% limit. Keep the text 'Search Cadbury Secret Santa' and 'Send a free gift secretly to someone special.' on screen from the first second; the headline is still fading in at 00:00.1 and is fully visible from 00:01.6."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_109",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_61",
+     "allocation_usd": 67,
+     "scope": {
+      "scope_id": "scope_366"
+     }
+    }
+   ],
+   "as_of": "2026-04-07",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_58 copy",
+      "ad_58 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first confirmed two-channel cross post and two-channel publication failure rate stays at or below 12% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_58",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Open on the calendar",
+     "source_id": "ad_58"
+    }
+   ],
+   "decision_deadline": "2026-04-10",
+   "draft_rationale_from_code": "Fund ad_61 in US Eastern with $67 ($7.33 per cross-post, two-channel publication failure rate 10.11%). The other $68 stays unallocated because ad_61 is capped at $67 by its current ad limit, and no other eligible option can take the rest. ad_58 has a settled count of zero, so the follow-up creative test on ad_58 should go ahead. Next, test one line of ad copy on its own: current ad_58 copy against ad_58 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_366"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.32
+     },
+     "spend_usd": 271.52
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.33
+     },
+     "qualifying_outcomes": 44,
+     "scope": {
+      "scope_id": "scope_366"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.11
+     },
+     "spend_usd": 322.44
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 68
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad copy line \"Open on the calendar\" so it names the qualifying step directly, keeping everything else in ad_58 fixed.",
+    "reason": "This isolates the copy as the only change, so the test measures the rewritten line alone."
+   }
+  ],
+  "rationale": "Fund ad_61 in US Eastern with $67 and leave $68 unallocated, since ad_61 is capped at $67 and no other eligible option can take the rest. It delivers $7.33 per first confirmed two-channel cross-post over 44 qualifying outcomes, with a 10.11% two-channel publication failure rate, within the 12% limit. Ad_58 has zero qualifying outcomes after $271.52 spent, so it has no cost per outcome to judge and should not be read against the launch. Run the follow-up test on ad_58 by changing one line of copy with everything else fixed, and switch only if cost per cross-post drops while the failure rate stays at or below 12% after both arms settle, deciding by 2026-04-10."
+ }
+}

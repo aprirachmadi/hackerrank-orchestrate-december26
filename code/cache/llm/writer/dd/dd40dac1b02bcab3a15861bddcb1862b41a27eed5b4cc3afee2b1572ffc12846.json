@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_18",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 78,
+     "scope": {
+      "scope_id": "scope_12"
+     }
+    },
+    {
+     "ad_variant_id": "ad_75",
+     "allocation_usd": 68,
+     "scope": {
+      "scope_id": "scope_122"
+     }
+    }
+   ],
+   "as_of": "2026-04-13",
+   "budget_usd": "200.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-17",
+   "draft_rationale_from_code": "Fund ad_76 in West Midlands with $78 ($3.85 per test drive, dealer no-show rate 7.14%) and ad_75 in Greater London with $68 ($5.92 per test drive, dealer no-show rate 7.69%). The other $54 stays unallocated because West Midlands is capped at $78 and Greater London is capped at $68, and no other eligible option can take the rest. ad_79 in Rotterdam looks cheaper at $2.04 per test drive, but that scope isn’t eligible, so only the eligible breakdown counts. ad_76 in Greater London can’t be funded yet because its dealer no-show rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_80",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.5
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_122"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": false,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.92
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_122"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 71.0
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.7
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_122"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": null,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 67.0
+    },
+    {
+     "ad_variant_id": "ad_79",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.0
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_122"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 12.5
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_79",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.27
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_12"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 16.67
+     },
+     "spend_usd": 79.0
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.85
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_12"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 50.0
+    },
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.8
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_12"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": null,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 78.0
+    },
+    {
+     "ad_variant_id": "ad_80",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.83
+     },
+     "qualifying_outcomes": 6,
+     "scope": {
+      "scope_id": "scope_12"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 71.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Renault's dealer review wants to turn the next media reservation into attended Kangoo E-Tech drives. Use the approved Greater London and West Midlands reports. Translate the two funded dealers' reviewed no-show counts into attendance rates so the sales team can see the difference from raw booking volume. Credit the dealer for one eligible business per attended appointment in the featured Kangoo E-Tech trim.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 54
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_76 in West Midlands with $78 and ad_75 in Greater London with $68, and keep the remaining $54 unallocated before the 2026-04-17 deadline. Both dealers have confirmed no-show rates within the 18% limit (7.14% and 7.69%), and ad_76 gives the lowest cost per test drive among eligible options at $3.85. The cheaper-looking ad_79 in Rotterdam is excluded because that area is not eligible, and ad_76 in Greater London is held out because its no-show rate is still pending. The approved reports list no-show rates, not counts, so they can't be turned into attendance rates or confirm Kangoo E-Tech trim attendance; read these as no-show shares, not raw booking volume."
+ }
+}

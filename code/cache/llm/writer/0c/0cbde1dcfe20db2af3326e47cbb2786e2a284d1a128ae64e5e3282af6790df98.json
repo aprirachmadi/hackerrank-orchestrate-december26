@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_35",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 50,
+     "scope": {
+      "scope_id": "scope_126"
+     }
+    }
+   ],
+   "as_of": "2026-04-15",
+   "budget_usd": "70",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-19",
+   "draft_rationale_from_code": "Fund ad_76 in West Midlands with $50 ($5 per test drive, dealer no-show rate 10%). The other $20 stays unallocated because ad_76 is capped at $50 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_126"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 45.0
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.0
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_126"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 60.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The cheaper West Midlands Renault dealer has stopped taking appointments. Use the two signed ad limits to place today's $70. Then tell the dealer which route you would ask to reopen to absorb the unused money and support that request with the historical cost per attended drive for both ads. Treat an attended drive in the featured trim as one result per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 20
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_76 in West Midlands with $50 today and leave $20 unallocated, because its current ad limit caps it at $50 and no other eligible option can take the rest. Ad_76 delivered attended Kangoo E-Tech test drives at $5.00 each, with a 10% dealer no-show rate under the 18% limit. To use the $20, ask the dealer to reopen appointments, since the cheaper ad_75 delivered attended drives at $3.00 each with the same 10% no-show rate, also under the limit. Make that request before the 2026-04-19 deadline."
+ }
+}

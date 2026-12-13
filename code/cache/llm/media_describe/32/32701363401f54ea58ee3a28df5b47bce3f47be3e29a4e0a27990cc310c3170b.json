@@ -1,0 +1,70 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Explore what you can do on the Galaxy Z Fold8.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "frames": [
+     0.05,
+     0.68,
+     1.3,
+     1.93,
+     2.55,
+     3.18,
+     3.8,
+     4.43,
+     5.06,
+     5.68,
+     6.31,
+     6.93,
+     7.56,
+     8.19,
+     8.81,
+     9.44,
+     10.06,
+     10.69,
+     11.31,
+     11.94,
+     12.57,
+     13.19,
+     13.82,
+     14.44
+    ],
+    "md5": "61dbc0ba730689a4609d10d3d586ae75",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "00:00.1 SAMSUNG presents",
+   "00:01.3 switchers",
+   "00:08.2 Quick Share available between select Galaxy devices and compatible Apple devices; subj. to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop is a registered trademark of Apple Inc.",
+   "00:08.8 Quick Share available between select Galaxy devices and compatible Apple devices; subj. to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop is a registered trademark of Apple Inc.",
+   "00:09.4 Quick Share",
+   "00:10.1 Quick Share",
+   "00:10.1 Quick Share prompt: Accept / Decline",
+   "00:12.6 The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+   "00:13.2 The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+   "00:13.8 The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+   "00:14.4 SAMSUNG"
+  ],
+  "summary": "A 15-second Samsung social video for the Galaxy Z Fold8 Ultra and Fold8, themed around Quick Share file sharing. It opens with a lifestyle vignette of three people on a sofa (a 'switchers' title card), moves to close-ups of the lilac Fold8 and a Quick Share prompt, then closes on a product hero shot of the plum Ultra and lilac Fold8 with the 'with Quick Share' tagline and a SAMSUNG end card. Small print notes Quick Share availability and an AirDrop trademark disclaimer. The ad copy ('Explore what you can do on the Galaxy Z Fold8') and the 'Learn More' CTA were supplied with the request and do not appear on screen.",
+  "visual_details": [
+   "00:00.1-00:01.9 Woman in a pale yellow cardigan with curly hair sits on a navy velvet sofa holding a lilac foldable phone; a man in a green textured shirt sits beside her, holding a dark phone.",
+   "00:00.1-00:01.3 White 'SAMSUNG presents' and 'switchers' title cards overlay the living room; framed abstract art and a brass globe lamp in the background.",
+   "00:01.9-02:50 Close-ups of the man in a green textured shirt and then in a white tank top, speaking, with a thin gold chain necklace.",
+   "00:03.2 Close-up of the woman with curly hair, gold hoop earring and pearl ring, looking down.",
+   "00:04.4-05.1 Medium two-shot on the sofa; the woman holds a small white card, the man gestures while talking.",
+   "00:05.7-06.3 Older woman with long highlighted hair, brown knit top and gold ring, seated in a cream chair; a hand enters frame in the foreground at 00:06.3.",
+   "00:06.9-07.6 Man in a white tank top leaning forward with a gold chain, a navy cushion visible at the bottom edge.",
+   "00:08.2-08.8 Close-up of a hand holding the lilac Galaxy Z Fold8 with dual rear cameras, showing a 12:45 lock screen; the woman's ring is visible.",
+   "00:09.4-10.1 Product shot on a wooden table: a hand holds an unfolded phone on a home screen with a Quick Share card, and a finger taps 'Accept'.",
+   "00:11.3-11.9 Shirtless man on a navy sofa, speaking, with a gold necklace; framed artwork and a wooden sideboard behind him.",
+   "00:12.6-13.8 Product hero shot: dark plum Galaxy Z Fold8 Ultra and lilac Fold8 standing on a wooden table, rear cameras visible, a black phone at the right edge, blurred bookshelf background; slight push-in across frames.",
+   "00:14.4 Black end card with white SAMSUNG wordmark centered."
+  ]
+ }
+}

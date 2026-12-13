@@ -1,0 +1,31 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Open the assigned starter repository, run the tests, then submit your first review.\nCTA: Open the starter exercise",
+  "media": [
+   {
+    "file": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55
+    ],
+    "md5": "deffc8124b7965b4861a97f6b418da3d",
+    "window": [
+     0,
+     2900
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The opening frames show a presenter seated behind a bare wooden table in a discussion-style setup, with no open laptop visible anywhere in the played footage.",
+  "timestamp": "00:00.1",
+  "verdict": "fail"
+ }
+}

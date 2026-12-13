@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "md5": "245bc03d23a7d365d3bba02be3e43207"
+   }
+  ],
+  "requirement": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+ },
+ "result": {
+  "evidence": "The visible breakdown is by model (\"Claude Opus 4.6\", \"$598,400\", \"Highest spend\"), with no team, project, or key rows; only the subhead \"See spend by team, project or key where available\" mentions ownership.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

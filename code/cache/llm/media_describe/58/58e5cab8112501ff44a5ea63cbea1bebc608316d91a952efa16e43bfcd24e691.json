@@ -1,0 +1,32 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: The E-Transit Custom is the ultimate electrified workhorse. Eligible for the £5,000 Gov Plug-in Van Grant. Find out more today\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+    "md5": "494069b6a7b6fb29a3de4e8e73ff43ea"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "CLOCK IN, FULLY CHARGED",
+   "Discover more today",
+   "ALL-ELECTRIC FORD E-TRANSIT® CUSTOM™",
+   "READY SET Ford"
+  ],
+  "summary": "A square social ad for the all-electric Ford E-Transit Custom. A night-time photo shows two workers unloading packages from the lit rear of the van on a city street. A black lower band carries the blue headline 'CLOCK IN, FULLY CHARGED', the tagline 'Discover more today', the product name and the Ford logo. The grant wording and 'Learn More' CTA are not visible in the image; they come from the supplied ad copy.",
+  "visual_details": [
+   "Top half: photo of a white Ford E-Transit Custom van with its rear doors open at night, parked on a city street",
+   "Van interior is lit bright white-blue, showing stacked cardboard boxes and a blue-labelled package",
+   "Two people at the open rear: one on the left in a dark vest over a red top and dark trousers, one on the right in a white t-shirt, blue jeans and an apron, handing over a white box or tote",
+   "Warm red tail lights on the van; building facades, a doorway and a red-lit street in the background",
+   "Yellow road markings on the tarmac",
+   "Bottom half: solid black panel with large bold blue all-caps headline, white smaller tagline, and white product name line at lower left",
+   "White 'READY SET Ford' logo with Ford script at lower right",
+   "Square 1:1 format, still image with no animation or timestamps"
+  ]
+ }
+}

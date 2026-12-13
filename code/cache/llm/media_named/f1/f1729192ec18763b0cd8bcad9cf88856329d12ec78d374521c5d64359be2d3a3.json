@@ -1,0 +1,46 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "frames": [
+     0.05,
+     1.3,
+     2.55,
+     3.8,
+     5.05,
+     6.3,
+     7.55,
+     8.8,
+     10.06,
+     11.31,
+     12.56,
+     13.81,
+     15.06,
+     16.31,
+     17.56,
+     18.81,
+     20.06,
+     21.31,
+     22.56,
+     23.81,
+     25.06,
+     26.31,
+     27.56,
+     28.82
+    ],
+    "md5": "5a2b71eb0f37e4adca1f17c290f0a310",
+    "window": null
+   }
+  ],
+  "requirement": "Country Home play-focused creative"
+ },
+ "result": {
+  "evidence": "The ad is for the Country Home playset and shows characters playing inside it, but its dominant theme is a Christmas gift-giving story, and the approval's 'play-focused' description doesn't settle whether that counts as the named package.",
+  "timestamp": "00:03.8",
+  "verdict": "unclear"
+ }
+}

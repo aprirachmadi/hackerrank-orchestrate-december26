@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Download the assigned Postman guide to managing API sprawl.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/postman/api-platform-guide-908447204974668.jpg",
+    "md5": "483559cb1efcc1136a3e731941dff993"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The visible guide cover reads \"API Platform Engineering: From API Sprawl to Governed by Default\" with no \"for Financial Services\" label, so it is the general edition.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

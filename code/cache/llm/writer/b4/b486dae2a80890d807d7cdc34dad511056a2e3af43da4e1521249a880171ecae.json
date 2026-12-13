@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_199",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_51",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_419"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_51 in the Northeast with $125 (the best net value per dollar, late gift delivery rate 5.33%). Playset carts and orders placed are earlier steps that include people who never finish, so the budget follows the final order count.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_50",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3250.5
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_419"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.34
+     },
+     "spend_usd": 909.5
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4290.5
+     },
+     "qualifying_outcomes": 200,
+     "scope": {
+      "scope_id": "scope_419"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "late_gift_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.33
+     },
+     "spend_usd": 909.5
+    }
+   ],
+   "objective": "net_value",
+   "question": "The client asks why playset carts and orders placed and the final result disagree. Where should the next $125 go? Count paid, fulfilled orders for eligible playsets that customers keep through the return window.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "late_gift_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_playset_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Put the $125 into ad_51 in the Northeast. It delivered net value of $4,290.50 against $3,250.50 for ad_50, on the same spend of $909.50, and its late gift delivery rate of 5.33% is under the 8% limit. The carts and orders placed numbers disagree with the final result because they are earlier steps that include shoppers who never finish, while the budget should follow paid, fulfilled playset orders that customers keep through the return window. Ad_51 produced 200 qualifying orders versus 160 for ad_50 on that final count, so the decision should be made by 2026-12-21."
+ }
+}

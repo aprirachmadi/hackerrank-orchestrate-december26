@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your current phone model and condition for an eligible trade-in estimate.\nCTA: Check trade-in value",
+  "media": [
+   {
+    "file": "media/apple/android-trade-in-1059952120380116.jpg",
+    "md5": "954a190aa248a15b2f774634394792bf"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The served still shows a black titanium iPhone with a dark back and dark display edge, not the light silver finish the note requires.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

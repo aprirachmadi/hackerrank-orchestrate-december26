@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_608",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_29",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1056"
+     }
+    }
+   ],
+   "as_of": "2026-03-14",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-18",
+   "draft_rationale_from_code": "Fund ad_29 in Dallas–Fort Worth with $145 ($4.94 per four-line switch, number transfer failure rate 7.47%). It beats ad_28 in Dallas–Fort Worth, which also meets the limit but costs $5.84 per four-line switch.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.84
+     },
+     "qualifying_outcomes": 132,
+     "scope": {
+      "scope_id": "scope_1055"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.71
+     },
+     "spend_usd": 771.0
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.18
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_1055"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.25
+     },
+     "spend_usd": 771.0
+    },
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.88
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_1056"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 771.0
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.94
+     },
+     "qualifying_outcomes": 156,
+     "scope": {
+      "scope_id": "scope_1056"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.47
+     },
+     "spend_usd": 771.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for households with four active lines and completed ports? Explain which breakdown matters. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_29 in Dallas–Fort Worth with the full $145 budget. It delivers the lowest cost per four-line switch there at $4.94 across 156 qualifying households, and its number transfer failure rate of 7.47% is well under the 10% limit. The region matters more than the ad: in the other region, ad_28 is cheaper at $5.84 per switch while ad_29 costs $9.18, so ad_29's Dallas–Fort Worth result should not be applied there. In Dallas–Fort Worth, ad_28 costs $9.88 per switch, so it is the weaker choice."
+ }
+}

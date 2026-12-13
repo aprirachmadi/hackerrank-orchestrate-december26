@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_155",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_398"
+     }
+    }
+   ],
+   "as_of": "2026-06-19",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-22",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $155 (the best net value per dollar, coastal collection return rate 5.74%). Featured Coastal Collection orders placed are earlier steps that include people who never finish, so the budget follows the final order count.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5863.12
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_398"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.74
+     },
+     "spend_usd": 856.88
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3847.12
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_398"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.32
+     },
+     "spend_usd": 856.88
+    }
+   ],
+   "objective": "net_value",
+   "question": "The client asks why featured Coastal Collection orders placed and the final result disagree. Where should the next $155 go? Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Put the full $155 into ad_123 in New York, which has the highest net value at $5863.12 versus $3847.12 for ad_124 and a coastal collection return rate of 5.74%, within the 8% limit. The featured orders that disagree with the final result are early steps that include people who never finish, so the budget follows retained, paid orders after returns: ad_123 produced 160 qualifying outcomes against 112 for ad_124, on the same $856.88 spend. ad_124 also passes the return limit at 6.32%, so the choice rests on net value, and ad_124 is not funded. No head-to-head test is proposed, and the decision is due by 2026-06-22."
+ }
+}

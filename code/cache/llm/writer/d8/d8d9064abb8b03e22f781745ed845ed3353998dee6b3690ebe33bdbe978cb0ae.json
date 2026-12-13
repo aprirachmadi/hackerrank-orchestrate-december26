@@ -1,0 +1,171 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_388",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_216",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1273"
+     }
+    }
+   ],
+   "as_of": "2026-11-19",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_388",
+     "finding": "Arm_01 (ad_217) spent $509.04 for 69 qualifying outcomes ($7.38 each); 35 of 448 = 7.81%, which meets the 10% limit. Arm_02 (ad_216) spent $509.04 for 93 qualifying outcomes ($5.47 each); 35 of 469 = 7.46%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "caption language"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_216 copy",
+      "ad_216 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first paid delivered eligible app order and first-order delivery failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_216",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+     "source_id": "ad_216"
+    }
+   ],
+   "decision_deadline": "2026-11-22",
+   "draft_rationale_from_code": "Fund ad_216 in Hyderabad with $120 ($5.47 per order, first-order delivery failure rate 7.46%). The ad_216 creative that played meets the signed creative note: The served still shows a model in a black polo with only the small Nike logo and no non-English text; the English ad copy and the 'Shop Now' CTA…. ad_217 is held back because what played does not meet that note: The served body copy is in Telugu (\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా?...\"), but the note signs off only English body copy. The completed test ($7.38 versus $5.47 per order) changed only the caption language, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_216",
+     "evidence": "The served still shows a model in a black polo with only the small Nike logo and no non-English text; the English ad copy and the 'Shop Now' CTA match the signed handoff.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1273",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_217",
+     "evidence": "The served body copy is in Telugu (\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా?...\"), but the note signs off only English body copy.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The placement partner has signed off only the English body copy for this booking. The offer and button stay as served. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1273",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_216",
+     "on_screen_text": [
+      "NIKE (small white logo on the left chest of the polo)"
+     ],
+     "summary": "A studio product photo of a man wearing a black Nike polo shirt with a small white logo on the chest, shown against a plain white background. The image itself contains no promotional text. The supplied ad copy about a first-order offer on Flipkart and the 'Shop Now' CTA are not visible in the image.",
+     "visual_details": [
+      "Model with short, dark twisted or curly hair, looking off to the side of the frame",
+      "Black short-sleeve polo shirt with a collar and a two-button placket",
+      "Small white Nike swoosh logo with 'NIKE' wordmark on the left chest",
+      "Black pants with a faint grid or windowpane pattern",
+      "One hand tucked into a pants pocket, the other arm relaxed at his side",
+      "Plain white seamless studio background with soft, even lighting",
+      "Three-quarter body framing, centered composition, product-focused styling"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_216",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.47
+     },
+     "qualifying_outcomes": 93,
+     "scope": {
+      "scope_id": "scope_1273"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 509.04
+    },
+    {
+     "ad_variant_id": "ad_217",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.38
+     },
+     "qualifying_outcomes": 69,
+     "scope": {
+      "scope_id": "scope_1273"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.81
+     },
+     "spend_usd": 509.04
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before releasing the budget. State what the comparison supports and a useful next test inside the approved language. Credit one first app order once it is paid, delivered, and eligible for the campaign. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, so any gain in cost per first paid delivered eligible app order can be credited to that line."
+   }
+  ],
+  "rationale": "Fund ad_216 in Hyderabad with $120: it delivered $5.47 per order versus $7.38 for ad_217, and its first-order delivery failure rate of 7.46% meets the 10% limit. Hold ad_217 back because its served body copy is in Telugu, while the placement partner signed off only English body copy; ad_216 shows a black Nike polo with a small white logo and no non-English text. The completed test changed only the caption language, so the gap is credited to that change. Next, test one rewritten line of ad_216's copy at equal spend, switching only if cost per first paid delivered eligible app order falls and delivery failure stays at or below 10%."
+ }
+}

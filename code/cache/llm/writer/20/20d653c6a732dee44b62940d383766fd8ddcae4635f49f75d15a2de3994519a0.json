@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_383",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_85",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_1417"
+     }
+    },
+    {
+     "ad_variant_id": "ad_86",
+     "allocation_usd": 50,
+     "scope": {
+      "scope_id": "scope_1418"
+     }
+    }
+   ],
+   "as_of": "2026-11-17",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_85",
+      "ad_85 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first paid delivered eligible app order and first-order delivery failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “would stating PIN-code eligibility reduce mismatched clicks?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_85",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (would stating PIN-code eligibility reduce mismatched clicks) and keep the rest of ad_85 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "would stating PIN-code eligibility reduce mismatched clicks?",
+     "source_id": "ad_85"
+    }
+   ],
+   "decision_deadline": "2026-11-20",
+   "draft_rationale_from_code": "Fund ad_85 in Hyderabad with $70 ($2.12 per order, first-order delivery failure rate 7.97%) and ad_86 in Pune with $50 ($2.72 per order, first-order delivery failure rate 7.79%). The draft test (“would stating PIN-code eligibility reduce mismatched clicks?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_85 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_85",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.12
+     },
+     "qualifying_outcomes": 216,
+     "scope": {
+      "scope_id": "scope_1417"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.97
+     },
+     "spend_usd": 456.88
+    },
+    {
+     "ad_variant_id": "ad_86",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.72
+     },
+     "qualifying_outcomes": 168,
+     "scope": {
+      "scope_id": "scope_1418"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.79
+     },
+     "spend_usd": 456.88
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $120 left. How many dollars can go into next week’s budget to support first paid delivered eligible app orders, and how would you test the second variant later? The shared cap covers ad_85 and ad_86 together. The shared cap published and effective on 2026-11-10 was $128. The shared cap published and effective on 2026-11-16 is $120. The draft creative question is ‘would stating PIN-code eligibility reduce mismatched clicks?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. A first app order counts after an attributed ad click if the order is paid, delivered, and eligible.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only ad_85's wording to state PIN-code eligibility, keeping the rest of ad_85 fixed.",
+    "reason": "This answers the draft question directly by isolating one change to test whether stating eligibility reduces mismatched clicks."
+   }
+  ],
+  "rationale": "Fund $120 now: $70 to ad_85 in Hyderabad and $50 to ad_86 in Pune, leaving nothing unallocated. This uses the $120 cap effective 2026-11-16, not the superseded $128, and ad_85 is cheaper per order at $2.12 versus $2.72 for ad_86, with both under the 10% delivery failure limit. The PIN-code wording test awaits approval, so it doesn't change today's spend. Once approved, test it on ad_85 changing only that wording, and switch only if cost per first paid delivered eligible app order falls while first-order delivery failure rate stays at or below 10%."
+ }
+}

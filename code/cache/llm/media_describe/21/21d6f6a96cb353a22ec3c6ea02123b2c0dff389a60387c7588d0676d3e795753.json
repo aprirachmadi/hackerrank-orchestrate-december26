@@ -1,0 +1,16 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Install Now",
+  "media": []
+ },
+ "result": {
+  "on_screen_text": [
+   "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+   "Install Now"
+  ],
+  "summary": "Text-only ad unit with no image or video. The copy promotes ordering through the Starbucks app and choosing a pickup time at a participating store, with an \"Install Now\" call to action.",
+  "visual_details": []
+ }
+}

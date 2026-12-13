@@ -1,0 +1,118 @@
+{
+ "kind": "writer_repair",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_537",
+  "draft": {
+   "creative": [],
+   "rationale": "Fund ad_55 with $65 in the Northeast and $35 on the West Coast, and leave $30 of the $130 budget unallocated. Ad_55 gives the lowest cost per attended qualified Token Spend Management demo: $7.39 in the Northeast and $25.51 on the West Coast, with qualified demo no-show rates of 15.56% and 17.71%, both within the 20% limit. The alternative, ad_54, costs $13.72 per demo in the Northeast, about 1.9 times ad_55's $7.39 there. The $30 stays unallocated because ad_55 is capped at $65 by its current ad limit in the Northeast, the West Coast is capped at $35, and no other eligible option can absorb it."
+  },
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_996"
+     }
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_997"
+     }
+    }
+   ],
+   "as_of": "2026-01-14",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-18",
+   "draft_rationale_from_code": "Fund ad_55 in the Northeast with $65 ($7.39 per demo, qualified demo no-show rate 15.56%) and ad_55 in the West Coast with $35 ($25.51 per demo, qualified demo no-show rate 17.71%). The other $30 stays unallocated because ad_55 is capped at $65 by its current ad limit and the West Coast is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 13.72
+     },
+     "qualifying_outcomes": 35,
+     "scope": {
+      "scope_id": "scope_996"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.97
+     },
+     "spend_usd": 480.15
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.39
+     },
+     "qualifying_outcomes": 65,
+     "scope": {
+      "scope_id": "scope_996"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.56
+     },
+     "spend_usd": 480.15
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 25.51
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_997"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.71
+     },
+     "spend_usd": 510.15
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for attended qualified demos. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 30
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_55 with $65 in the Northeast and $35 on the West Coast, and leave $30 of the $130 budget unallocated. It has the lowest cost per attended qualified Token Spend Management demo: $7.39 in the Northeast and $25.51 on the West Coast, with qualified demo no-show rates of 15.56% and 17.71%, both within the 20% limit. The trap to avoid is ad_54, which costs $13.72 per demo in the Northeast against $7.39 for ad_55 there. The $30 stays unallocated because ad_55 is capped at $65 by its current ad limit in the Northeast, the West Coast is capped at $35, and no other eligible option can absorb it."
+ }
+}

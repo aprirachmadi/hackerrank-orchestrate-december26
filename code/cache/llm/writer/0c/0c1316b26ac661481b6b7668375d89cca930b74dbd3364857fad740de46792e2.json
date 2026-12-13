@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_578",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_108",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_632"
+     }
+    }
+   ],
+   "as_of": "2026-10-21",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_107 copy",
+      "ad_107 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed assigned test-mode checkout and live mode misrouting rate stays at or below 2% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_107",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+     "source_id": "ad_107"
+    }
+   ],
+   "decision_deadline": "2026-10-24",
+   "draft_rationale_from_code": "Fund ad_108 in US Eastern with $70 ($5.11 per checkout, live-mode misrouting rate 0%). The other $70 stays unallocated because ad_108 is capped at $70 by its current ad limit, and no other eligible option can take the rest. ad_107 has a settled count of zero, so the follow-up creative test on ad_107 should go ahead. Next, test one line of ad copy on its own: current ad_107 copy against ad_107 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_632"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 223.68
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.11
+     },
+     "qualifying_outcomes": 52,
+     "scope": {
+      "scope_id": "scope_632"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 265.64
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for first completed assigned test-mode checkouts. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_107 only if the current cohort has a settled count of zero. Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 70
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad copy line \"Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This change isolates the copy as the only variable."
+   }
+  ],
+  "rationale": "Fund ad_108 in US Eastern with $70 of the $140 budget, since it has 52 completed first test-mode checkouts at $5.11 each and a 0% live-mode misrouting rate. Leave the other $70 unallocated, because ad_108 is capped at $70 and no other eligible option can take it. Do not judge ad_107 yet: it has zero completed checkouts after $223.68 spend, so its cost per outcome is unavailable rather than a failure verdict, and a follow-up creative test is approved. Test one rewritten copy line on ad_107 against the current copy, switching only if cost per first completed test-mode checkout falls and misrouting stays at or below 2% after both arms settle, with the decision due 2026-10-24."
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_266",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_54",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_810"
+     }
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_811"
+     }
+    }
+   ],
+   "as_of": "2026-01-14",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-18",
+   "draft_rationale_from_code": "Fund ad_54 in the Northeast with $65 ($7.02 per demo, qualified demo no-show rate 17.97%) and ad_55 in the West Coast with $35 ($24.25 per demo, qualified demo no-show rate 17.71%). The other $30 stays unallocated because ad_54 is capped at $65 by its current ad limit and the West Coast is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.02
+     },
+     "qualifying_outcomes": 52,
+     "scope": {
+      "scope_id": "scope_810"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.97
+     },
+     "spend_usd": 365.16
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 13.04
+     },
+     "qualifying_outcomes": 28,
+     "scope": {
+      "scope_id": "scope_810"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.56
+     },
+     "spend_usd": 365.16
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 24.25
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_811"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.71
+     },
+     "spend_usd": 388.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for attended qualified demos. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 30
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_54 in the Northeast with $65 and ad_55 in the West Coast with $35, leaving $30 unallocated. Ad_54 gives the lowest cost per attended qualified Token Spend Management demo at $7.02 across 52 demos, with a 17.97% no-show rate under the 20% limit. The trap is ad_55 in the Northeast, which costs $13.04 per demo, nearly double ad_54. The West Coast is the only other approved market with room, where ad_55 costs $24.25 per demo across 16 demos and passes the no-show limit at 17.71%. The $30 stays unallocated because no other eligible option can absorb it under current caps."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_481",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_107",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_572"
+     }
+    }
+   ],
+   "as_of": "2026-10-25",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-28",
+   "draft_rationale_from_code": "Fund ad_107 in US Eastern with $140 ($3.73 per checkout, live-mode misrouting rate 2%). ad_107 in US Pacific looks cheaper at $3.54 per checkout, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_107",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.73
+     },
+     "qualifying_outcomes": 76,
+     "scope": {
+      "scope_id": "scope_572"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.0
+     },
+     "spend_usd": 283.2
+    },
+    {
+     "ad_variant_id": "ad_108",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.06
+     },
+     "qualifying_outcomes": 56,
+     "scope": {
+      "scope_id": "scope_572"
+     },
+     "secondary": {
+      "limit": 2.0,
+      "meets_limit": true,
+      "name": "live_mode_misrouting_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 0.0
+     },
+     "spend_usd": 283.2
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $140 when the client is optimizing for first completed assigned test-mode checkouts and caps the live-mode misrouting rate at 2%? Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+   "secondary_limit_pct": "2",
+   "secondary_metric": "live_mode_misrouting_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_assigned_test_mode_checkout",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_107 in US Eastern with the full $140. It has the lowest eligible cost per first completed assigned test-mode checkout at $3.73, based on 76 qualifying outcomes, and its live-mode misrouting rate of 2% meets the 2% cap. The $3.54 cost per checkout for ad_107 in US Pacific doesn't count because that region isn't eligible for this decision. ad_108 costs $5.06 per checkout, so it doesn't earn the budget despite its 0.0% misrouting rate."
+ }
+}

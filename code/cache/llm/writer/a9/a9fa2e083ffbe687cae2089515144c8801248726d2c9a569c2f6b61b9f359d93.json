@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_618",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_41",
+     "allocation_usd": 95,
+     "scope": {
+      "scope_id": "scope_1447"
+     }
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_1448"
+     }
+    }
+   ],
+   "as_of": "2026-03-24",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_41",
+      "ad_41 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible Fold8 switcher order and eligible fold8 return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “would showing the exact workflow earlier change qualified orders?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_41",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (would showing the exact workflow earlier change qualified orders) and keep the rest of ad_41 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "would showing the exact workflow earlier change qualified orders?",
+     "source_id": "ad_41"
+    }
+   ],
+   "decision_deadline": "2026-03-27",
+   "draft_rationale_from_code": "Fund ad_41 in California with $95 ($5.43 per order, Fold8 return rate 5.56%) and ad_42 in Texas with $65 ($7.96 per order, Fold8 return rate 6.67%). The draft test (“would showing the exact workflow earlier change qualified orders?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_41 that changes only that one element. ad_45 in California is cheaper at $3.98 per order, but its Fold8 return rate is 15%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.43
+     },
+     "qualifying_outcomes": 308,
+     "scope": {
+      "scope_id": "scope_1447"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 1671.74
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.96
+     },
+     "qualifying_outcomes": 210,
+     "scope": {
+      "scope_id": "scope_1448"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 1671.74
+    },
+    {
+     "ad_variant_id": "ad_45",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.98
+     },
+     "qualifying_outcomes": 420,
+     "scope": {
+      "scope_id": "scope_1447"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.0
+     },
+     "spend_usd": 1671.74
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $160 across the two approved markets for retained Fold8 switcher orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would showing the exact workflow earlier change qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Make only the change this question describes (would showing the exact workflow earlier change qualified orders) and keep the rest of ad_41 fixed.",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_41 in California with $95 and ad_42 in Texas with $65, using the full $160 today. California has the lower cost per retained Fold8 switcher order at $5.43 versus $7.96 in Texas, and both stay within the 10% Fold8 return limit (5.56% and 6.67%). Ad_45 in California is cheapest at $3.98 per order, but its 15% Fold8 return rate breaks the limit, so it gets no spend. The proposed workflow test should not change today's spend because it is still awaiting approval; once approved, run it on ad_41 changing only that one element, and switch only if cost per order falls while the return rate stays at or below 10%."
+ }
+}

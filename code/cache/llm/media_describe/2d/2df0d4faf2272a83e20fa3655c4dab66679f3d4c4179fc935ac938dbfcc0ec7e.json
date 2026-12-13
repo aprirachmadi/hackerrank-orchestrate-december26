@@ -1,0 +1,29 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your dresser model before you request IKEA’s free wall-anchoring kit.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "md5": "5b9ab995d6d558e6e48637dcd63f0056"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Anchoring furniture keeps homes safer"
+  ],
+  "summary": "A vertical lifestyle ad showing a smiling woman holding a cordless drill beside a white dresser, with a child playing on the floor, under the headline \"Anchoring furniture keeps homes safer.\" The ad copy and \"Learn More\" CTA were supplied with the request and do not appear within the image itself.",
+  "visual_details": [
+   "Portrait-format still on a plain light-grey studio backdrop",
+   "Headline in white bold sans-serif text across the upper portion",
+   "Woman with short grey hair, hoop earrings, and a gold chain necklace, standing centre-frame with a neutral expression",
+   "She wears a rust-red knit cardigan over a blue floral-print top and maroon trousers",
+   "She holds a cordless drill with a black body and orange accents in one hand, with her arms crossed",
+   "White three-drawer dresser behind her on the left, with a lit table lamp on top",
+   "Small child with curly dark hair in a striped sweater sitting on the floor at lower left, playing with colourful wooden blocks",
+   "Scattered blocks in green, yellow, orange, and red on the floor in the lower left"
+  ]
+ }
+}

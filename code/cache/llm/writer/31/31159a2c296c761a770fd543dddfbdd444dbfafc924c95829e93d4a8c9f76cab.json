@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_319",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_37",
+     "allocation_usd": 92,
+     "scope": {
+      "scope_id": "scope_1405"
+     }
+    },
+    {
+     "ad_variant_id": "ad_38",
+     "allocation_usd": 63,
+     "scope": {
+      "scope_id": "scope_1406"
+     }
+    }
+   ],
+   "as_of": "2026-11-04",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_37",
+      "ad_37 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed eligible trade in estimate and invalid estimate rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “would a more explicit model check avoid low-quality starts?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_37",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (would a more explicit model check avoid low-quality starts) and keep the rest of ad_37 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "would a more explicit model check avoid low-quality starts?",
+     "source_id": "ad_37"
+    }
+   ],
+   "decision_deadline": "2026-11-08",
+   "draft_rationale_from_code": "Fund ad_37 in California with $92 ($8.15 per trade-in estimate, invalid estimate rate 6.25%) and ad_38 in New York with $63 ($12.91 per trade-in estimate, invalid estimate rate 5.59%). The draft test (“would a more explicit model check avoid low-quality starts?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_37 that changes only that one element. ad_154 in California is cheaper at $5.74 per trade-in estimate, but its invalid estimate rate is 13.4%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_37",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.15
+     },
+     "qualifying_outcomes": 133,
+     "scope": {
+      "scope_id": "scope_1405"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 1084.09
+    },
+    {
+     "ad_variant_id": "ad_38",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 12.91
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_1406"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.59
+     },
+     "spend_usd": 1084.09
+    },
+    {
+     "ad_variant_id": "ad_154",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.74
+     },
+     "qualifying_outcomes": 189,
+     "scope": {
+      "scope_id": "scope_1405"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.4
+     },
+     "spend_usd": 1084.09
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $155 across the two approved markets for first completed eligible trade-in estimates? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘would a more explicit model check avoid low-quality starts?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count the first completed trade-in estimate for a supported device and condition.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Make only the change this question describes, asking whether a more explicit model check would avoid low-quality starts, and keep the rest of ad_37 fixed.",
+    "reason": "It answers the draft question directly and changes only one element, so any difference can be traced to that change."
+   }
+  ],
+  "rationale": "Fund ad_37 in California with $92 and ad_38 in New York with $63, spending the full $155 today. ad_37 has the lower cost per first completed eligible trade-in estimate at $8.15 versus $12.91 for ad_38, and both stay within the 8% invalid estimate limit (6.25% and 5.59%). ad_154 in California looks cheaper at $5.74 per trade-in estimate, but its invalid estimate rate of 13.4% breaks the 8% limit, so it is not funded. The explicit model check test is awaiting approval, so it does not change today's spend; once approved, test it as two arms on ad_37 and switch only if cost per estimate falls while the invalid estimate rate stays at or below 8%."
+ }
+}

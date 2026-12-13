@@ -1,0 +1,163 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_283",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_41",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1210"
+     }
+    }
+   ],
+   "as_of": "2026-03-28",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_41 opening",
+      "ad_41 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per retained eligible Fold8 switcher order and eligible fold8 return rate stays at or below 10% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_41",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 4.10% click rate in delivery_2143, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Google Pixel ad_44 opens: “Your inner circle just got brighter.”",
+     "source_id": "ad_44"
+    }
+   ],
+   "decision_deadline": "2026-03-31",
+   "draft_rationale_from_code": "Fund ad_41 in California with $160 ($6.92 per order, Fold8 return rate 7.69%). The Google Pixel ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Your inner circle just got brighter.”. Next, test the opening line of copy on its own: current ad_41 opening against ad_41 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_41",
+     "on_screen_text": [
+      "00:00.1 - SAMSUNG presents",
+      "00:00.7 - SAMSUNG presents",
+      "00:01.3 - switchers (partially obscured, animated wordmark)",
+      "00:02.5 - switchers",
+      "00:03.2 - switchers",
+      "00:06.9 - Small print: Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images. (continues through 00:11.3)",
+      "00:13.2 - The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+      "00:13.8 - The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+      "00:14.4 - SAMSUNG (logo on black end card)"
+     ],
+     "summary": "A Samsung Galaxy Z Fold8 promotional video in a 'Switchers' series. It opens with a seated woman in a cream armchair, then cuts to two men on a navy sofa discussing a foldable phone while they pass it between them, with on-screen small print about RCS requirements (group chats, file size limits, carrier and OS versions). It closes with a product shot of the Galaxy Z Fold8 Ultra and Fold8 captioned 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging', followed by a black Samsung logo end card. The ad copy asks whether group chats carry over when switching, and the call to action is 'Learn More'.",
+     "visual_details": [
+      "00:00.1-00:00.7 - Woman with long highlighted brown hair, dark olive knit turtleneck sweater, seated in a cream armchair in front of a green bookshelf and abstract framed art; Samsung white wordmark and 'presents' centred over her.",
+      "00:03.8-00:04.4 - Same woman in medium shot, hands gesturing, blurred foreground of a dark blue sofa cushion and grey sleeve.",
+      "00:01.3-00:03.2 - Two men on a navy blue velvet sofa in a mid-century living room with a wooden cabinet, gold sphere lamp and abstract wall art; one man in a grey-green quarter-zip sweater and the other in a grey collared shirt with a hand on his shoulder.",
+      "00:05.1-00:06.3 - Bearded man in olive quarter-zip with white undershirt holds a Galaxy Z Fold phone, gesturing while speaking; framed black-and-white print on wall behind.",
+      "00:06.9-00:09.4 - Blond man in grey overshirt on blue sofa gestures toward the phone held by the other person at frame edge.",
+      "00:08.2 - Bearded man gives a thumbs-up while holding a foldable phone with a visible screen.",
+      "00:11.3-00:11.9 - Two men on blue sofa, one in grey overshirt holding a white phone, the other in olive jacket with hand on his shoulder, in the same living room set.",
+      "00:13.2-00:13.8 - Product shot: black Galaxy Z Fold8 Ultra (triple rear camera) and cream/white Galaxy Z Fold8 (dual rear camera) standing on a wooden table, blurred bookshelf background, dark phone lying at right edge.",
+      "00:14.4 - Plain black end card with white centred SAMSUNG wordmark."
+     ]
+    },
+    {
+     "ad_id": "ad_44",
+     "on_screen_text": [
+      "You're glowing",
+      "10:01 AM"
+     ],
+     "summary": "A vertical product visual for the HiLight wearable showing its curved black display with glowing light indicators. A green message bubble reading \"You're glowing\" at 10:01 AM, with blue read receipts, overlays the bottom of the screen, illustrating the messaging-glow feature. The ad copy and CTA supplied with the request are not visible in this image.",
+     "visual_details": [
+      "Portrait-orientation still, roughly 640x1136",
+      "Curved, rounded wearable device with a black display, dark bronze/copper metallic casing, and a deep maroon strap or band on the left",
+      "Background split into a dark maroon left half and a salmon-pink right half",
+      "Four oval light blobs on the black screen, shaded purple to teal from left to right, with the rightmost teal glow the brightest",
+      "Dark green chat bubble overlapping the bottom edge of the device screen, with white sans-serif text 'You're glowing'",
+      "Gray timestamp '10:01 AM' and blue double-check (read receipt) marks in the bubble",
+      "Device occupies the left-center of the frame, with the chat bubble anchored near the bottom"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.92
+     },
+     "qualifying_outcomes": 195,
+     "scope": {
+      "scope_id": "scope_1210"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 1349.4
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.44
+     },
+     "qualifying_outcomes": 143,
+     "scope": {
+      "scope_id": "scope_1210"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.94
+     },
+     "spend_usd": 1349.4
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2143 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line for ad_41 in the style of the Google Pixel ad_44 first line, keeping the offer, CTA and audience fixed.",
+    "reason": "The Google Pixel ad_44 opens with \"Your inner circle just got brighter.\", a short, direct line worth borrowing, though its different flight and offer mean it cannot set a target."
+   }
+  ],
+  "rationale": "Fund ad_41 in California with $160, since it delivered the lowest cost per order at $6.92 across 195 qualifying outcomes, with an eligible Fold8 return rate of 7.69%, under the 10% limit. Google Pixel cannot set an engagement target because ad_44 ran a different flight and offer, so its 4.10% click rate is only an idea source. Its short, direct opening line, \"Your inner circle just got brighter.\", is the one detail worth borrowing, so next we test the current ad_41 opening against ad_41 with that line while holding offer, CTA, audience, placement and spend fixed. We switch only if cost per retained eligible Fold8 switcher order drops and the return rate stays at or below 10% after both arms settle, with the decision due 2026-03-31."
+ }
+}

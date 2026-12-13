@@ -1,0 +1,122 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_610",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_123",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1369"
+     }
+    }
+   ],
+   "as_of": "2026-06-19",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-06-22",
+   "draft_rationale_from_code": "Fund ad_123 in New York with $155 (the best net value per dollar, coastal collection return rate 5%). The ad_123 creative that played meets the signed creative note: The ad shows Bose Sport Open Earbuds in the blue Coastal colorway, the file name and ad copy both name the Coastal Collection, matching the approved… at N/A (still image). The placement approval requires the Coastal Collection open-ear earbuds still; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_123",
+     "evidence": "The ad shows Bose Sport Open Earbuds in the blue Coastal colorway, the file name and ad copy both name the Coastal Collection, matching the approved open-ear earbuds still.",
+     "requirement": "Coastal Collection open-ear earbuds still",
+     "scope_id": "scope_1369",
+     "timestamp": "N/A (still image)",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_124",
+     "evidence": "The opening frames show the Coastal earbuds in a still-style lineup, but the ad copy, file name and rest of the video focus on QuietComfort Headphones (2nd Gen), so I cannot tell whether this is the named earbuds still.",
+     "requirement": "Coastal Collection open-ear earbuds still",
+     "scope_id": "scope_1369",
+     "timestamp": "00:00.1",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_123",
+     "on_screen_text": [
+      "Flex a cool hue",
+      "BOSE",
+      "Sport Open Earbuds"
+     ],
+     "summary": "A two-panel Bose social ad for the Sport Open Earbuds in a navy color, styled around the 'Flex a cool hue' headline. The top panel shows a young man in a navy jacket with the earbud in place, and the bottom panel shows a close-up of the earbud on an ear. The palette is navy, teal, and cool blue-grey. The supplied ad copy and 'Shop Now' CTA do not appear in the image itself.",
+     "visual_details": [
+      "Split-frame layout: top half shows a young man, bottom half shows a close-up of an ear",
+      "Top: man with reddish-brown wavy hair and freckles, looking to the right, wearing a navy zip-up jacket with a light grey quilted lining",
+      "Top: teal-green crew-neck shirt with yellow trim visible under the jacket",
+      "Top: a hand holds the jacket collar, and a navy Bose earbud sits in the man's ear",
+      "Top: light blue-grey background",
+      "Headline 'Flex a cool hue' in large white bold condensed type over the top image",
+      "White horizontal divider line with the white italic BOSE wordmark at the right edge",
+      "Bottom: extreme close-up of an ear with a navy Bose Sport Open earbud clipped over the ear, with the BOSE logo on the earbud",
+      "Bottom: light grey quilted fabric on the left and hair on the right, with a light blue background",
+      "Bottom: 'Sport Open Earbuds' product name in white, right-aligned"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_123",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4185.28
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_1369"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 518.72
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "primary": {
+      "name": "net_value",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4185.28
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_1369"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "coastal_collection_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.84
+     },
+     "spend_usd": 518.72
+    }
+   ],
+   "objective": "net_value",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Would putting actual sku availability before the collection message help? Placement approval requires the shipped creative to use Coastal Collection open-ear earbuds still. Use paid, fulfilled orders for a featured Coastal Collection product after accounting for returns.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "coastal_collection_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_coastal_collection_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_123 in New York with the full $155, because it is the only ad that clearly passes the placement review. Both ads show the same $4,185.28 net value from 112 qualifying outcomes, but ad_124's creative is unclear against the required Coastal Collection open-ear earbuds still, so it cannot be funded under that review. ad_123's Coastal Collection return rate of 5.0% is under the 8% limit. Keep the Bose Sport Open Earbuds still in the Coastal colorway, with the 'Flex a cool hue' headline and the Sport Open Earbuds name, visible as shipped. The data does not test whether leading with SKU availability helps, so I recommend no change to the message order and no test."
+ }
+}

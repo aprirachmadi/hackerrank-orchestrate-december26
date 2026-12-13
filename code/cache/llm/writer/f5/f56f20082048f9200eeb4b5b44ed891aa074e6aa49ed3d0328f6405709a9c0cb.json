@@ -1,0 +1,125 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_581",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_67",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1344"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_67 in Greater London with $145 ($4.48 per order, stock-related cancellation rate 5%). The ad_67 creative that played meets the signed creative note: The festive reindeer party animation, the holiday get-together ad copy promoting a featured Red Bull multipack, and the festive-plans file name… at 00:05.0. The placement approval requires the festive get-together multipack video; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_67",
+     "evidence": "The festive reindeer party animation, the holiday get-together ad copy promoting a featured Red Bull multipack, and the festive-plans file name together match the named festive get-together multipack video.",
+     "requirement": "festive get-together multipack video",
+     "scope_id": "scope_1344",
+     "timestamp": "00:05.0",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_68",
+     "evidence": "The festive illustrated get-together scene (dancing reindeer, people with Red Bull cans) matches the named theme, the file name is festive-plans, and the ad copy refers to a featured Red Bull multipack, though the visuals show single cans.",
+     "requirement": "festive get-together multipack video",
+     "scope_id": "scope_1344",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_67",
+     "on_screen_text": [
+      "Red Bull gives you wiiings.",
+      "Red Bull (on can, 00:05.0 and 00:05.5)",
+      "ZERO CALORIES (on Zero can, 00:05.0 and 00:05.5)",
+      "THE PINK EDITION SUGARFREE (on Pink Edition can, 00:05.0 and 00:05.5)",
+      "Forest Fruits (on Pink Edition can, 00:05.0 and 00:05.5)",
+      "ENERGY DRINK (partially visible on Pink Edition can, 00:05.0 and 00:05.5)",
+      "Red Bull (partial logo on can at 00:02.0, 00:03.0, 00:03.5)"
+     ],
+     "summary": "This is a short, animated holiday-themed Red Bull ad in a whimsical hand-drawn style. Dancing people with antler headbands and angel wings, plus reindeer in festive accessories, celebrate with Red Bull cans under string lights. It ends on a static product shot of the Zero and Pink Edition Sugarfree cans on a sleigh with the tagline 'Red Bull gives you wiiings.' The supplied ad copy and CTA ('Learn more') do not appear in the frames provided.",
+     "visual_details": [
+      "00:00.1: Hand-drawn, watercolour-style cartoon on a white background with floating music notes and a string of multicoloured fairy lights across the top. A woman in antler headband, red jacket and angel wings dances on a reindeer wearing a Santa hat and sunglasses. A man in a yellow sweater and jeans, with angel wings, holds a silver Red Bull can.",
+      "00:00.6: Same scene from a different angle. The man holds the can aloft, and the reindeer are mid-dance.",
+      "00:01.6: The woman raises one arm and holds a can. The man holds a can at chest height. A reindeer in a red harness with a bell dances in the foreground.",
+      "00:02.0: Close-up of a large Red Bull can held by a reindeer in the foreground. The woman and man raise cans above their heads.",
+      "00:03.0: Rear view of a reindeer wearing a pink-and-white striped scarf, holding a Red Bull can in one hand.",
+      "00:03.5: Rear close-up of the same reindeer, holding a can with the Red Bull logo visible.",
+      "00:04.0: Rear view of the reindeer with a gold jingle bell/ornament at left and a partial letter 'R' visible.",
+      "00:05.0 to 00:05.5: Static end card. A silver Red Bull Zero can and a pink Red Bull Pink Edition Sugarfree can sit on a pink sleigh with a green ribbon bow and gold trim, against a white background, with motion lines behind the sleigh. The tagline is set in black type below.",
+      "Palette: soft pastels with red, pink, blue and gold accents."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.48
+     },
+     "qualifying_outcomes": 136,
+     "scope": {
+      "scope_id": "scope_1344"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 609.76
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.48
+     },
+     "qualifying_outcomes": 136,
+     "scope": {
+      "scope_id": "scope_1344"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 609.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use festive get-together multipack video. Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_67 in Greater London with the full $145. It produced 136 qualifying orders at $4.48 per order, and its stock-related cancellation rate of 5% is under the 8% limit. Ad_68 also cost $4.48 per order and passed review, but its cancellation rate was 6%, so ad_67 is the safer choice. Keep the festive reindeer party animation, the holiday get-together copy promoting the featured Red Bull multipack, and the Zero and Pink Edition end card at 00:05.0 visible as shipped. The evidence does not show how retailer availability performs, so it cannot settle whether it should come before the festive montage; keep the current order."
+ }
+}

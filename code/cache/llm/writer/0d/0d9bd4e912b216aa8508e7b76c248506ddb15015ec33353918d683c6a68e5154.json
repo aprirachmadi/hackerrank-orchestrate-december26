@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_275",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_257"
+     }
+    }
+   ],
+   "as_of": "2026-04-26",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": null,
+     "element": "new still image and headline",
+     "proposed_change": "Brief a new still image that shows the product in the buyer’s real working setting, with a headline that names the qualifying step.",
+     "reason": "The peer ad drew a 2.12% click rate in delivery_730, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Ford Pro UK ad_77 opens: “Take the road less paved.”",
+     "source_id": "ad_77"
+    }
+   ],
+   "decision_deadline": "2026-04-30",
+   "draft_rationale_from_code": "Fund ad_76 in Greater London with $130 ($6.32 per test drive, dealer no-show rate 13.64%). The other $25 stays unallocated because Greater London is capped at $130, and no other eligible option can take the rest. The Ford Pro UK ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Take the road less paved.”.",
+   "media": [
+    {
+     "ad_id": "ad_77",
+     "on_screen_text": [
+      "DO MORE. BOOK A 72HR TEST DRIVE.",
+      "FORD RANGER® PLUG-IN HYBRID",
+      "Colour coded door handles not UK specification",
+      "READY SET Ford",
+      "2026 Ford PHEV (circular badge, top left)",
+      "WHICH? CAR OF THE YEAR 2020 (award badge, top left; small print partly illegible)"
+     ],
+     "summary": "Vertical portrait ad for the Ford Ranger Plug-In Hybrid promoting a 72-hour test drive. The photo shows an orange Ranger on a misty, wet landscape, with a bold blue headline \"DO MORE. BOOK A 72HR TEST DRIVE.\" on black below. Badges for the 2026 Ford PHEV and a Which? award appear top left, and a UK-specification disclaimer and the READY SET Ford logo sit at the bottom. The supplied ad copy (\"Take the road less paved...\") and the \"Book Now\" CTA do not appear in the image itself, so they may be in the surrounding placement rather than the creative.",
+     "visual_details": [
+      "Orange Ford Ranger pickup truck in three-quarter front view, positioned left of centre on a wet, reflective dark surface",
+      "Misty, overcast green hillside and mountain landscape behind the vehicle",
+      "Pale, grey sky with low cloud",
+      "Upper section is a photograph; lower section is a solid black panel with the text",
+      "Large bold blue sans-serif headline spanning the width of the black panel",
+      "Ford Ranger wordmark and model name in white, left-aligned below the headline",
+      "READY SET Ford logo in white, right-aligned",
+      "Circular 2026 Ford PHEV badge and rectangular Which? Car of the Year award badge overlaid on the top-left of the photo",
+      "Vertical portrait layout, approximately 9:16 proportions"
+     ]
+    },
+    {
+     "ad_id": "ad_76",
+     "on_screen_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC",
+      "Renault diamond logo (no words)"
+     ],
+     "summary": "A vertical still ad for the Renault Kangoo E-Tech Electric van. A white panel van is shown in a sunny, urban-style setting with a green wall and blue building, with the headline 'RENAULT KANGOO E-TECH ELECTRIC' in the upper left and the Renault diamond logo in the lower right. The supplied ad copy (fleet test-drive offer) and 'Book Now' CTA are not visible in the image itself; they come from the separate ad copy provided.",
+     "visual_details": [
+      "White Renault Kangoo E-Tech Electric panel van, front three-quarter view angled toward the right",
+      "Van shows front grille, LED headlight signature, alloy wheel, and side sliding door panel",
+      "Bright sunlit scene with a dark asphalt foreground and long shadows",
+      "Green wall on the left edge and a blue-painted brick building with a dark window on the right",
+      "Clear blue sky at the top of the frame",
+      "Large white outlined Renault diamond logo placed in the lower right-center",
+      "White sans-serif headline text in the upper left over the green wall area",
+      "Portrait (vertical) format, roughly 9:16"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.0
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_257"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": false,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 33.33
+     },
+     "spend_usd": 120.0
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.32
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_257"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.64
+     },
+     "spend_usd": 120.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Renault dealer group needs a brief for one new still-image ad for Greater London. What should a small-fleet owner see in the image, and what should the ad say? Review Renault’s existing ads and Ford Pro UK’s creative. Explain which detail is worth borrowing and how the idea might help bring buyers to an eligible Kangoo E-Tech test drive. Give your spend recommendation for the current ads separately. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 25
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Brief a new still image that shows the Renault Kangoo E-Tech in the buyer's real working setting, with a headline that names the qualifying step.",
+    "reason": "Ford Pro UK ad_77 opens with the short, direct line \"Take the road less paved.\" and shows its truck on a real working landscape, which suggests a clear opening line can help small-fleet buyers picture the van at work and book an eligible test drive."
+   }
+  ],
+  "rationale": "Fund ad_76 in Greater London with $130 and leave $25 unallocated, since no other eligible option can absorb it. Ad_76 delivered $6.32 per qualifying test drive across 19 outcomes, beating ad_75's $10.00, and its 13.64% dealer no-show rate meets the 18% limit where ad_75's 33.33% fails. The trap to avoid is Ford Pro UK's 2.12% click rate in ad_77: it ran a different flight and offer, so treat it as an idea source, not a target. For the new still image, a small-fleet owner should see the Kangoo E-Tech in a real working setting, with a headline that names the test-drive step."
+ }
+}

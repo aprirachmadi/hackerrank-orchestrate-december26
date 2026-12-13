@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_519",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_24",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_984"
+     }
+    }
+   ],
+   "as_of": "2026-02-21",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-24",
+   "draft_rationale_from_code": "Fund ad_24 in the United States with $140 ($2.73 per download, failed guide delivery rate 6.35%). It beats ad_25 in Canada, which also meets the limit but costs $3.49 per download.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.73
+     },
+     "qualifying_outcomes": 138,
+     "scope": {
+      "scope_id": "scope_984"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.35
+     },
+     "spend_usd": 376.56
+    },
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.18
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_985"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 376.56
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.49
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_986"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.77
+     },
+     "spend_usd": 376.56
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for unique intended PDF downloads? Explain which breakdown matters. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_24 in the United States with the full $140 budget. It had the lowest cost per download at $2.73 across 138 qualifying outcomes, and its failed guide delivery rate of 6.35% is under the 8% limit. The trap to avoid is ad_24 in the second region, which costs $4.18 per download, and ad_25 in Canada, which also meets the limit but costs $3.49 per download. The United States breakdown matters most, because spend should go where confirmed unique intended guide downloads are cheapest while failed delivery stays within the limit."
+ }
+}

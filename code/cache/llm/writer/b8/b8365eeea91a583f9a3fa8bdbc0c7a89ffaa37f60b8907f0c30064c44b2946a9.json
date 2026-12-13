@@ -1,0 +1,93 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_513",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-07-24",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-26",
+   "draft_rationale_from_code": "Hold the full $135 for now: no eligible option clears the paid pickup cancellation rate limit (at or below 8%) with settled results and room to spend. ad_102 is held back because what played does not meet that note: The still shows only a Da Hong Pao oolong tiramisu tea cup with a cocoa-dusted cap and a Da Hong Pao tea swatch; no matcha presentation and no…. ad_101 in Los Angeles is cheaper at $5.33 per order, but its paid pickup cancellation rate is 8.91%, outside the limit.",
+   "media": [
+    {
+     "ad_id": "ad_101",
+     "evidence": "Both matcha presentations appear together: the left cup labeled 'tea'ramisu Matcha Latte' has a green-topped foam, and the right cup labeled 'with Cap' is matcha with a brown cap, with no oolong artwork shown.",
+     "requirement": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+     "scope_id": "scope_1323",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_102",
+     "evidence": "The still shows only a Da Hong Pao oolong tiramisu tea cup with a cocoa-dusted cap and a Da Hong Pao tea swatch; no matcha presentation and no green-topped cup appear.",
+     "requirement": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement.",
+     "scope_id": "scope_1323",
+     "timestamp": "",
+     "verdict": "fail"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.33
+     },
+     "qualifying_outcomes": 138,
+     "scope": {
+      "scope_id": "scope_1323"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 736.08
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.33
+     },
+     "qualifying_outcomes": 138,
+     "scope": {
+      "scope_id": "scope_1323"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.91
+     },
+     "spend_usd": 736.08
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "LA wants to fill a CHAGEE pickup slot with the inventory-approved product card. Identify the matching image, check the latest closed cancellation cohort, and say what we can actually reserve today. If the placement is blocked, tell the designer what to preserve for a later approved run. Credit each paid featured-drink order once after fulfillment.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 135
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Hold the full $135 today and fund no ads. Neither ad_101 nor ad_102 is ready: ad_101 shows both matcha cups, including the green-topped one, but its paid pickup cancellation rate is 8.91%, above the 8% limit. ad_102 meets that limit at 5.88% but shows only oolong artwork, which this placement excludes, even though both ads report a $5.33 cost per order. For a later approved run, the designer should keep both matcha cups together in one frame, including the green-topped foam cup, and leave out oolong-only artwork."
+ }
+}

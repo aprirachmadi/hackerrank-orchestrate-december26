@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_207",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_131",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_1394"
+     }
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_1395"
+     }
+    }
+   ],
+   "as_of": "2026-08-25",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_131",
+      "ad_131 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per verified first sandbox campaign published and first sandbox publish failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “should the draft-to-publish step appear before the high-level benefit?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_131",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (should the draft-to-publish step appear before the high-level benefit) and keep the rest of ad_131 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "should the draft-to-publish step appear before the high-level benefit?",
+     "source_id": "ad_131"
+    }
+   ],
+   "decision_deadline": "2026-08-28",
+   "draft_rationale_from_code": "Fund ad_131 in Texas with $70 ($5.82 per published campaign, first sandbox publish failure rate 8.33%) and ad_132 in New York with $35 ($8.15 per published campaign, first sandbox publish failure rate 6.94%). The other $15 stays unallocated because the shared $105 cap on ad_131 and ad_132 is used up. The draft test (“should the draft-to-publish step appear before the high-level benefit?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_131 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.82
+     },
+     "qualifying_outcomes": 126,
+     "scope": {
+      "scope_id": "scope_1394"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 733.8
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.15
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_1395"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.94
+     },
+     "spend_usd": 733.8
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $120 left. How many dollars can go into next week’s budget to support verified first sandbox campaigns published, and how would you test the second variant later? The shared cap covers ad_131 and ad_132 together. The shared cap published and effective on 2026-08-18 was $128. The shared cap published and effective on 2026-08-24 is $105. The draft creative question is ‘should the draft-to-publish step appear before the high-level benefit?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the placement of the draft-to-publish step, so it appears before the high-level benefit in ad_131, and keep everything else in ad_131 fixed, as asked in “should the draft-to-publish step appear before the high-level benefit?”.",
+    "reason": "It answers the draft question directly and isolates a single change."
+   }
+  ],
+  "rationale": "Put $105 into next week's budget: $70 for ad_131 in Texas and $35 for ad_132 in New York, under the current shared cap of $105 effective 2026-08-24, which replaces the older $128 cap. The remaining $15 of the $120 stays unallocated. Ad_131 has the lower cost per verified first sandbox campaign published at $5.82 versus $8.15 for ad_132, and both keep the first sandbox publish failure rate under the 10% limit (8.33% and 6.94%). Hold the draft creative test until it is approved. Then run it as a two-arm test on ad_131, changing only the draft question's element, and switch only if cost per published campaign falls while the failure rate stays at or below 10%."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_422",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_01",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_547"
+     }
+    }
+   ],
+   "as_of": "2026-01-27",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-30",
+   "draft_rationale_from_code": "Fund ad_01 in New York City with $120 ($4.18 per kit request, kit eligibility rejection rate 9.52%). ad_01 has 20 confirmed kit requests, above the 9 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.18
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_547"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.52
+     },
+     "spend_usd": 83.53
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.59
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_547"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.88
+     },
+     "spend_usd": 83.53
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the last $120 today to ad_01 in New York City. It produced 20 confirmed eligible kit requests at $4.18 each, clearing the 9-request minimum, and its kit eligibility rejection rate of 9.52% is within the 12% limit. We passed on ad_05, which cost $7.59 per kit request with 11 confirmed requests and a 9.88% rejection rate, so it was the costlier option. No further test is proposed, and the decision is ready before the 2026-01-30 booking deadline."
+ }
+}

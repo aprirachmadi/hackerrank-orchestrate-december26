@@ -1,0 +1,19 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Schedule a test post\nOpen on the calendar\nCTA: Schedule a test post",
+  "media": []
+ },
+ "result": {
+  "on_screen_text": [
+   "Schedule a test post",
+   "Open on the calendar",
+   "Schedule a test post (CTA)"
+  ],
+  "summary": "Text-only ad unit with the copy \"Schedule a test post\" and \"Open on the calendar\" and a call-to-action button reading \"Schedule a test post.\" No visual elements were provided, so no product, colours, people, framing, or UI can be described.",
+  "visual_details": [
+   "None. The creative is text-only, with no image or video supplied."
+  ]
+ }
+}

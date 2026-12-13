@@ -1,0 +1,31 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Open the assigned starter repository, run the tests, then submit your first review.\nCTA: Open the starter exercise",
+  "media": [
+   {
+    "file": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55
+    ],
+    "md5": "deffc8124b7965b4861a97f6b418da3d",
+    "window": [
+     0,
+     2900
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The dialogue teaser slot requires the green-sweater discussion shot with the laptop out of frame. The account cleared the interview excerpt for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames show a man in an olive-green sweater seated in a conversational setting, with an empty wooden table in the foreground and no laptop visible.",
+  "timestamp": "00:00.1",
+  "verdict": "pass"
+ }
+}

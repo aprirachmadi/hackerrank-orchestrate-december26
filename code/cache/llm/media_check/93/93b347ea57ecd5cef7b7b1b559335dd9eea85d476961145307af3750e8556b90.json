@@ -1,0 +1,36 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Explore what you can do on the Galaxy Z Fold8.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05
+    ],
+    "md5": "61dbc0ba730689a4609d10d3d586ae75",
+    "window": [
+     0,
+     5200
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The on-screen text \"SAMSUNG presents\" is clearly visible over the cast on the sofa in the opening frames.",
+  "timestamp": "00:00.1",
+  "verdict": "pass"
+ }
+}

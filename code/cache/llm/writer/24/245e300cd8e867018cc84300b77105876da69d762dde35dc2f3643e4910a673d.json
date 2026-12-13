@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_302",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_117",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_229"
+     }
+    }
+   ],
+   "as_of": "2026-07-17",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_302",
+     "finding": "Arm_01 (ad_117) spent $896.07 for 84 qualifying outcomes ($10.67 each); 55 of 590 = 9.32%, which meets the 10% limit. Arm_02 (ad_181) spent $896.07 for 147 qualifying outcomes ($6.10 each); eligible soundgear clips return rate is pending.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_117 copy",
+      "ad_117 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible soundgear clips order and eligible soundgear clips return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_117",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+     "source_id": "ad_117"
+    }
+   ],
+   "decision_deadline": "2026-07-20",
+   "draft_rationale_from_code": "Fund ad_117 in California with $150 ($10.67 per order, Soundgear Clips return rate 9.32%). The completed test ($10.67 versus $6.10 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_117 copy against ad_117 with one rewritten line. ad_181 in California can’t be funded yet because its Soundgear Clips return rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_117",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.67
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_229"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.32
+     },
+     "spend_usd": 896.07
+    },
+    {
+     "ad_variant_id": "ad_181",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.1
+     },
+     "qualifying_outcomes": 147,
+     "scope": {
+      "scope_id": "scope_229"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": null,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 896.07
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Review the A/B report for retained Soundgear Clips orders. Can the team apply the proposed creative edit in California before the next flight? Count paid, fulfilled Soundgear Clips orders that customers keep through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\" in ad_117 so it names the qualifying step directly, and keep everything else fixed.",
+    "reason": "This isolates the copy as the only change, so any result can be credited to the rewritten line."
+   }
+  ],
+  "rationale": "Fund ad_117 in California with $150, since it delivered $10.67 per order and an eligible Soundgear Clips return rate of 9.32%, which meets the 10% limit. Ad_181 looks cheaper at $6.10 per order, but its return rate is still pending, so it cannot be funded yet. The completed test changed only the opening line of copy, so the $10.67 versus $6.10 gap can be credited to that line. The proposed one-line copy edit cannot be applied before the next flight, because it must run and settle first, and the decision is due 2026-07-20."
+ }
+}

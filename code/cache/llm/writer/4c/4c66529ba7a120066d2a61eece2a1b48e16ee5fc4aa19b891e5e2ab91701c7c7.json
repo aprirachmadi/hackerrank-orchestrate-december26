@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_244",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_150",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_146"
+     }
+    }
+   ],
+   "as_of": "2026-02-21",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_244",
+     "finding": "Arm_01 (ad_24) spent $484.32 for 72 qualifying outcomes ($6.73 each); 28 of 376 = 7.45%, which meets the 8% limit. Arm_02 (ad_150) spent $484.32 for 156 qualifying outcomes ($3.10 each); 40 of 585 = 6.84%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy",
+      "CTA “Download” versus “Learn More”"
+     ]
+    },
+    {
+     "arms": [
+      "ad_24 as it ran",
+      "ad_24 with only the opening line of copy changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the opening line of copy only if it lowers cost per unique confirmed intended guide download with failed guide delivery rate at or below 8% after both arms settle.",
+     "held_fixed": [
+      "CTA “Download”",
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-24",
+   "draft_rationale_from_code": "Fund ad_150 in the United States with $140 ($3.10 per download, failed guide delivery rate 6.84%). The completed test ($6.73 versus $3.10 per download) changed the opening line of copy and also the CTA (“Download” versus “Learn More”), so the result can’t be credited to one edit. It can be repeated only in eligible markets (United States); Canada is not eligible. Next, test the opening line of copy on its own: ad_24 as it ran against ad_24 with only the opening line of copy changed.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.73
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_146"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.45
+     },
+     "spend_usd": 484.32
+    },
+    {
+     "ad_variant_id": "ad_150",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.1
+     },
+     "qualifying_outcomes": 156,
+     "scope": {
+      "scope_id": "scope_146"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.84
+     },
+     "spend_usd": 484.32
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in unique intended PDF downloads. What can we claim and where could we repeat it? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_150 in the United States with the full $140. It delivered $3.10 per download versus $6.73 for ad_24, and both ads met the 8% failed guide delivery limit (6.84% and 7.45%). We can't credit one creative edit, because the test changed both the opening line and the CTA (“Download” versus “Learn More”), and the result can repeat only in the United States, as Canada is not eligible. Next, run ad_24 as it ran against ad_24 with only the opening line changed, keeping the “Download” CTA, and credit the line only if cost per unique confirmed intended guide download falls while failed guide delivery stays at or below 8%."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_295",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_01",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_828"
+     }
+    }
+   ],
+   "as_of": "2026-01-30",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-02",
+   "draft_rationale_from_code": "Fund ad_01 in New York City with $120 ($3.71 per kit request, kit eligibility rejection rate 9.24%). ad_05 in New York City looks cheaper at $3 per kit request, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.71
+     },
+     "qualifying_outcomes": 119,
+     "scope": {
+      "scope_id": "scope_828"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.24
+     },
+     "spend_usd": 441.21
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.0
+     },
+     "qualifying_outcomes": 63,
+     "scope": {
+      "scope_id": "scope_828"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.59
+     },
+     "spend_usd": 441.21
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for verified eligible kit requests? Explain which breakdown matters. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_01 in New York City with the full $120 budget. It delivered the lowest cost per outcome at $3.71 across 119 qualifying outcomes, and its kit eligibility rejection rate of 9.24% is within the 12% limit. The trap to avoid is ad_05, which the confirmed eligible figures put at $7.00 per outcome across 63 outcomes, well above ad_01. Both ads had $441.21 in spend, so the comparison is fair, and each of the 119 confirmed eligible wall-anchoring kit requests is counted once. No test is proposed."
+ }
+}

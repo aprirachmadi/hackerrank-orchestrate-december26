@@ -1,0 +1,33 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: See how JBL Soundgear Clips sit on the ear during an everyday workout.\nCTA: Shop now",
+  "media": [
+   {
+    "file": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "frames": [
+     0.45,
+     0.95,
+     1.45,
+     1.95,
+     2.45,
+     2.95,
+     3.45,
+     3.95
+    ],
+    "md5": "d924b78b050b4cf9b714c551685cb7a2",
+    "window": [
+     400,
+     4400
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames mainly show her facing or angled toward the camera, and the earbud at the ear looks dark purple rather than showing a visible blue open-ear clip; the closest side-on frames (02.5 and 03.0) do not make the clip position clear.",
+  "timestamp": "00:00.5–00:04.0",
+  "verdict": "fail"
+ }
+}

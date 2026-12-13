@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "md5": "8f897d455e87ab991fe7597635927743"
+   }
+  ],
+  "requirement": "Panchvati, Nashik parlour wording and storefront creative"
+ },
+ "result": {
+  "evidence": "The storefront creative and the Nashik file name and copy match, but the image's printed address is Sambhajinagar, not Panchvati, Nashik, so the location wording conflicts.",
+  "timestamp": "",
+  "verdict": "unclear"
+ }
+}

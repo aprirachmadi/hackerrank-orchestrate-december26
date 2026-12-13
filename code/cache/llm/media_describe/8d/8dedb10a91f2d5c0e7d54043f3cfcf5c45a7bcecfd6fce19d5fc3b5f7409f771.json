@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\nCTA: Book Now",
+  "media": [
+   {
+    "file": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "md5": "7e2a631a4903b56accc55400cf4e4b80"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "RENAULT KANGOO",
+   "E-TECH ELECTRIC",
+   "Renault diamond logo (no words)"
+  ],
+  "summary": "A vertical still ad for the Renault Kangoo E-Tech Electric van. A white panel van is shown in a sunny, urban-style setting with a green wall and blue building, with the headline 'RENAULT KANGOO E-TECH ELECTRIC' in the upper left and the Renault diamond logo in the lower right. The supplied ad copy (fleet test-drive offer) and 'Book Now' CTA are not visible in the image itself; they come from the separate ad copy provided.",
+  "visual_details": [
+   "White Renault Kangoo E-Tech Electric panel van, front three-quarter view angled toward the right",
+   "Van shows front grille, LED headlight signature, alloy wheel, and side sliding door panel",
+   "Bright sunlit scene with a dark asphalt foreground and long shadows",
+   "Green wall on the left edge and a blue-painted brick building with a dark window on the right",
+   "Clear blue sky at the top of the frame",
+   "Large white outlined Renault diamond logo placed in the lower right-center",
+   "White sans-serif headline text in the upper left over the green wall area",
+   "Portrait (vertical) format, roughly 9:16"
+  ]
+ }
+}

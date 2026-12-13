@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_147",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_391"
+     }
+    }
+   ],
+   "as_of": "2026-01-17",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-21",
+   "draft_rationale_from_code": "Fund ad_55 in the Northeast with $130 ($5.49 per demo, qualified demo no-show rate 18%). ad_54 in the West Coast looks cheaper at $3.84 per demo, but that scope isn’t eligible, so only the eligible breakdown counts. ad_54 in the Northeast is cheaper at $4.05 per demo, but its qualified demo no-show rate is 21%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.05
+     },
+     "qualifying_outcomes": 76,
+     "scope": {
+      "scope_id": "scope_391"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": false,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 21.0
+     },
+     "spend_usd": 307.44
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.49
+     },
+     "qualifying_outcomes": 56,
+     "scope": {
+      "scope_id": "scope_391"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.0
+     },
+     "spend_usd": 307.44
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $130 when the client is optimizing for attended qualified demos and caps the qualified demo no-show rate at 20%? Count one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_55 in the Northeast with the full $130. It costs $5.49 per attended qualified Token Spend Management demo and has an 18% qualified demo no-show rate, under the 20% cap. The trap is ad_54 in the Northeast, which looks cheaper at $4.05 per demo but has a 21% no-show rate and fails the cap. ad_54 in the West Coast is also excluded because that region is not eligible."
+ }
+}

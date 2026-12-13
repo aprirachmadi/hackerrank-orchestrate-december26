@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_135",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_61",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_384"
+     }
+    }
+   ],
+   "as_of": "2026-04-09",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-12",
+   "draft_rationale_from_code": "Fund ad_61 in US Eastern with $135 ($5.72 per cross-post, two-channel publication failure rate 9.3%). Announcements scheduled are earlier steps that include people who never finish, so the budget follows the final cross-post count.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.48
+     },
+     "qualifying_outcomes": 52,
+     "scope": {
+      "scope_id": "scope_384"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.38
+     },
+     "spend_usd": 388.88
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.72
+     },
+     "qualifying_outcomes": 68,
+     "scope": {
+      "scope_id": "scope_384"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.3
+     },
+     "spend_usd": 388.88
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks why announcements scheduled and the final result disagree. Where should the next $135 go? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_61 in US Eastern with the full $135. It produced a confirmed two-channel cross-post for $5.72 each, compared with $7.48 for ad_58, and its two-channel publication failure rate of 9.3% stays under the 12% limit. Your scheduled and final numbers disagree because scheduled announcements include people who never finish, so the budget follows the final confirmed cross-post count, where a workspace only counts once its first announcement is confirmed live on both assigned channels."
+ }
+}

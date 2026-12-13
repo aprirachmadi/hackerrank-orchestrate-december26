@@ -1,0 +1,23 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your current phone model and condition for an eligible trade-in estimate.\nCTA: Check trade-in value",
+  "media": [
+   {
+    "file": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "md5": "04c55a1b2a62f4ac77f26112e25c4450"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [],
+  "summary": "A clean studio product shot of a silver iPhone (back and front) on white, with no text in the image itself. The ad copy invites viewers to check their current phone model and condition for an eligible trade-in estimate, with the call to action 'Check trade-in value'.",
+  "visual_details": [
+   "Still product image on a plain white studio background, with two silver iPhones shown side by side, one back-facing and one front-facing, slightly overlapping.",
+   "Left phone, back view: silver/white finish, a triple rear camera module with three lenses in a triangular arrangement, a small flash, a small sensor, and a centred white Apple logo.",
+   "Right phone, front view: black Dynamic Island cutout at the top of the display and a bezel-less white screen showing an abstract wallpaper of white curved, layered shapes.",
+   "Soft, even studio lighting with subtle reflections on the metal edges. Centred, straight-on framing with no people, props, or UI overlays beyond the phone screens."
+  ]
+ }
+}

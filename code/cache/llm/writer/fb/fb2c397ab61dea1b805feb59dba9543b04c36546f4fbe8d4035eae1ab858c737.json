@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_261",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_05",
+     "allocation_usd": 60,
+     "scope": {
+      "scope_id": "scope_804"
+     }
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_805"
+     }
+    }
+   ],
+   "as_of": "2026-01-28",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-31",
+   "draft_rationale_from_code": "Fund ad_05 in New York City with $60 ($3.13 per kit request, kit eligibility rejection rate 9.38%) and ad_05 in Chicago with $35 ($5.81 per kit request, kit eligibility rejection rate 9.73%). The other $25 stays unallocated because ad_05 is capped at $60 by its current ad limit and Chicago is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.38
+     },
+     "qualifying_outcomes": 75,
+     "scope": {
+      "scope_id": "scope_804"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.46
+     },
+     "spend_usd": 328.35
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.13
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_804"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.38
+     },
+     "spend_usd": 328.35
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.81
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_805"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.73
+     },
+     "spend_usd": 348.9
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 25
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_05 in New York City with $60 and in Chicago with $35, leaving $25 unallocated. ad_05 has the lowest cost per outcome in New York City at $3.13 across 105 verified eligible kit requests, versus $4.38 for ad_01 across 75. The Chicago placement costs $5.81 per outcome, but it still meets the 12% rejection limit at 9.73%, so it earns its $35 share. The $25 has no eligible home: ad_05 is capped at $60 by its current ad limit, Chicago is capped at $35, and ad_01 is not funded."
+ }
+}

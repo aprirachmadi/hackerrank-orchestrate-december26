@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "md5": "7c96649cfb93ddac7f23788382b8f6cd"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The served ad copy is in Telugu and explains the offer: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి...' (New to Flipkart? See the first-order offer in the app...).",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

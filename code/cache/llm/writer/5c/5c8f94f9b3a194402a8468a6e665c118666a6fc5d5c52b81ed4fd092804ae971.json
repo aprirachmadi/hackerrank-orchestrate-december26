@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_522",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_93",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_600"
+     }
+    }
+   ],
+   "as_of": "2026-09-23",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-26",
+   "draft_rationale_from_code": "Fund ad_93 in California with $62 ($8.20 per order, Air Monarch IV return rate 7.69%). The other $63 stays unallocated because ad_93 is capped at $62 by its current ad limit, and no other eligible option can take the rest. ad_92 in California can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_600"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.89
+     },
+     "spend_usd": 81.98
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.2
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_600"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 81.98
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 63
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_93 in California with $62 today and leave the other $63 unallocated, so we cannot commit the full $125 yet. Ad_93 has 10 confirmed retained Air Monarch IV orders at an $8.20 cost per order and a 7.69% return rate, under the 10% limit, clearing the 8-outcome bar. Ad_92 in California stays unfunded because its cost per order is still pending at the cutoff, and ad_93 is capped at $62 by its current ad limit."
+ }
+}

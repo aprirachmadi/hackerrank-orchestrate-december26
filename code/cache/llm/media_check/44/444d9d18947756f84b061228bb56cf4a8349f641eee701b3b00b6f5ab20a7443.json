@@ -1,0 +1,36 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Build the assigned starter workflow, check that it works, and verify the URL after you publish.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05
+    ],
+    "md5": "2597aa51ef9ae1b442caa4022fc9fd5c",
+    "window": [
+     0,
+     5200
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames show only the prompt being typed, ending with 'Create a shared shift schedule with attendance and leave' and a send cursor; no populated weekly shift schedule appears.",
+  "timestamp": "00:05.0",
+  "verdict": "fail"
+ }
+}

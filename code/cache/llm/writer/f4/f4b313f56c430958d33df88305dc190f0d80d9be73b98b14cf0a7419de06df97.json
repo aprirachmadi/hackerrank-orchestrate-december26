@@ -1,0 +1,119 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_571",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 67,
+     "scope": {
+      "scope_id": "scope_628"
+     }
+    }
+   ],
+   "as_of": "2026-12-09",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_21 copy",
+      "ad_21 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per confirmed eligible gift claim and rejected eligible area claim rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_21",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+     "source_id": "ad_21"
+    }
+   ],
+   "decision_deadline": "2026-12-11",
+   "draft_rationale_from_code": "Fund ad_23 in Greater London with $67 ($8.80 per gift claim, rejected eligible area claim rate 6.06%). The other $68 stays unallocated because ad_23 is capped at $67 by its current ad limit, and no other eligible option can take the rest. ad_21 has a settled count of zero, so the follow-up creative test on ad_21 should go ahead. Next, test one line of ad copy on its own: current ad_21 copy against ad_21 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "unavailable",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": 0,
+     "scope": {
+      "scope_id": "scope_628"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.97
+     },
+     "spend_usd": 444.6
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.8
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_628"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.06
+     },
+     "spend_usd": 528.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 68
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad copy line \"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\" so it names the qualifying step directly, keeping everything else in ad_21 fixed.",
+    "reason": "This makes the copy the only change, so any difference in results can be attributed to that line."
+   }
+  ],
+  "rationale": "Fund ad_23 in Greater London with $67 and leave the other $68 unallocated, since its current ad limit caps it at $67 and no other eligible option can absorb the rest. It produced 60 confirmed eligible gift claims at $8.80 each, with a rejected eligible area claim rate of 6.06%, inside the 8% limit. Ad_21's launch is not yet a verdict on its copy, since it has zero settled confirmed claims after $444.60 spend. Run the follow-up test on ad_21 with one rewritten line against the current copy, and switch only if cost per confirmed eligible gift claim falls while the rejected eligible area claim rate stays at or below 8% after both arms settle, with a decision by 2026-12-11."
+ }
+}

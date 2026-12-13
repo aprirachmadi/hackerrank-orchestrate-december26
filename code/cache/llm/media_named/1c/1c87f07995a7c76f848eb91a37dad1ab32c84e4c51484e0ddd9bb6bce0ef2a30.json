@@ -1,0 +1,46 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\nCTA: Check availability",
+  "media": [
+   {
+    "file": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "frames": [
+     0.05,
+     0.6,
+     1.15,
+     1.69,
+     2.24,
+     2.79,
+     3.34,
+     3.88,
+     4.43,
+     4.98,
+     5.53,
+     6.07,
+     6.62,
+     7.17,
+     7.72,
+     8.26,
+     8.81,
+     9.36,
+     9.91,
+     10.45,
+     11.0,
+     11.55,
+     12.1,
+     12.64
+    ],
+    "md5": "43664256ec2e4d8e3265bec9b88a7824",
+    "window": null
+   }
+  ],
+  "requirement": "QuietComfort Coastal Collection headphones creative"
+ },
+ "result": {
+  "evidence": "The video shows the Bose QuietComfort Headphones in the light blue Coastal limited-edition colorway with the COASTAL LIMITED-EDITION COLLECTION title card, matching the file name, ad copy, and named package.",
+  "timestamp": "00:00.1",
+  "verdict": "pass"
+ }
+}

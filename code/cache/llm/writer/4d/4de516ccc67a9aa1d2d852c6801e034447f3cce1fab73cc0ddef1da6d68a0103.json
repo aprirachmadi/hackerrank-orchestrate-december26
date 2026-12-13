@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_586",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_75",
+     "allocation_usd": 139,
+     "scope": {
+      "scope_id": "scope_638"
+     }
+    }
+   ],
+   "as_of": "2026-04-24",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-28",
+   "draft_rationale_from_code": "Fund ad_75 in Greater London with $139 (29 projected test drives, dealer no-show rate 15.66%). The other $16 stays unallocated because ad_75 is capped at $139 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 96
+     },
+     "projected_outcomes": 29,
+     "qualifying_outcomes": 96,
+     "scope": {
+      "scope_id": "scope_638"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.66
+     },
+     "spend_usd": 454.8
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 120
+     },
+     "projected_outcomes": 19,
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_638"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.31
+     },
+     "spend_usd": 454.8
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "The Renault dealer group wants more attended test drives in Greater London. Which of the two fixed reservations yields the larger qualifying count while respecting the no-show ceiling? Credit an eligible business once it attends a test drive in the featured electric trim. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 16
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_75 in Greater London with $139 and leave the remaining $16 unallocated, since no other option can use it. It projects 29 attended electric Kangoo test drives, the most of the two fixed reservations, and its dealer no-show rate of 15.66% is under the 18% ceiling. The trap is ad_76: it has more confirmed outcomes (120 against 96) and a lower no-show rate of 15.31%, but scaled to its signed block it projects only 19 test drives, and only one block can be booked. Decide by 2026-04-28."
+ }
+}

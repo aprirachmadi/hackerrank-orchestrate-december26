@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_17",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_73",
+     "allocation_usd": 69,
+     "scope": {
+      "scope_id": "scope_114"
+     }
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "allocation_usd": 59,
+     "scope": {
+      "scope_id": "scope_63"
+     }
+    }
+   ],
+   "as_of": "2026-05-10",
+   "budget_usd": "128.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-12",
+   "draft_rationale_from_code": "Fund ad_73 in Parbhani with $69 ($3.11 per purchase, parlour code rejection rate 5.26%) and ad_71 in Nashik with $59 ($3.40 per purchase, parlour code rejection rate 4.76%). ad_73 in Parbhani looks cheaper at $1.88 per purchase, but that scope isn’t eligible, so only the eligible breakdown counts. ad_72 in Nashik is cheaper at $3 per purchase, but its parlour code rejection rate is 17.86%, outside the limit. ad_71 in Parbhani can’t be funded yet because its parlour code rejection rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_72",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.32
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_114"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.52
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_73",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.11
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_114"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.26
+     },
+     "spend_usd": 56.0
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.65
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_114"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": null,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 62.0
+    },
+    {
+     "ad_variant_id": "ad_74",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.08
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_114"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 66.0
+    },
+    {
+     "ad_variant_id": "ad_72",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 23,
+     "scope": {
+      "scope_id": "scope_63"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.86
+     },
+     "spend_usd": 69.0
+    },
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.4
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_63"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 68.0
+    },
+    {
+     "ad_variant_id": "ad_74",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.94
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_63"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": null,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 63.0
+    },
+    {
+     "ad_variant_id": "ad_73",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_63"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "parlour_code_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 52.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "One Amul market wants to lift the local creative straight into the other parlour's ad slot. Use the wording on the live ads and their current approval records to identify which message can travel and which placement has a hard stop. Give both city bookings using receipt-verified purchases. Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "parlour_code_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_73 in Parbhani with $69 and ad_71 in Nashik with $59, using the full $128. ad_73 costs $3.11 per purchase in Parbhani with a parlour code rejection rate of 5.26%, and ad_71 costs $3.40 per purchase in Nashik with a rate of 4.76%, both within the 12% limit. The cheaper-looking ad_72 in Nashik ($3.00) and ad_72 in Parbhani ($3.32) fail the limit at 17.86% and 18.52%, so they are ineligible, and ad_71 in Parbhani is still pending and cannot be funded. The data contains no creative wording or approval records for the ads, so I cannot confirm which message can move between the cities. The hard stop is any placement above the 12% rejection limit, such as ad_72 in either city. No test is proposed; re-check ad_71 in Parbhani before the 2026-05-12 deadline."
+ }
+}

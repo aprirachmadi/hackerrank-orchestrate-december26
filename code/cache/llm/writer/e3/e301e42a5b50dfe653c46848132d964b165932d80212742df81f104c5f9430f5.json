@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_370",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_42",
+     "allocation_usd": 80,
+     "scope": {
+      "scope_id": "scope_884"
+     }
+    }
+   ],
+   "as_of": "2026-03-25",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-28",
+   "draft_rationale_from_code": "Fund ad_42 in Texas with $80 ($5.67 per order, Fold8 return rate 4.88%). The other $80 stays unallocated because ad_42 is capped at $80 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.05
+     },
+     "qualifying_outcomes": 168,
+     "scope": {
+      "scope_id": "scope_883"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.94
+     },
+     "spend_usd": 679.84
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.67
+     },
+     "qualifying_outcomes": 120,
+     "scope": {
+      "scope_id": "scope_884"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.88
+     },
+     "spend_usd": 679.84
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for retained Fold8 switcher orders before the next operating cutoff? Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 80
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_42 in Texas with $80 before the March 28 deadline, and leave the other $80 unallocated. Ad_42 delivers retained Fold8 switcher orders at $5.67 per order, and its eligible Fold8 return rate of 4.88% is well under the 10% limit. The remaining $80 can't be used because ad_42 is capped at $80 and no other eligible option can absorb it. Ad_41 is cheaper at $4.05 per order with a 7.94% return rate, but it is not funded in this plan, so it doesn't use the extra budget. No test is proposed."
+ }
+}

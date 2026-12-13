@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_297",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_127",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_831"
+     }
+    }
+   ],
+   "as_of": "2026-05-08",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-12",
+   "draft_rationale_from_code": "Fund ad_127 in the Northeast with $160 ($6.28 per order, featured bar substitution rate 8.21%). It beats ad_128 in the Northeast, which also meets the limit but costs $5.08 per order.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.28
+     },
+     "qualifying_outcomes": 238,
+     "scope": {
+      "scope_id": "scope_831"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.21
+     },
+     "spend_usd": 1494.22
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.86
+     },
+     "qualifying_outcomes": 126,
+     "scope": {
+      "scope_id": "scope_831"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 1494.22
+    },
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 13.34
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_832"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.94
+     },
+     "spend_usd": 1494.22
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.08
+     },
+     "qualifying_outcomes": 294,
+     "scope": {
+      "scope_id": "scope_832"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.33
+     },
+     "spend_usd": 1494.22
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for retained orders containing a featured Creme Bar? Explain which breakdown matters. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_127 in the Northeast with the full $160. It delivered the lowest cost per order there, $6.28 across 238 qualifying orders, against $11.86 for ad_128, and its featured bar substitution rate of 8.21% is within the 10% limit. The overall average across both regions favors ad_128, but that hides the split: ad_128 is cheaper only in the other region, at $5.08 versus $13.34 for ad_127, so the region breakdown is what matters for this spend. Ad_128 in the Northeast also passes the limit, but it costs more per order, so it stays unfunded."
+ }
+}

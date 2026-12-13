@@ -1,0 +1,29 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "md5": "75346ac1cdad9bf1391365c01008540c"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Small vertical labels on the server panels are present but not legible at this resolution.",
+   "No headline, body copy, or CTA appears within the image itself. The ad copy and \"Learn more\" CTA were supplied separately."
+  ],
+  "summary": "A portrait-format photo of a woman with orange braids in a black top servicing a beige-and-grey server rack in a data-center setting. The image conveys hands-on AI infrastructure work. It has no text overlay, so the headline-style copy and the \"Learn more\" CTA would be added by the ad itself.",
+  "visual_details": [
+   "A woman with long auburn/orange braids, pulled back with a dark headband, in side profile facing left",
+   "She wears a fitted black long-sleeve top and a gold hoop earring, with a small green accent near her ear",
+   "Her right hand grips the edge of a beige, speckled-texture server panel while her left hand rests on the panel's side",
+   "Server racks have dark grey and black chassis with beige front panels, arranged in a vertical stack",
+   "Dark grey cylindrical vent or fan-style perforations line the rack on the left side of the frame",
+   "Portrait-orientation, medium close-up framing with a shallow depth of field that blurs the background racks",
+   "Cool, neutral lighting with a data-center or technical-facility setting"
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_552",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_63",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_1013"
+     }
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_1014"
+     }
+    }
+   ],
+   "as_of": "2026-09-16",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-18",
+   "draft_rationale_from_code": "Fund ad_63 in designated area A with $70 ($5.33 per app open, install eligibility rejection rate 2.56%) and ad_64 in designated area B with $35 ($14.15 per app open, install eligibility rejection rate 1.89%). The other $35 stays unallocated because ad_63 is capped at $70 by its current ad limit and designated area B is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.33
+     },
+     "qualifying_outcomes": 210,
+     "scope": {
+      "scope_id": "scope_1013"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.56
+     },
+     "spend_usd": 1118.74
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.88
+     },
+     "qualifying_outcomes": 126,
+     "scope": {
+      "scope_id": "scope_1013"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.61
+     },
+     "spend_usd": 1118.74
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 14.15
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_1014"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 1.89
+     },
+     "spend_usd": 1188.6
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for eligible attributed first app opens. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 35
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_63 in area A with $70, since it delivers the lowest cost per eligible first app open at $5.33 across 210 outcomes and passes the 5% install eligibility rejection limit at 2.56%. Fund ad_64 in area B with $35 at $14.15 per outcome, which also passes the limit at 1.89%. The trap is treating ad_64 as one creative with one result: in area A it costs $8.88 per outcome, so its performance depends on where it runs, and it should not be spread across areas. Hold the remaining $35 unallocated, because no other eligible option can absorb it. Decide by 2026-09-18."
+ }
+}

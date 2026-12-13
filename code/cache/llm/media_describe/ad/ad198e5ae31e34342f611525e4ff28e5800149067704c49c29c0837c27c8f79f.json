@@ -1,0 +1,44 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55
+    ],
+    "md5": "70fe72a6bd1c66d5c2642c1d7a7eaf0a",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Cadbury Secret Santa Postal Service",
+   "Cadbury Secret Santa",
+   "Send a free gift secretly",
+   "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+  ],
+  "summary": "A short vertical Cadbury Secret Santa spot for a UK Christmas promotion. A branded purple 'Postal Service' window opens to show a friendly postal worker holding a card that reads 'Send a free gift secretly', then the blind drops to reveal the campaign logo. The UK 18+ terms are shown throughout. The ad copy asks, 'What if you could send a free gift, in secret, to someone special?', with a prompt to look for a poster nearby and a 'Learn More' call to action.",
+  "visual_details": [
+   "00:00.1: Vertical (9:16) shot of a purple storefront-style window display. Sign reads 'Cadbury Secret Santa Postal Service' with a Santa face illustration holding a finger to his lips. Window blind is down, showing a large silver script 'Cadbury Secret Santa' logo with gold 'Cadbury'. Warm red and green string lights frame the window.",
+   "00:00.6: Blind is partly raised. A man in a grey gilet with a small Cadbury logo over a purple shirt and tie raises one arm in a wave. Christmas tree and shelving with purple parcels are visible behind him.",
+   "00:01.6 to 00:04.0: Man stands centred in the window, holding a purple card with white text 'Send a free gift secretly' with both hands. Shelves of purple Cadbury-branded parcels, a decorated Christmas tree and fairy lights fill the background. Subtle smile and slight gesture changes between frames.",
+   "00:05.0 to 00:05.5: Man is gone and the blind is fully down again, showing the large silver 'Cadbury Secret Santa' logo on purple. Window sill is lit white at the bottom.",
+   "Overall palette: deep purple, gold and silver accents, warm white lights. Small legal text sits in white at the bottom of every frame."
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_83",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 77,
+     "scope": {
+      "scope_id": "scope_356"
+     }
+    }
+   ],
+   "as_of": "2026-04-22",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-26",
+   "draft_rationale_from_code": "Fund ad_76 in Greater London with $77 ($11.59 per test drive, dealer no-show rate 15.93%). The other $78 stays unallocated because ad_76 is capped at $77 by its current ad limit, and no other eligible option can take the rest. ad_75’s count hasn’t settled yet, so hold the follow-up test until it does. ad_75 in Greater London can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_356"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.57
+     },
+     "spend_usd": 643.86
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.59
+     },
+     "qualifying_outcomes": 66,
+     "scope": {
+      "scope_id": "scope_356"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.93
+     },
+     "spend_usd": 764.64
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for attended eligible Kangoo E-Tech test drives. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_75 only if the current cohort has a settled count of zero. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 78
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_76 in Greater London with $77 and leave the other $78 unallocated, because ad_76 is capped at $77 by its current limit and no other eligible option can absorb the rest. It delivered $11.59 per attended test drive across 66 qualifying outcomes, with a dealer no-show rate of 15.93%, within the 18% limit. Do not launch a follow-up creative test yet: ad_75 in Greater London has no settled result, so its cost per test drive is still pending and it cannot be funded at this cutoff. Revisit ad_75 only once its count settles, and recommend a creative test only if that settled count is zero."
+ }
+}

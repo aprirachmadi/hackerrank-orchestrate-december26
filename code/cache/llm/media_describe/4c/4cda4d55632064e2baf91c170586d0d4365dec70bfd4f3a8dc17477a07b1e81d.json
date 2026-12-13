@@ -1,0 +1,67 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check delivery for your ZIP code before building your first Amazon Grocery basket.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "frames": [
+     0.05,
+     0.68,
+     1.3,
+     1.93,
+     2.55,
+     3.18,
+     3.8,
+     4.43,
+     5.06,
+     5.68,
+     6.31,
+     6.93,
+     7.56,
+     8.19,
+     8.81,
+     9.44,
+     10.06,
+     10.69,
+     11.31,
+     11.94,
+     12.57,
+     13.19,
+     13.82,
+     14.44
+    ],
+    "md5": "87d8b4b8a445c9876fc657dadaefca5c",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "amazon",
+   "Low prices, every day.",
+   "amazon grocery",
+   "Spend less. Smile more.",
+   "amazon grocery (printed on paper bags, 00:00.1 to 00:00.7)"
+  ],
+  "summary": "A lifestyle-style Amazon Grocery video ad. It opens with a woman collecting grocery bags from her doorstep and speaks to camera, then shows the Amazon app with the 'Low prices, every day.' card. Scenes of the woman with a mug and a man drinking green juice in a bright kitchen follow, and the spot closes on a static hero shot of a branded paper bag of fresh produce and bread with the tagline 'Spend less. Smile more.' The supplied ad copy ('Check delivery for your ZIP code before building your first Amazon Grocery basket.') and CTA ('Shop Now') do not appear in any of the provided frames, so they are from the brief rather than observed on screen.",
+  "visual_details": [
+   "00:00.1: Woman in dark navy long-sleeve polo with buttons, dark belt with gold oval buckle, and dark jeans stands in an open white front door. Two kraft paper bags printed 'amazon grocery' sit on a coir doormat beside a potted boxwood and a wall lantern.",
+   "00:00.7: Same woman walks toward the bags holding a small green item. Bags remain on the doorstep.",
+   "00:01.9: Close-up of the woman mid-speech, hair loose, with a dark door and white window frame behind her.",
+   "00:02.5: Woman faces camera and speaks in a medium shot, with the same navy polo and gold-buckled belt.",
+   "00:03.2: Hand holds a phone with a mint-green case. The screen shows the amazon logo and a green card reading 'Low prices, every day.' above a kraft bag of produce.",
+   "00:04.4: Same phone close-up with a slightly different angle and the same app card.",
+   "00:05.1: Woman seated at a wooden table with a white ribbed ceramic mug, sunlit window with greenery behind her, pale green cabinetry at left.",
+   "00:05.7: Same seated shot, smiling and gesturing with hands.",
+   "00:06.9: Woman holds the mug and smiles toward camera, leaning on the table.",
+   "00:07.6: Man in grey crew-neck sweatshirt holds a glass of green juice in a bright kitchen. Strawberries and sliced cucumber sit on a wooden cutting board, with a roman shade overhead.",
+   "00:08.8: Man drinks the green juice in profile, standing at the kitchen counter.",
+   "00:09.4: Same drinking shot, slightly closer.",
+   "00:10.1: Woman smiles while looking down at a white mug on the wooden table.",
+   "00:11.3: Woman sips from the white mug, looking off to the side.",
+   "00:11.9 to 00:14.4: Product hero shot. A kraft paper 'amazon grocery' bag on a wooden table holds carrots with fronds, cherry tomatoes, basil, dill, and a crusty bread loaf. A white chair and warm, dim interior are in the background. The headline 'Spend less. Smile more.' sits in white bold type above the bag. The camera is static across these frames."
+  ]
+ }
+}

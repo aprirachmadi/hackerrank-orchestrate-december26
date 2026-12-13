@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_555",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_64",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_619"
+     }
+    }
+   ],
+   "as_of": "2026-09-15",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-17",
+   "draft_rationale_from_code": "Fund ad_64 in designated area A with $70 ($9.24 per app open, install eligibility rejection rate 2%). The other $70 stays unallocated because ad_64 is capped at $70 by its current ad limit, and no other eligible option can take the rest. ad_63 in designated area A can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_63",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_619"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.31
+     },
+     "spend_usd": 110.92
+    },
+    {
+     "ad_variant_id": "ad_64",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.24
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_619"
+     },
+     "secondary": {
+      "limit": 5.0,
+      "meets_limit": true,
+      "name": "install_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.0
+     },
+     "spend_usd": 110.92
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $140 today? The client needs eligible attributed first app opens and wants a plan before the booking deadline. Require at least 10 confirmed outcomes before funding an unproven option. Count one eligible first app open following a new install attributed to the ad.",
+   "secondary_limit_pct": "5",
+   "secondary_metric": "install_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "eligible_attributed_first_app_open",
+   "unallocated_budget_usd": 70
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_64 in designated area A with $70 today and leave the other $70 unallocated, so we cannot commit the full $140 yet. ad_64 delivered eligible attributed first app opens at $9.24 each across 12 qualifying outcomes, clearing the 10-outcome minimum, and its install eligibility rejection rate of 2% sits under the 5% limit. Its current ad limit caps it at $70, and no other eligible option can absorb the rest. The trap avoided is ad_63 in the same area, which looks clean at a 2.31% rejection rate but has no confirmed cost per outcome yet, so it is not funded until its results land."
+ }
+}

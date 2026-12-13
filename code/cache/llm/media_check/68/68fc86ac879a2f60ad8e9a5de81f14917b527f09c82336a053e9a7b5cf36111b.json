@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\nCTA: Book Now",
+  "media": [
+   {
+    "file": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "md5": "7e2a631a4903b56accc55400cf4e4b80"
+   }
+  ],
+  "requirement": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation."
+ },
+ "result": {
+  "evidence": "The only trim wording on screen is the burned-in caption 'RENAULT KANGOO E-TECH ELECTRIC'; no E-Tech Electric badge or trim marking on the van itself is legible, and the note says a caption alone does not establish trim.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

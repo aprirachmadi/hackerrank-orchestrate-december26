@@ -1,0 +1,33 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55
+    ],
+    "md5": "4adb322dfdea67461ebb863e3e6bba05",
+    "window": [
+     0,
+     3900
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. Publisher clearance now requires a visible working pickup-time selector. The full-length presentation is approved for this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames show a woman holding a green drink and a hand holding a phone with its screen turned away from the camera, with the text \"Order ahead in the app\"; no pickup-time selector is visible.",
+  "timestamp": "00:03.5",
+  "verdict": "fail"
+ }
+}

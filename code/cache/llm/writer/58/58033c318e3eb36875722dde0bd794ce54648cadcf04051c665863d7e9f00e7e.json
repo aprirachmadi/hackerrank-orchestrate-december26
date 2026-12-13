@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_235",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_55",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_442"
+     }
+    }
+   ],
+   "as_of": "2026-01-13",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-17",
+   "draft_rationale_from_code": "Fund ad_55 in the Northeast with $65 ($9.86 per demo, qualified demo no-show rate 18.06%). The other $65 stays unallocated because ad_55 is capped at $65 by its current ad limit, and no other eligible option can take the rest. ad_54’s count hasn’t settled yet, so hold the follow-up test until it does. ad_54 in the Northeast can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_54",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_442"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 17.65
+     },
+     "spend_usd": 415.25
+    },
+    {
+     "ad_variant_id": "ad_55",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.86
+     },
+     "qualifying_outcomes": 50,
+     "scope": {
+      "scope_id": "scope_442"
+     },
+     "secondary": {
+      "limit": 20.0,
+      "meets_limit": true,
+      "name": "qualified_demo_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.06
+     },
+     "spend_usd": 493.1
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for attended qualified demos. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_54 only if the current cohort has a settled count of zero. Count one attended Token Spend Management demo per qualifying company.",
+   "secondary_limit_pct": "20",
+   "secondary_metric": "qualified_demo_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_qualified_token_spend_demo",
+   "unallocated_budget_usd": 65
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_55 in the Northeast with $65 and leave the other $65 unallocated, because ad_55 is capped at $65 by its current ad limit and no other eligible option can take the rest. It produced 50 qualifying attended Token Spend Management demos at $9.86 each, with a qualified demo no-show rate of 18.06%, under the 20% limit. The client's question about revising creative can't be settled yet: ad_54 in the Northeast has $415.25 spend but its cost per outcome is still pending, so it can't be funded or judged. Hold any follow-up creative test for ad_54 until its count settles, and recommend one only if that settled count is zero. The decision deadline is 2026-01-17."
+ }
+}

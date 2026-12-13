@@ -1,0 +1,36 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Explore what you can do on the Galaxy Z Fold8.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05
+    ],
+    "md5": "61dbc0ba730689a4609d10d3d586ae75",
+    "window": [
+     0,
+     5200
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. Product support cleared the how-it-works placement only if viewers can see a Fold8 screen explicitly labeled Quick Share. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "Across the played frames (couch scene with 'Samsung presents' and 'switchers' text, a man and woman with small phones whose screens are not legible), no Fold8 screen labeled Quick Share is visible.",
+  "timestamp": "00:00.1",
+  "verdict": "fail"
+ }
+}

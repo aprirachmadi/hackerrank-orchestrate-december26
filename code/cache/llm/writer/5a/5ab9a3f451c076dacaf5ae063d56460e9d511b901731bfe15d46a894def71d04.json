@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_573",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_113",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1340"
+     }
+    }
+   ],
+   "as_of": "2026-02-08",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-11",
+   "draft_rationale_from_code": "Fund ad_113 in the Northeast with $145 ($4.26 per project, post publish verification failure rate 7.32%). delivery_2321 ran in a Northeast scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.26
+     },
+     "qualifying_outcomes": 204,
+     "scope": {
+      "scope_id": "scope_1340"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.32
+     },
+     "spend_usd": 869.64
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.57
+     },
+     "qualifying_outcomes": 156,
+     "scope": {
+      "scope_id": "scope_1340"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.38
+     },
+     "spend_usd": 869.64
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for verified first published working projects? Use delivery_2321 as the reference extract for this review. Count one first published project per builder after its URL and prescribed workflow are verified.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "post_publish_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_113 in the Northeast with the full $145, since it delivered the lowest cost per verified working project at $4.26 across 204 qualifying outcomes, with a post publish verification failure rate of 7.32%, under the 10% limit. The past campaign report, delivery_2321, is not a usable benchmark for this client because it ran in a Northeast scope not eligible for this buy, so its numbers are context only. Ad_114 also met the limit but cost $5.57 per outcome, so it receives no budget. No further test is proposed, as this review set up no comparison."
+ }
+}

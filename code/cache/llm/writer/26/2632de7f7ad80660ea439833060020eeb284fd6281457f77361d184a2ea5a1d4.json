@@ -1,0 +1,117 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_157",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_98",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_1141"
+     }
+    }
+   ],
+   "as_of": "2026-10-16",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-20",
+   "draft_rationale_from_code": "Fund ad_98 in Colorado with $130 ($4.50 per order, seven-day uninstall rate 7.02%). The ad_98 creative that played meets the signed creative note: The ad copy matches the named first-app-order browsing wording, and the image shows a model holding a phone in a PUMA app-promotion setting,… at n/a. The placement approval requires the first app order browsing wording and visual; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_97",
+     "evidence": "The copy and file name match the app early-access first-order wording, but the image is a lifestyle shot of models with no visible app browsing screen, so the required browsing visual can't be confirmed.",
+     "requirement": "first app order browsing wording and visual",
+     "scope_id": "scope_1141",
+     "timestamp": "n/a",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_98",
+     "evidence": "The ad copy matches the named first-app-order browsing wording, and the image shows a model holding a phone in a PUMA app-promotion setting, consistent with the app-exclusive-drops file name.",
+     "requirement": "first app order browsing wording and visual",
+     "scope_id": "scope_1141",
+     "timestamp": "n/a",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_98",
+     "on_screen_text": [
+      "No text is visible in the image itself. The PUMA logo (cat mark) appears at top right, without words."
+     ],
+     "summary": "A vertical ad shows a woman in a black-and-white PUMA track jacket holding a smartphone against a purple-lit studio set. The PUMA cat logo is the only graphic element in the frame. The supplied ad copy (\"Shopping PUMA on your phone? Open the app to browse what's available and place your first app order.\") and the \"Install Now\" CTA are not visible in this still image, so they could not be verified against the creative.",
+     "visual_details": [
+      "Vertical (portrait) 9:16-style framing, shot from a low angle",
+      "Woman with hair pulled back, looking toward the camera with mouth slightly open as if speaking",
+      "Black track jacket with white side stripes and a small white PUMA logo on the chest, worn over a white top",
+      "Holding a black smartphone in one hand, with the other hand resting near the phone",
+      "Leaning on a white cube or platform",
+      "Studio set with a lavender/pink-purple backdrop, white walls, and studio lighting stands in the background",
+      "White PUMA cat logo floating at upper right"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.5
+     },
+     "qualifying_outcomes": 114,
+     "scope": {
+      "scope_id": "scope_1141"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 513.18
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.5
+     },
+     "qualifying_outcomes": 114,
+     "scope": {
+      "scope_id": "scope_1141"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.02
+     },
+     "spend_usd": 513.18
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Does moving the first-order cue earlier reduce low-intent installs? Placement approval requires the shipped creative to use first app order browsing wording and visual. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_98 in Colorado with the full $130 budget. It delivered a $4.50 cost per order and a 7.02% seven-day uninstall rate, under the 10% limit, and it is the only ad that passed the placement check for first app order browsing wording and visual. Ad_97 was marked unclear because its lifestyle image shows no app browsing screen, so it cannot be funded under the placement review. Keep ad_98 visible as shipped: a woman in a black PUMA track jacket holding a smartphone against a purple studio backdrop, with the PUMA cat logo at upper right. The data does not show whether moving the first-order cue earlier reduces low-intent installs, so no test is proposed."
+ }
+}

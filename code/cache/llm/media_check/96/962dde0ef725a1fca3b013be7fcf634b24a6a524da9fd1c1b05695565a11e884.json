@@ -1,0 +1,45 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55
+    ],
+    "md5": "4a104c2c889355e26620e2e70e449745",
+    "window": [
+     0,
+     10005
+    ]
+   }
+  ],
+  "requirement": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+ },
+ "result": {
+  "evidence": "At 00:00.1 the search line \"Search Cadbury Secret Santa\" is clearly shown, and the gift promise \"Send a free gift secretly to someone special.\" is visible, though still fading in. All frames are silent graphic artwork with no live performer.",
+  "timestamp": "00:00.1",
+  "verdict": "pass"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Find the Stack Leatherette case for your phone model and pick the colour that suits you.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "md5": "34316821746844b9e6065b65793e95ac"
+   }
+  ],
+  "requirement": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+ },
+ "result": {
+  "evidence": "The served creative is a single still image showing one dark-red case held in hand, with no multi-colour opening card and no swipe sequence, so it is a stand-alone tile that the note rules out.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

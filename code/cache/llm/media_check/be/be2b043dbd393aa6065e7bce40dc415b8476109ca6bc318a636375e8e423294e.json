@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Find the Stack Leatherette case for your phone model and pick the colour that suits you.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "md5": "34316821746844b9e6065b65793e95ac"
+   }
+  ],
+  "requirement": "The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render."
+ },
+ "result": {
+  "evidence": "A real hand holds a single dark-red Stack case with the rear camera cutout clearly visible, and only one colourway appears.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

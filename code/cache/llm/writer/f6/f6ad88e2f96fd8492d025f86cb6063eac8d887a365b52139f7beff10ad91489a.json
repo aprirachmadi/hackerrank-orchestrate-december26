@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_169",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_47",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_733"
+     }
+    }
+   ],
+   "as_of": "2026-08-22",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-25",
+   "draft_rationale_from_code": "Fund ad_47 in the Northeast with $120 ($3.68 per download, failed guide delivery rate 6.29%). It beats ad_46 in the Northeast, which also meets the limit but costs $4.55 per download.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.55
+     },
+     "qualifying_outcomes": 51,
+     "scope": {
+      "scope_id": "scope_732"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 231.81
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.59
+     },
+     "qualifying_outcomes": 27,
+     "scope": {
+      "scope_id": "scope_732"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 231.81
+    },
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.66
+     },
+     "qualifying_outcomes": 24,
+     "scope": {
+      "scope_id": "scope_733"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.63
+     },
+     "spend_usd": 231.81
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.68
+     },
+     "qualifying_outcomes": 63,
+     "scope": {
+      "scope_id": "scope_733"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.29
+     },
+     "spend_usd": 231.81
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for unique confirmed AI factory guide downloads? Explain which breakdown matters. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_47 in the Northeast with the full $120 budget. It delivers unique confirmed AI factory guide downloads at $3.68 each, versus $9.66 for ad_46 in the same region, and its failed guide delivery rate of 6.29% stays under the 8% limit. The trap is judging ad_47 on its overall average: it costs $8.59 per download in the other region, so the regional breakdown is what settles where the next spend should go. Credit goes to the first confirmed delivery of the assigned guide after an eligible click, and the decision is due by 2026-08-25."
+ }
+}

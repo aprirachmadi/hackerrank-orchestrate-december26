@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_255",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_61",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_798"
+     }
+    }
+   ],
+   "as_of": "2026-04-10",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-13",
+   "draft_rationale_from_code": "Fund ad_61 in US Eastern with $135 ($2.79 per cross-post, two-channel publication failure rate 9.88%). It beats ad_58 in US Eastern, which also meets the limit but costs $6.42 per cross-post.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.42
+     },
+     "qualifying_outcomes": 40,
+     "scope": {
+      "scope_id": "scope_798"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.38
+     },
+     "spend_usd": 256.68
+    },
+    {
+     "ad_variant_id": "ad_61",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.79
+     },
+     "qualifying_outcomes": 92,
+     "scope": {
+      "scope_id": "scope_798"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.88
+     },
+     "spend_usd": 256.68
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for first verified two-channel cross-posts? Explain which breakdown matters. A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_61 in US Eastern with the full $135 budget. It delivers each first confirmed two-channel cross-post for $2.79, compared with $6.42 for ad_58 in the same region, and both stay under the 12% publication failure limit (ad_61 at 9.88%, ad_58 at 9.38%). The region breakdown is the one that matters, because that is where the cost comparison was made and where the money goes. ad_61 also has 92 qualifying outcomes versus 40 for ad_58, so its lower cost rests on more evidence. The decision is due 2026-04-13."
+ }
+}

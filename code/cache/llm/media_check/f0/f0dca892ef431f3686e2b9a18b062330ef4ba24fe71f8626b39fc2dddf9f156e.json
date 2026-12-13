@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "md5": "7c96649cfb93ddac7f23788382b8f6cd"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The served still shows only a model in a black Nike polo with no Telugu text, and the body copy and CTA supplied are English ('New to Flipkart?... Shop Now').",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

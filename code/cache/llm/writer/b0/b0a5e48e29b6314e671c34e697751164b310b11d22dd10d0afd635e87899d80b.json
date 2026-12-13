@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_415",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_166",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_185"
+     }
+    }
+   ],
+   "as_of": "2026-12-19",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_415",
+     "finding": "Arm_01 (ad_67) spent $584.94 for 84 qualifying outcomes ($6.96 each); 42 of 576 = 7.29%, which meets the 8% limit. Arm_02 (ad_166) spent $584.94 for 138 qualifying outcomes ($4.24 each); 42 of 636 = 6.6%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_166 copy",
+      "ad_166 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled featured multipack order and stock related cancellation rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_166",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+     "source_id": "ad_166"
+    }
+   ],
+   "decision_deadline": "2026-12-22",
+   "draft_rationale_from_code": "Fund ad_166 in Greater London with $145 ($4.24 per order, stock-related cancellation rate 6.6%). The completed test ($6.96 versus $4.24 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_166 copy against ad_166 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.96
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_185"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.29
+     },
+     "spend_usd": 584.94
+    },
+    {
+     "ad_variant_id": "ad_166",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.24
+     },
+     "qualifying_outcomes": 138,
+     "scope": {
+      "scope_id": "scope_185"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.6
+     },
+     "spend_usd": 584.94
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Review the A/B report for fulfilled featured multipack orders. Can the team apply the proposed creative edit in Greater London before the next flight? Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the opening line of the ad_166 copy so it names the qualifying step directly, leaving the rest of the copy, offer and CTA unchanged.",
+    "reason": "Changing only this line makes the copy the single variable, as the current line reads: \"Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\""
+   }
+  ],
+  "rationale": "Fund ad_166 in Greater London with $145. It delivered $4.24 per fulfilled featured multipack order, versus $6.96 for ad_67, and its stock-related cancellation rate of 6.6% is under the 8% limit. The head-to-head test changed only the opening line of copy, so that line explains the gap. The rewritten line has not been tested, so it should not go live in Greater London before the next flight. Run the one-line test first, with the decision due by 2026-12-22."
+ }
+}

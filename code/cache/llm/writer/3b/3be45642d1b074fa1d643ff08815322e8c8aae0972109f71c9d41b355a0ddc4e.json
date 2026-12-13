@@ -1,0 +1,142 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_160",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_1144"
+     }
+    }
+   ],
+   "as_of": "2026-12-13",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_21 opening",
+      "ad_21 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per confirmed eligible gift claim and rejected eligible area claim rate stays at or below 8% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_21",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 2.65% click rate in delivery_2050, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Lindt ad_20 opens: “🎁🍫 Find something they'll love this Christmas.”",
+     "source_id": "ad_20"
+    }
+   ],
+   "decision_deadline": "2026-12-15",
+   "draft_rationale_from_code": "Fund ad_21 in Greater London with $135 ($8.11 per gift claim, rejected eligible area claim rate 4%). The Lindt ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “🎁🍫 Find something they'll love this Christmas.”. Next, test the opening line of copy on its own: current ad_21 opening against ad_21 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_20",
+     "on_screen_text": [
+      "Lindt",
+      "Chocolate Gifts Delivered to your Door",
+      "Lindt (faint watermark on ribbon, centre-left)",
+      "Lindt (faint watermark on ribbon, centre-right)"
+     ],
+     "summary": "A festive, product-led holiday ad for Lindt chocolate gifts. A Christmas tree wrapped in red ribbon and surrounded by wrapped gift boxes sits against a red backdrop, with the gold Lindt logo and the headline \"Chocolate Gifts Delivered to your Door\" overlaid. The image itself contains no CTA or body copy; the ad copy and \"Shop Now\" button were supplied separately and are not visible in this still.",
+     "visual_details": [
+      "Portrait-format still (about 4:5), centred composition, no people",
+      "Deep red backdrop with a red curtain on the left edge and a red wall panel on the right",
+      "Decorated Christmas tree in the centre with a gold star topper and string lights",
+      "Red satin ribbon spirals around the tree, with a Lindt watermark on it",
+      "Gold and red baubles hang from the tree; a gold ornament graphic sits beside the Lindt logo",
+      "Gold metallic Lindt script logo at top, with a gold ornamental flourish to its right",
+      "Gold headline text in a serif font, centred over the tree and ribbon",
+      "Gift boxes at the base: green boxes, a large red box with gold ribbon and bow, a gold-wrapped box with red bow, and a red-and-green box with bow",
+      "Green garland with red berries and ornaments on the right edge",
+      "Warm golden floor reflecting the lighting"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.11
+     },
+     "qualifying_outcomes": 140,
+     "scope": {
+      "scope_id": "scope_1144"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.0
+     },
+     "spend_usd": 1135.4
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.35
+     },
+     "qualifying_outcomes": 100,
+     "scope": {
+      "scope_id": "scope_1144"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.77
+     },
+     "spend_usd": 1135.4
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Lindt to set an engagement target for the next creative test? Which client spend still makes sense for confirmed free-gift claims? Use delivery_2050 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line in the style of the Lindt opening, \"🎁🍫 Find something they'll love this Christmas.\", keeping the offer, CTA and audience fixed.",
+    "reason": "The peer ad drew a 2.65% click rate in delivery_2050, but it ran a different flight and offer, so it is an idea source, not a target."
+   }
+  ],
+  "rationale": "Fund ad_21 in Greater London with the full $135, since it delivered the lower cost per confirmed eligible gift claim at $8.11 across 140 claims and kept the rejected eligible area claim rate at 4%, under the 8% limit, while ad_23 came in at $11.35. Lindt cannot set the engagement target because its ad ran a different flight and offer, so its 2.65% click rate in delivery_2050 is only an idea source. Borrow its short, direct opening line and test it against the current ad_21 opening with nothing else changed, switching only if cost per confirmed eligible gift claim falls while the rejected eligible area claim rate stays at or below 8% after both arms settle, with the decision due 2026-12-15."
+ }
+}

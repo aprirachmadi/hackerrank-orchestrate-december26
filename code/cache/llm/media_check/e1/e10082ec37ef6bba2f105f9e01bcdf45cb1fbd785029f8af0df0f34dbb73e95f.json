@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check your current phone model and condition for an eligible trade-in estimate.\nCTA: Check trade-in value",
+  "media": [
+   {
+    "file": "media/apple/android-trade-in-1059952120380116.jpg",
+    "md5": "954a190aa248a15b2f774634394792bf"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The served still shows a black iPhone front and back render, the dark device hero the note clears, with no silver device visible.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

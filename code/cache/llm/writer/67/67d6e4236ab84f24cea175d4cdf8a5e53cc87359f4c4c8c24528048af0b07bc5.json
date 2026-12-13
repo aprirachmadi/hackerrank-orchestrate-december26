@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_129",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_25",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_383"
+     }
+    }
+   ],
+   "as_of": "2026-02-18",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-21",
+   "draft_rationale_from_code": "Fund ad_25 in the United States with $70 ($9.84 per download, failed guide delivery rate 5.83%). The other $70 stays unallocated because ad_25 is capped at $70 by its current ad limit, and no other eligible option can take the rest. ad_24 in the United States can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_383"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.83
+     },
+     "spend_usd": 108.27
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.84
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_383"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.83
+     },
+     "spend_usd": 108.27
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 70
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_25 in the United States with $70 and leave the other $70 unallocated, so we cannot commit the full $140 today. ad_25 produced 11 qualifying downloads at $9.84 each, clearing the 9-outcome minimum, and its failed guide delivery rate of 5.83% is under the 8% limit. ad_25 is capped at $70 by its current ad limit, and no other eligible option can take the rest. ad_24 in the United States is not funded because its cost per outcome is still pending at the cutoff, so it can be reconsidered once its results are confirmed."
+ }
+}

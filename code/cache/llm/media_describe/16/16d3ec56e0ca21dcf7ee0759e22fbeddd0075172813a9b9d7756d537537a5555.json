@@ -1,0 +1,27 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "md5": "76d5ed9ab8aed5b1c5f387c9f632fd4f"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [],
+  "summary": "The image shows an empty, dimly lit data center aisle lined with black server racks, tan modules, and white raised flooring. It contains no text. The ad copy (\"Sizing your next AI deployment?...\") and the \"Download\" CTA were supplied in the request and do not appear within the image itself.",
+  "visual_details": [
+   "Still image of a data center aisle with black server racks in a one-point perspective that recedes to a vanishing point at the center-right",
+   "Tan or beige rectangular modules mounted on the front of several racks in the foreground",
+   "Dense rows of dark gray rack-mounted units with visible cabling, including green and colored cables near the top of the nearest racks",
+   "White perforated grid flooring (raised floor tiles) in the lower half of the frame",
+   "Overhead ceiling with recessed fluorescent light panels and exposed ceiling fixtures",
+   "Dim, desaturated gray-and-black color palette with cool lighting",
+   "No people visible in the frame",
+   "Square crop (approximately 600x600), eye-level camera angle"
+  ]
+ }
+}

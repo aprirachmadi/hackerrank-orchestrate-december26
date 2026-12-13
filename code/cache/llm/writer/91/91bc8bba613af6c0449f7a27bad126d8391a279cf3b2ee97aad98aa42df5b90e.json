@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_432",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 67,
+     "scope": {
+      "scope_id": "scope_552"
+     }
+    }
+   ],
+   "as_of": "2026-12-09",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-11",
+   "draft_rationale_from_code": "Fund ad_23 in Greater London with $67 ($8.13 per gift claim, rejected eligible area claim rate 6.06%). The other $68 stays unallocated because ad_23 is capped at $67 by its current ad limit, and no other eligible option can take the rest. ad_21’s count hasn’t settled yet, so hold the follow-up test until it does. ad_21 in Greater London can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_552"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.97
+     },
+     "spend_usd": 342.35
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.13
+     },
+     "qualifying_outcomes": 50,
+     "scope": {
+      "scope_id": "scope_552"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "rejected_eligible_area_claim_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.06
+     },
+     "spend_usd": 406.6
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client asks whether to revise the next creative after a disappointing launch for confirmed free-gift claims. What can we commit now, and what should happen to the test? Account note: Recommend a follow-up creative test for ad_21 only if the current cohort has a settled count of zero. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "rejected_eligible_area_claim_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 68
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_23 in Greater London with $67 now and leave the remaining $68 unallocated, because ad_23 is capped at $67 by its current ad limit and no other eligible option can take the rest. Ad_23 produced 50 confirmed eligible gift claims at $8.13 each, and its rejected eligible area claim rate of 6.06% is under the 8% limit. Ad_21 in Greater London can't be funded yet because its results are still pending, even though its rejected eligible area claim rate of 5.97% meets the limit. Hold any follow-up creative test for ad_21 until its count settles, and run one only if the settled count is zero, with a recheck before the 2026-12-11 deadline."
+ }
+}

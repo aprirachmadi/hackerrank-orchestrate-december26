@@ -1,0 +1,32 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/github/automate-release-notes-1123269653856922.mp4",
+    "frames": [
+     2.75,
+     3.25,
+     3.75,
+     4.25,
+     4.75,
+     5.25,
+     5.75
+    ],
+    "md5": "c4213f1d28ec699d1751e7d8311105ee",
+    "window": [
+     2700,
+     6200
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The onboarding slot needs the actual automation setup dialog and its trigger fields. Showing generated notes alone cannot fill it. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The 'New automation' setup dialog is visible with Name, Trigger ('Weekly'), Time of day ('10:00 AM') and Day of week ('Friday') fields.",
+  "timestamp": "00:03.2",
+  "verdict": "pass"
+ }
+}

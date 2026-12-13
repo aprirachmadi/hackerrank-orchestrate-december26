@@ -1,0 +1,166 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_236",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_13",
+     "allocation_usd": 105,
+     "scope": {
+      "scope_id": "scope_1179"
+     }
+    }
+   ],
+   "as_of": "2026-06-04",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "current opening",
+      "00:04–00:07.8 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first fulfilled attributed app order and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_13",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:04–00:07.8 moment.",
+     "reason": "That segment drew 244 CTA clicks from 6772 playbacks (3.60 per 100) versus 0.90 in the current opening.",
+     "reference": "00:04–00:07.8",
+     "source_id": "video-segment_451"
+    }
+   ],
+   "decision_deadline": "2026-06-06",
+   "draft_rationale_from_code": "Fund ad_13 in Seattle with $105 ($6.41 per order, seven-day uninstall rate 7.84%). The other $25 stays unallocated because ad_13 is capped at $105 by its current ad limit, and no other eligible option can take the rest. The ad_13 creative that played meets the signed creative note: \"Order ahead in the app\" appears over the phone at 00:03.0, and the pickup-time selector shows options \"ASAP in 3-6 mins\" and \"11:10-11:15\" with a… at 00:06.5. ad_12 is held back because what played does not meet that note: The served unit is text-only with no image or video, so no working pickup-time choice appears on screen; the note requires it in the video itself. The latest signed placement note (ad-limit_626) says: Keep the app order-ahead message and show a working pickup-time choice in the video itself. Those details must survive any refresh.",
+   "media": [
+    {
+     "ad_id": "ad_12",
+     "evidence": "The served unit is text-only with no image or video, so no working pickup-time choice appears on screen; the note requires it in the video itself.",
+     "requirement": "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+     "scope_id": "scope_1179",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_13",
+     "evidence": "\"Order ahead in the app\" appears over the phone at 00:03.0, and the pickup-time selector shows options \"ASAP in 3-6 mins\" and \"11:10-11:15\" with a choice highlighted at 00:06.5.",
+     "requirement": "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.",
+     "scope_id": "scope_1179",
+     "timestamp": "00:06.5",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_13",
+     "on_screen_text": [
+      "STARBUCKS® REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break? We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3-6 mins or schedule",
+      "ASAP in 3-6 mins",
+      "11:10-11:15",
+      "11:15-11:20",
+      "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details.",
+      "Download the app and join"
+     ],
+     "summary": "A vertical (9:16) Starbucks Rewards video ad in three parts: a smiling woman holding a green iced drink, a person ordering on a phone outdoors, and a coffee macro with a pickup-time picker UI. It ends on a 'Download the app and join' end card with small-print terms. The on-screen copy covers ordering ahead and choosing a pickup time at participating stores. The supplied ad copy ('On a tight break?...') and 'Install Now' CTA do not appear on screen, so they are not part of the transcribed text.",
+     "visual_details": [
+      "00:00.1: Smiling woman with shoulder-length reddish hair in a dark green knit sweater, holding up a green iced drink with a clear lid and Starbucks siren logo; green nail polish; blurred warm indoor background; dark frame edges.",
+      "00:01.1: Same woman and cup shot; headline 'Coffee break? We've got you.' added in white serif type over the dark upper area.",
+      "00:02.0: Close-up of a person in a light-wash denim jacket holding a phone in one hand with green-painted nails and a key ring with keys; outdoor setting with blurred trees and sky.",
+      "00:03.0: Same phone/keys shot with headline 'Order ahead in the app' in white serif type.",
+      "00:04.0: Macro shot of a latte-style drink with brown and cream swirls, coffee grounds and dark bubbles on the surface; warm amber tones.",
+      "00:05.0: Coffee macro background with headline 'Pick the time that works for you'; white UI card with 'Pickup time' label, dark green dropdown showing clock icon and '3-6 mins or schedule', and a 'ASAP in 3-6 mins' option below.",
+      "00:05.5: Dropdown list expands showing 'ASAP in 3-6 mins' and '11:10-11:15' options.",
+      "00:06.5: Time picker wheel with '11:10-11:15' highlighted in the centre, faded options above and below ('ASAP in 3-6 mins', '11:15-11:20').",
+      "00:07.5: Coffee macro with no headline; small-print legal line appears at the bottom.",
+      "00:08.6: Coffee macro with headline 'Download the app and join' in white serif type over a darkened, blurred background.",
+      "00:09.6: Same end card as 00:08.6, with the Starbucks Rewards wordmark and legal line still visible."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_13",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.41
+     },
+     "qualifying_outcomes": 104,
+     "scope": {
+      "scope_id": "scope_1179"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.84
+     },
+     "spend_usd": 666.32
+    },
+    {
+     "ad_variant_id": "ad_12",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.41
+     },
+     "qualifying_outcomes": 104,
+     "scope": {
+      "scope_id": "scope_1179"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.52
+     },
+     "spend_usd": 666.32
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Seattle has one pickup slot left. Which existing version can we book under the latest placement approval? Use the clip itself and the video segment report to recommend what to bring into the opening of a later test. Count only first paid app orders from attributed installs once a participating store fulfills them.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_fulfilled_attributed_app_order",
+   "unallocated_budget_usd": 25
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video with the 00:04–00:07.8 moment.",
+    "reason": "That segment drew 244 CTA clicks from 6772 playbacks (3.60 per 100) versus 0.90 in the current opening."
+   }
+  ],
+  "rationale": "Book ad_13 in Seattle for $105 and leave the remaining $25 unallocated, because its current ad limit caps it at $105. It returned $6.41 per first fulfilled attributed app order with a seven-day uninstall rate of 7.84%, under the 10% limit. The trap avoided is ad_12: it has the same $6.41 cost but is text-only with no working pickup-time choice on screen, so it fails the latest placement approval. Test next: open with the 00:04–00:07.8 moment, which drew 244 CTA clicks from 6772 playbacks (3.60 per 100) versus 0.90 for the current opening. Switch if cost per first fulfilled attributed app order falls and uninstalls stay at or below 10% after both arms settle, with a decision by 2026-06-06."
+ }
+}

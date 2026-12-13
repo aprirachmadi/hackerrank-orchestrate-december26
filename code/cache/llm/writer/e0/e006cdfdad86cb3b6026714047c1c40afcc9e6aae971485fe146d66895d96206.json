@@ -1,0 +1,101 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_171",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_68",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1151"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_68 in Greater London with $145 ($4.60 per order, stock-related cancellation rate 6%). The ad_68 creative that played meets the signed creative note: The ad copy asks viewers to check whether the featured Red Bull multipack is available from their retailer for weekend drinks, matching the named… at 00:04.5. The placement approval requires the weekend retailer availability multipack video; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_67",
+     "evidence": "The ad copy mentions a featured Red Bull multipack at a participating retailer, which matches part of the package, but nothing in the visuals, copy, or file name (festive-plans) shows weekend availability, so the theme match can't be confirmed.",
+     "requirement": "weekend retailer availability multipack video",
+     "scope_id": "scope_1151",
+     "timestamp": "00:05.5",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_68",
+     "evidence": "The ad copy asks viewers to check whether the featured Red Bull multipack is available from their retailer for weekend drinks, matching the named weekend retailer availability multipack theme, while the end card shows the two-can product.",
+     "requirement": "weekend retailer availability multipack video",
+     "scope_id": "scope_1151",
+     "timestamp": "00:04.5",
+     "verdict": "pass"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.6
+     },
+     "qualifying_outcomes": 119,
+     "scope": {
+      "scope_id": "scope_1151"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 546.98
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.6
+     },
+     "qualifying_outcomes": 119,
+     "scope": {
+      "scope_id": "scope_1151"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 546.98
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should retailer availability appear before the festive montage? Placement approval requires the shipped creative to use weekend retailer availability multipack video. Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_68 in Greater London with the full $145 budget. Both ads cost $4.60 per order from 119 qualifying outcomes, so placement review decides it: ad_68 passes the weekend retailer availability multipack check, while ad_67's match can't be confirmed and it is not funded. Ad_68's stock-related cancellation rate is 6%, within the 8% limit. Keep ad_68 visible as shipped; it already asks viewers about weekend availability at 00:04.5, so no reordering before the festive montage is needed. Count each paid order for the featured multipack once it is fulfilled."
+ }
+}

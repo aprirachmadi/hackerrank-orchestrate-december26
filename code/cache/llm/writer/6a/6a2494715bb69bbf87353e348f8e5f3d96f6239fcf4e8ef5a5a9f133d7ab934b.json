@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_440",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_29",
+     "allocation_usd": 138,
+     "scope": {
+      "scope_id": "scope_556"
+     }
+    }
+   ],
+   "as_of": "2026-03-13",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-17",
+   "draft_rationale_from_code": "Fund ad_29 in Dallas–Fort Worth with $138 (19 projected four-line switchs, number transfer failure rate 7.46%). The other $7 stays unallocated because ad_29 is capped at $138 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 88
+     },
+     "projected_outcomes": 12,
+     "qualifying_outcomes": 88,
+     "scope": {
+      "scope_id": "scope_556"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 447.08
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 64
+     },
+     "projected_outcomes": 19,
+     "qualifying_outcomes": 64,
+     "scope": {
+      "scope_id": "scope_556"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 447.08
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "The Dallas–Fort Worth AT&T team has competing activation windows and wants the higher completed-household count for this booking. Use the fixed quotes from the live account note and check the transfer failure rate. Count one eligible household after four lines are active and required number transfers settle within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 7
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_29 in Dallas–Fort Worth with $138 and leave $7 unallocated, because ad_29 is capped at $138 by its current ad limit and no other eligible option can use the rest. It projects 19 completed households for this booking, compared with 12 for ad_28, and its 7.46% number transfer failure rate passes the 10% limit. The trap avoided is ad_28's higher confirmed total of 88 outcomes, which does not carry over to this booking's quoted budget, so ad_28 is not funded."
+ }
+}

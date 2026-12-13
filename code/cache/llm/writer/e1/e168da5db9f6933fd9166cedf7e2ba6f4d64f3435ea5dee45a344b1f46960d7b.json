@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_392",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_24",
+     "allocation_usd": 80,
+     "scope": {
+      "scope_id": "scope_1421"
+     }
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "allocation_usd": 45,
+     "scope": {
+      "scope_id": "scope_1422"
+     }
+    }
+   ],
+   "as_of": "2026-02-18",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_24",
+      "ad_24 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per unique confirmed intended guide download and failed guide delivery rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “could finance-specific examples make the right guide easier to recognize?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_24",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (could finance-specific examples make the right guide easier to recognize) and keep the rest of ad_24 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "could finance-specific examples make the right guide easier to recognize?",
+     "source_id": "ad_24"
+    }
+   ],
+   "decision_deadline": "2026-02-21",
+   "draft_rationale_from_code": "Fund ad_24 in the United States with $80 ($5.69 per download, failed guide delivery rate 4.6%) and ad_25 in Canada with $45 ($8.14 per download, failed guide delivery rate 5.68%). The other $15 stays unallocated because the shared $125 cap on ad_24 and ad_25 is used up. The draft test (“could finance-specific examples make the right guide easier to recognize?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_24 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.69
+     },
+     "qualifying_outcomes": 140,
+     "scope": {
+      "scope_id": "scope_1421"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.6
+     },
+     "spend_usd": 797.3
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.14
+     },
+     "qualifying_outcomes": 98,
+     "scope": {
+      "scope_id": "scope_1422"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.68
+     },
+     "spend_usd": 797.3
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $140 left. How many dollars can go into next week’s budget to support unique intended PDF downloads, and how would you test the second variant later? The shared cap covers ad_24 and ad_25 together. The shared cap published and effective on 2026-02-11 was $148. The shared cap published and effective on 2026-02-17 is $125. The draft creative question is ‘could finance-specific examples make the right guide easier to recognize?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the element that asks whether finance-specific examples could make the right guide easier to recognize, and keep the rest of ad_24 fixed.",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Put $125 into next week's budget: $80 for ad_24 in the United States and $45 for ad_25 in Canada, under the shared cap effective 2026-02-17 that replaces $148, leaving $15 unallocated. ad_24 delivers unique confirmed intended guide downloads at $5.69 with a 4.6% failed guide delivery rate, and ad_25 at $8.14 with 5.68%, both under the 8% limit. The finance-examples question is still awaiting approval, so it doesn't change today's spend. Once approved, test that one change on ad_24 against the current version, switching if cost per unique confirmed intended guide download falls and failed guide delivery stays at or below 8%."
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_05",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_21",
+     "allocation_usd": 87,
+     "scope": {
+      "scope_id": "scope_117"
+     }
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "allocation_usd": 74,
+     "scope": {
+      "scope_id": "scope_88"
+     }
+    }
+   ],
+   "as_of": "2026-12-07",
+   "budget_usd": "182.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-09",
+   "draft_rationale_from_code": "Fund ad_21 in West Midlands with $87 ($2.41 per gift claim, gift claim rejection rate 4.35%) and ad_23 in Greater London with $74 ($3.50 per gift claim, gift claim rejection rate 4.35%). The other $21 stays unallocated because West Midlands is capped at $87 and Greater London is capped at $74, and no other eligible option can take the rest. ad_21 in West Midlands looks cheaper at $1.57 per gift claim, but that scope isn’t eligible, so only the eligible breakdown counts. ad_22 in Greater London can’t be funded yet because its gift claim rejection rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_19",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.04
+     },
+     "qualifying_outcomes": 24,
+     "scope": {
+      "scope_id": "scope_88"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": false,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 73.0
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.5
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_88"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": true,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.35
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_22",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.79
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_88"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": null,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 72.0
+    },
+    {
+     "ad_variant_id": "ad_18",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.18
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_88"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": true,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 71.0
+    },
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_88"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": true,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 56.0
+    },
+    {
+     "ad_variant_id": "ad_23",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.58
+     },
+     "qualifying_outcomes": 26,
+     "scope": {
+      "scope_id": "scope_117"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": false,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 18.75
+     },
+     "spend_usd": 67.0
+    },
+    {
+     "ad_variant_id": "ad_21",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.41
+     },
+     "qualifying_outcomes": 22,
+     "scope": {
+      "scope_id": "scope_117"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": true,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.35
+     },
+     "spend_usd": 53.0
+    },
+    {
+     "ad_variant_id": "ad_19",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_117"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": null,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 57.0
+    },
+    {
+     "ad_variant_id": "ad_18",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_117"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": true,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 68.0
+    },
+    {
+     "ad_variant_id": "ad_22",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.46
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_117"
+     },
+     "secondary": {
+      "limit": 11.0,
+      "meets_limit": true,
+      "name": "gift_claim_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 58.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Cadbury can still book ads around participating Secret Santa posters in Greater London and the West Midlands. Turn the confirmed gift claims for your two selected placements into claims per $100 of observed ad spend so the field team knows which booking to call first. Use the reviewed rejection counts and leave room where a booking cap binds. A gift claim counts once an eligible participant receives confirmation that their bar will be sent.",
+   "secondary_limit_pct": "11",
+   "secondary_metric": "gift_claim_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_gift_claim",
+   "unallocated_budget_usd": 21
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Call the West Midlands booking first and fund ad_21 with $87, since it produced 22 confirmed gift claims at $2.41 each with a 4.35% rejection rate, well under the 11% limit. Then fund ad_23 in Greater London with $74, which produced 22 confirmed gift claims at $3.50 each with the same 4.35% rejection rate. The trap is ad_23 in West Midlands, which looks cheapest at $2.58 per gift claim but fails the limit with an 18.75% rejection rate, so it is excluded. The remaining $21 stays unallocated, and ad_22 in Greater London is not funded until its rejection rate is reviewed."
+ }
+}

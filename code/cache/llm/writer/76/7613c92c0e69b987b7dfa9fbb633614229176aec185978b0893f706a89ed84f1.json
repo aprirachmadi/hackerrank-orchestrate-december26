@@ -1,0 +1,137 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_176",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_41",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1154"
+     }
+    }
+   ],
+   "as_of": "2026-03-28",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_41 opening",
+      "ad_41 with the peer-inspired opening line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the new opening lowers cost per retained eligible Fold8 switcher order and eligible fold8 return rate stays at or below 10% after both arms settle. The peer’s own numbers are not the target.",
+     "held_fixed": [
+      "media",
+      "offer",
+      "CTA",
+      "audience",
+      "placement",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_41",
+     "element": "opening line",
+     "proposed_change": "Test a short, direct opening line in the style of the peer’s first line, keeping the offer, CTA and audience fixed.",
+     "reason": "The peer ad drew a 2.16% click rate in delivery_2064, but it ran a different flight and offer, so it is an idea source, not a target.",
+     "reference": "Google Pixel ad_44 opens: “Your inner circle just got brighter.”",
+     "source_id": "ad_44"
+    }
+   ],
+   "decision_deadline": "2026-03-31",
+   "draft_rationale_from_code": "Fund ad_41 in California with $160 ($6.18 per order, Fold8 return rate 7.69%). The Google Pixel ad ran a different flight and offer, so it can’t set a target. The detail worth borrowing is its short, direct opening line, “Your inner circle just got brighter.”. Next, test the opening line of copy on its own: current ad_41 opening against ad_41 with the peer-inspired opening line.",
+   "media": [
+    {
+     "ad_id": "ad_44",
+     "on_screen_text": [
+      "You're glowing",
+      "10:01 AM"
+     ],
+     "summary": "A vertical product visual for the HiLight wearable showing its curved black display with glowing light indicators. A green message bubble reading \"You're glowing\" at 10:01 AM, with blue read receipts, overlays the bottom of the screen, illustrating the messaging-glow feature. The ad copy and CTA supplied with the request are not visible in this image.",
+     "visual_details": [
+      "Portrait-orientation still, roughly 640x1136",
+      "Curved, rounded wearable device with a black display, dark bronze/copper metallic casing, and a deep maroon strap or band on the left",
+      "Background split into a dark maroon left half and a salmon-pink right half",
+      "Four oval light blobs on the black screen, shaded purple to teal from left to right, with the rightmost teal glow the brightest",
+      "Dark green chat bubble overlapping the bottom edge of the device screen, with white sans-serif text 'You're glowing'",
+      "Gray timestamp '10:01 AM' and blue double-check (read receipt) marks in the bubble",
+      "Device occupies the left-center of the frame, with the chat bubble anchored near the bottom"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.18
+     },
+     "qualifying_outcomes": 195,
+     "scope": {
+      "scope_id": "scope_1154"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 1205.36
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.43
+     },
+     "qualifying_outcomes": 143,
+     "scope": {
+      "scope_id": "scope_1154"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.94
+     },
+     "spend_usd": 1205.36
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we use Google Pixel to set an engagement target for the next creative test? Which client spend still makes sense for retained Fold8 switcher orders? Use delivery_2064 as the reference extract for this review. Suggest one idea from the peer creative and cite the detail that inspired it. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test a short, direct opening line in the style of the peer's first line, \"Your inner circle just got brighter.\", while keeping the offer, CTA and audience fixed.",
+    "reason": "The Google Pixel ad's \"You're glowing\" message bubble over the HiLight wearable shows the peer's idea, but its 2.16% click rate came from a different flight and offer, so it is an idea source, not a target."
+   }
+  ],
+  "rationale": "Fund ad_41 in California with the full $160 budget. It delivered a cost per order of $6.18 across 195 qualifying outcomes, versus $8.43 for ad_42, and its eligible Fold8 return rate of 7.69% is under the 10% limit, so the $160 is the client spend that still makes sense for retained Fold8 switcher orders. The Google Pixel ad (ad_44) ran a different flight and offer, so its 2.16% click rate in delivery_2064 cannot set an engagement target; we are borrowing only its short, direct opening line. Next, test the current ad_41 opening against the peer-inspired line with offer, CTA, audience, placement and spend held fixed, and switch only if cost per retained eligible Fold8 switcher order falls while the return rate stays at or below 10%, with results due by 2026-03-31."
+ }
+}

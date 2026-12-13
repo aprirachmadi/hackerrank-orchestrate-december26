@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/puma/app-early-access-1829335934289583.jpg",
+    "md5": "c1a0c47ed682ee222c2f5d1acd1d0972"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "PUMA (logo, top left)",
+   "Looking for early-access drops? Check what's available in the PUMA app before placing your first order.",
+   "Install Now"
+  ],
+  "summary": "Lifestyle product ad for PUMA promoting early access to drops in the PUMA app. The image shows two models in retro-styled, colour-coordinated red, orange and navy outfits with red PUMA sneakers, set against a warm vintage room with a boombox, fan, and posters. The copy directs viewers to check availability in the app before a first order, with an 'Install Now' call to action.",
+  "visual_details": [
+   "White PUMA cat logo in the top-left corner",
+   "Woman standing at left in a long red-orange pleated skirt, black cropped top, and red-and-black striped jacket, with red sneakers",
+   "Man seated on a red speaker cabinet at right in a navy patterned track jacket with orange side stripes, matching navy track pants with orange stripe, navy cap, and red sneakers",
+   "Silver vintage boombox on a rustic wooden bench at left",
+   "Vintage teal-and-cream electric fan on a metal rolling cart with shelves at right",
+   "Framed posters and prints on the ochre wall in the background",
+   "Warm beige and ochre palette with a green painted shape along the left edge",
+   "Wide, full-body framing with subjects centred in a studio-like set"
+  ]
+ }
+}

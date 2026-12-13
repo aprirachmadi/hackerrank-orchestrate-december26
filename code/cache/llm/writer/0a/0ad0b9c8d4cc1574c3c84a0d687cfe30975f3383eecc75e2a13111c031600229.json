@@ -1,0 +1,182 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_435",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_220",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1289"
+     }
+    }
+   ],
+   "as_of": "2026-07-03",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_435",
+     "finding": "Arm_01 (ad_221) spent $664.08 for 82 qualifying outcomes ($8.10 each); 24 of 376 = 6.38%, which meets the 10% limit. Arm_02 (ad_220) spent $664.08 for 110 qualifying outcomes ($6.04 each); 32 of 432 = 7.41%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:08.9–00:10.5 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled eligible first grocery order and substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_220",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:08.9–00:10.5 moment.",
+     "reason": "That segment drew 66 CTA clicks from 6759 playbacks (0.98 per 100) versus 0.46 in the current opening.",
+     "reference": "00:08.9–00:10.5",
+     "source_id": "video-segment_626"
+    }
+   ],
+   "decision_deadline": "2026-07-07",
+   "draft_rationale_from_code": "Fund ad_220 in Atlanta with $160 ($6.04 per order, substitution rate 7.41%). The ad_220 creative that played meets the signed creative note: From 00:07.5 to 00:09.9 a solo man in a grey sweatshirt stands at a kitchen counter with produce and a green drink, matching the solo kitchen-counter… at 00:07.5. ad_221 is held back because what played does not meet that note: The played frames show a family table scene with a woman and several children seated at a dining table laden with sandwiches and fruit, not a solo… at 00:05.5. The completed test ($8.10 versus $6.04 per order) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_220",
+     "evidence": "From 00:07.5 to 00:09.9 a solo man in a grey sweatshirt stands at a kitchen counter with produce and a green drink, matching the solo kitchen-counter sequence; the other frames show a lone woman at a wooden table, not a family table.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1289",
+     "timestamp": "00:07.5",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_221",
+     "evidence": "The played frames show a family table scene with a woman and several children seated at a dining table laden with sandwiches and fruit, not a solo kitchen-counter sequence.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1289",
+     "timestamp": "00:05.5",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_220",
+     "on_screen_text": [
+      "amazon",
+      "Low prices, every day.",
+      "amazon grocery",
+      "Spend less. Smile more.",
+      "amazon grocery (printed on paper bags, 00:00.1 to 00:00.7)"
+     ],
+     "summary": "A lifestyle-style Amazon Grocery video ad. It opens with a woman collecting grocery bags from her doorstep and speaks to camera, then shows the Amazon app with the 'Low prices, every day.' card. Scenes of the woman with a mug and a man drinking green juice in a bright kitchen follow, and the spot closes on a static hero shot of a branded paper bag of fresh produce and bread with the tagline 'Spend less. Smile more.' The supplied ad copy ('Check delivery for your ZIP code before building your first Amazon Grocery basket.') and CTA ('Shop Now') do not appear in any of the provided frames, so they are from the brief rather than observed on screen.",
+     "visual_details": [
+      "00:00.1: Woman in dark navy long-sleeve polo with buttons, dark belt with gold oval buckle, and dark jeans stands in an open white front door. Two kraft paper bags printed 'amazon grocery' sit on a coir doormat beside a potted boxwood and a wall lantern.",
+      "00:00.7: Same woman walks toward the bags holding a small green item. Bags remain on the doorstep.",
+      "00:01.9: Close-up of the woman mid-speech, hair loose, with a dark door and white window frame behind her.",
+      "00:02.5: Woman faces camera and speaks in a medium shot, with the same navy polo and gold-buckled belt.",
+      "00:03.2: Hand holds a phone with a mint-green case. The screen shows the amazon logo and a green card reading 'Low prices, every day.' above a kraft bag of produce.",
+      "00:04.4: Same phone close-up with a slightly different angle and the same app card.",
+      "00:05.1: Woman seated at a wooden table with a white ribbed ceramic mug, sunlit window with greenery behind her, pale green cabinetry at left.",
+      "00:05.7: Same seated shot, smiling and gesturing with hands.",
+      "00:06.9: Woman holds the mug and smiles toward camera, leaning on the table.",
+      "00:07.6: Man in grey crew-neck sweatshirt holds a glass of green juice in a bright kitchen. Strawberries and sliced cucumber sit on a wooden cutting board, with a roman shade overhead.",
+      "00:08.8: Man drinks the green juice in profile, standing at the kitchen counter.",
+      "00:09.4: Same drinking shot, slightly closer.",
+      "00:10.1: Woman smiles while looking down at a white mug on the wooden table.",
+      "00:11.3: Woman sips from the white mug, looking off to the side.",
+      "00:11.9 to 00:14.4: Product hero shot. A kraft paper 'amazon grocery' bag on a wooden table holds carrots with fronds, cherry tomatoes, basil, dill, and a crusty bread loaf. A white chair and warm, dim interior are in the background. The headline 'Spend less. Smile more.' sits in white bold type above the bag. The camera is static across these frames."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_221",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.1
+     },
+     "qualifying_outcomes": 82,
+     "scope": {
+      "scope_id": "scope_1289"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.38
+     },
+     "spend_usd": 664.08
+    },
+    {
+     "ad_variant_id": "ad_220",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.04
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_1289"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 664.08
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_220 video with the 00:08.9–00:10.5 moment.",
+    "reason": "That segment drew 66 CTA clicks from 6759 playbacks (0.98 per 100) versus 0.46 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_220 in Atlanta with the full $160 today: it delivered a cost per order of $6.04 versus $8.10 for ad_221, with a substitution rate of 7.41%, under the 10% limit. Hold ad_221 because its frames at 00:05.5 show a family table with children, not the solo kitchen-counter sequence the signed handoff requires, while ad_220 shows a solo man at a kitchen counter from 00:07.5 to 00:09.9. Both arms spent $664.08 and differed only in media asset. Next, test opening ad_220 with the 00:08.9–00:10.5 moment, and switch only if cost per fulfilled eligible first grocery order falls while substitution rate stays at or below 10%."
+ }
+}

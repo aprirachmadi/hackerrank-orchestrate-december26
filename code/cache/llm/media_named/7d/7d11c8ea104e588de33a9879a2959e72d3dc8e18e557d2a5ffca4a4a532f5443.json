@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\nCTA: Try the campaign exercise",
+  "media": [
+   {
+    "file": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "md5": "4440c0e3a7510f095aca5ce2970abcaf"
+   }
+  ],
+  "requirement": "views-without-conversions creative and copy"
+ },
+ "result": {
+  "evidence": "The file name, ad copy about 3M+ views with no conversions, and the 'Cut the bullspend' headline match the named views-without-conversions creative package.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

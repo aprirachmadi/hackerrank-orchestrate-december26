@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_313",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_81",
+     "allocation_usd": 95,
+     "scope": {
+      "scope_id": "scope_1403"
+     }
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_1404"
+     }
+    }
+   ],
+   "as_of": "2026-07-01",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_81",
+      "ad_81 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled eligible first grocery order and substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “should the ZIP availability check appear before the basket example?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_81",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (should the ZIP availability check appear before the basket example) and keep the rest of ad_81 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "should the ZIP availability check appear before the basket example?",
+     "source_id": "ad_81"
+    }
+   ],
+   "decision_deadline": "2026-07-05",
+   "draft_rationale_from_code": "Fund ad_81 in Atlanta with $95 ($4.10 per order, substitution rate 6.67%) and ad_82 in Chicago with $65 ($5.90 per order, substitution rate 7.89%). The draft test (“should the ZIP availability check appear before the basket example?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_81 that changes only that one element. ad_84 in Atlanta is cheaper at $3.04 per order, but its substitution rate is 14.95%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.1
+     },
+     "qualifying_outcomes": 322,
+     "scope": {
+      "scope_id": "scope_1403"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 1321.46
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.9
+     },
+     "qualifying_outcomes": 224,
+     "scope": {
+      "scope_id": "scope_1404"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.89
+     },
+     "spend_usd": 1321.46
+    },
+    {
+     "ad_variant_id": "ad_84",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.04
+     },
+     "qualifying_outcomes": 434,
+     "scope": {
+      "scope_id": "scope_1403"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.95
+     },
+     "spend_usd": 1321.46
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $160 across the two approved markets for fulfilled first grocery orders? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘should the ZIP availability check appear before the basket example?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one paid and fulfilled first grocery order per eligible customer.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Test only the change this question asks about: should the ZIP availability check appear before the basket example?",
+    "reason": "It answers the draft question directly by changing only that one element while keeping the rest of ad_81 fixed."
+   }
+  ],
+  "rationale": "Fund ad_81 in Atlanta with $95 and ad_82 in Chicago with $65, spending the full $160. ad_81 has the lower cost per fulfilled first grocery order at $4.10 versus $5.90, and both pass the 10% substitution limit at 6.67% and 7.89%. ad_84 in Atlanta is cheaper at $3.04, but its 14.95% substitution rate fails the limit, so it is excluded. The ZIP availability check question is still awaiting approval and does not change today's spend; once approved, test that single change on ad_81 and switch only if cost per order falls while substitution stays at or below 10%, deciding by 2026-07-05."
+ }
+}

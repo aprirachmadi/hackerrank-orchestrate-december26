@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_238",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_97",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_444"
+     }
+    }
+   ],
+   "as_of": "2026-10-14",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-18",
+   "draft_rationale_from_code": "Fund ad_97 in Colorado with $130 ($6.01 per order, seven-day uninstall rate 7.25%). ad_97 has 20 confirmed orders, above the 9 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.01
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_444"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.25
+     },
+     "spend_usd": 120.13
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.92
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_444"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.95
+     },
+     "spend_usd": 120.13
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the last $130 today to ad_97 in Colorado. It has 20 confirmed fulfilled first app orders at $6.01 per order, well above the 9 required before funding, and its seven-day uninstall rate of 7.25% is under the 10% limit. The trap avoided is ad_98, which costs $10.92 per order with only 11 orders and a 7.95% uninstall rate, so it would spend the budget at a higher price with less proof. No test is proposed because the full budget goes to ad_97."
+ }
+}

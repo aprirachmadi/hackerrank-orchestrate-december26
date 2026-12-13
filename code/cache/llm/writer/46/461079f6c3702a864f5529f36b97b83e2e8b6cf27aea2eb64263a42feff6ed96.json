@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_231",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_25",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_438"
+     }
+    }
+   ],
+   "as_of": "2026-02-22",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-25",
+   "draft_rationale_from_code": "Fund ad_25 in the United States with $140 ($5.23 per download, failed guide delivery rate 6%). ad_24 in Canada looks cheaper at $3.88 per download, but that scope isn’t eligible, so only the eligible breakdown counts. ad_24 in the United States is cheaper at $3.99 per download, but its failed guide delivery rate is 9%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.99
+     },
+     "qualifying_outcomes": 63,
+     "scope": {
+      "scope_id": "scope_438"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.0
+     },
+     "spend_usd": 251.19
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.23
+     },
+     "qualifying_outcomes": 48,
+     "scope": {
+      "scope_id": "scope_438"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 251.19
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_25 in the United States with the full $140. It delivered unique confirmed intended guide downloads at $5.23 each, and its failed guide delivery rate of 6% stays within the 8% cap. The trap is ad_24 in the United States, which is cheaper at $3.99 per download but has a 9% failed guide delivery rate, breaking the cap. ad_24 in Canada looks cheaper still at $3.88, but that market is not eligible for this decision, so it does not count."
+ }
+}

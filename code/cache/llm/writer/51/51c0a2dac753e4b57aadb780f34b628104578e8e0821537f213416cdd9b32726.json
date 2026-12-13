@@ -1,0 +1,120 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_64",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_132",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1089"
+     }
+    }
+   ],
+   "as_of": "2026-08-27",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-30",
+   "draft_rationale_from_code": "Fund ad_132 in Texas with $120 ($8.17 per published campaign, first sandbox publish failure rate 6.35%). The ad_132 creative that played meets the signed creative note: The file name, ad copy about 3M+ views with no conversions, and the 'Cut the bullspend' headline match the named views-without-conversions creative…. ad_131 is held back because what played does not meet that note: The served ad is a 'Cut the bullspend' image with onboarding copy about the Campaign Manager sandbox, and its file name is designed-to-work, which… at n/a. The placement approval requires the views-without-conversions creative and copy; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_131",
+     "evidence": "The served ad is a 'Cut the bullspend' image with onboarding copy about the Campaign Manager sandbox, and its file name is designed-to-work, which does not match the views-without-conversions creative and copy named in the approval.",
+     "requirement": "views-without-conversions creative and copy",
+     "scope_id": "scope_1089",
+     "timestamp": "n/a",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_132",
+     "evidence": "The file name, ad copy about 3M+ views with no conversions, and the 'Cut the bullspend' headline match the named views-without-conversions creative package.",
+     "requirement": "views-without-conversions creative and copy",
+     "scope_id": "scope_1089",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_132",
+     "on_screen_text": [
+      "Cut the bull$pend.",
+      "Linked in (LinkedIn logo, white, bottom left of headline)"
+     ],
+     "summary": "A vertical LinkedIn ad showing a woman in a red sweater pausing mid-thought at a coffee counter in a modern office, with a pour-over coffee setup in the foreground. The white headline \"Cut the bull$pend.\" and the LinkedIn logo sit over the image. The ad copy (\"3M+ views and no conversions?\") and the CTA (\"Try the campaign exercise\") are not visible in the image itself.",
+     "visual_details": [
+      "Vertical 9:16 format with a woman in the center-right, looking up and to the left with a thoughtful expression",
+      "Woman has shoulder-length wavy light brown hair and wears a rust-red crew-neck sweater",
+      "Layered gold chain necklaces are visible at her neck",
+      "She holds a white ceramic mug in her right hand on a light grey countertop, and her left hand is raised near her chin",
+      "Wisps of steam rise from a glass pour-over or carafe on a round wooden board scattered with coffee beans, in the lower left foreground",
+      "Modern office background with glass partition walls, ceiling light fixtures, and a blurred figure at the far left edge",
+      "A small pastry or bread roll on a dark slate board sits at the right edge of the counter",
+      "Bold white sans-serif headline, left-aligned, overlaid on the image over the woman's shoulder area",
+      "Warm, muted colour palette dominated by red, grey, and wood tones"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.17
+     },
+     "qualifying_outcomes": 36,
+     "scope": {
+      "scope_id": "scope_1089"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.84
+     },
+     "spend_usd": 294.12
+    },
+    {
+     "ad_variant_id": "ad_132",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.17
+     },
+     "qualifying_outcomes": 36,
+     "scope": {
+      "scope_id": "scope_1089"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.35
+     },
+     "spend_usd": 294.12
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the draft-to-publish step appear before the high-level benefit? Placement approval requires the shipped creative to use views-without-conversions creative and copy. Count each eligible organization once when its first campaign is verified as published in the sandbox.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_132 in Texas with the full $120, because it is the only ad that passes the placement review. Both ads cost $8.17 per verified first published campaign, but ad_131 served the wrong creative (a designed-to-work file with onboarding copy about the sandbox), so it is held back. ad_132 uses the required views-without-conversions creative and copy, and its first sandbox publish failure rate of 6.35% is under the 10% limit. Keep the shipped creative as is: the white headline \"Cut the bull$pend.\" and the \"3M+ views and no conversions?\" copy. The data does not show whether the draft-to-publish step should come before the benefit, and no test is proposed."
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_391",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_220",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1275"
+     }
+    }
+   ],
+   "as_of": "2026-07-03",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_391",
+     "finding": "Arm_01 (ad_221) spent $664.08 for 82 qualifying outcomes ($8.10 each); 24 of 376 = 6.38%, which meets the 10% limit. Arm_02 (ad_220) spent $664.08 for 110 qualifying outcomes ($6.04 each); 32 of 432 = 7.41%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:08.9–00:10.5 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled eligible first grocery order and substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_220",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:08.9–00:10.5 moment.",
+     "reason": "That segment drew 66 CTA clicks from 6759 playbacks (0.98 per 100) versus 0.46 in the current opening.",
+     "reference": "00:08.9–00:10.5",
+     "source_id": "video-segment_620"
+    }
+   ],
+   "decision_deadline": "2026-07-07",
+   "draft_rationale_from_code": "Fund ad_220 in Atlanta with $160 ($6.04 per order, substitution rate 7.41%). The completed test ($8.10 versus $6.04 per order) changed only the media asset, so the difference can be credited to that change. Next, test the opening scene on its own: current opening against 00:08.9–00:10.5 moment shown first.",
+   "media": [
+    {
+     "ad_id": "ad_220",
+     "evidence": "A dark wooden table is visible with a woman seated at it holding a white mug, and later a man in a kitchen with a green drink and strawberries and cucumber on a counter, but no clearly shared meal table with food set for multiple people is shown.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1275",
+     "timestamp": "00:06.5",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_221",
+     "evidence": "The shared meal table is clearly visible, with sandwiches, an apple bowl, strawberries, oranges and grapes, and a family seated around it.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1275",
+     "timestamp": "00:06.0",
+     "verdict": "pass"
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_221",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.1
+     },
+     "qualifying_outcomes": 82,
+     "scope": {
+      "scope_id": "scope_1275"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.38
+     },
+     "spend_usd": 664.08
+    },
+    {
+     "ad_variant_id": "ad_220",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.04
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_1275"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 664.08
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Atlanta grocery account needs one approved first-basket creative. The archive includes masters with shared footage. Inspect the served playback windows and the latest handoff. Explain what ran, what the trial measured, and a clean next test for the placement. Count the first paid and fulfilled grocery order once per eligible customer. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_220 video with the 00:08.9–00:10.5 moment (video-segment_620) as a follow-up A/B test, only after the opening passes the shared meal table check.",
+    "reason": "That segment drew 66 CTA clicks from 6759 playbacks (0.98 per 100) versus 0.46 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_220 in Atlanta with $160, but only once its trafficking check clears: its footage at 00:06.5 does not show the shared meal table this placement requires, while ad_221 at 00:06.0 does and is cleared. In the completed test, ad_220 cost $6.04 per order versus $8.10 for ad_221, and both substitution rates were under 10% (7.41% and 6.38%). Only the media asset changed, so that gap can be credited to the asset. Next, test the opening scene alone: switch to the 00:08.9–00:10.5 moment shown first only if it lowers cost per fulfilled eligible first grocery order while substitution stays at or below 10%."
+ }
+}

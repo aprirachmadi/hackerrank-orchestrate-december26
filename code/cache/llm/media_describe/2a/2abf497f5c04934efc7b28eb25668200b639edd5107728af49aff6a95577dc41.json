@@ -1,0 +1,32 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "md5": "fbf581ab114aac834463c9fe4d67dd36"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "New",
+   "The most accurate heart rate sensing in a wearable.",
+   "WATCH SERIES 12",
+   "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug, 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+  ],
+  "summary": "A minimalist product ad for the Apple Watch Series 12 on a plain light grey background. It features a 'New' tag, the headline 'The most accurate heart rate sensing in a wearable,' and two watches with dark bronze mesh bands, one showing a heart-rate reading of 62 and the other showing the green sensor light. The bottom fine print covers device compatibility and a heart-rate accuracy study. The Target Circle Card offer and 'Shop Now' CTA you supplied do not appear in the image, so they are presumably in the surrounding placement rather than in this creative.",
+  "visual_details": [
+   "Red rectangular 'New' tag centred at the top edge of a light grey background",
+   "Bold black headline in three centred lines above the product",
+   "Two Apple Watch Series 12 units shown at an angle with dark brown/bronze mesh milanese loop bands",
+   "Front watch face displays a red heart-rate complication showing '62' with a small label and a red ECG-style waveform",
+   "Rear watch shows the green optical heart-sensor light on the case back",
+   "Apple logo followed by 'WATCH SERIES 12' wordmark centred below the product",
+   "Small grey legal footnote text centred at the bottom",
+   "Minimal layout: plain grey backdrop, no people, no lifestyle setting, no Target branding or 'Shop Now' button visible in the image"
+  ]
+ }
+}

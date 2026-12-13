@@ -1,0 +1,268 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_08",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_36",
+     "allocation_usd": 82,
+     "scope": {
+      "scope_id": "scope_119"
+     }
+    }
+   ],
+   "as_of": "2026-05-07",
+   "budget_usd": "131.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-08",
+   "draft_rationale_from_code": "Fund ad_36 in Mumbai with $82 ($3.40 per order, compatible case return rate 6.25%). The other $49 stays unallocated because Mumbai is capped at $82, and no other eligible option can take the rest. ad_36 in Delhi NCR looks cheaper at $2.26 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_36 in Delhi NCR is cheaper at $2.50 per order, but its compatible case return rate is 20%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_35",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.2
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_119"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_36",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.4
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_119"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": true,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 51.0
+    },
+    {
+     "ad_variant_id": "ad_32",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.42
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_119"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": null,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 77.0
+    },
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.1
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_119"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 61.0
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.75
+     },
+     "qualifying_outcomes": 8,
+     "scope": {
+      "scope_id": "scope_119"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.11
+     },
+     "spend_usd": 70.0
+    },
+    {
+     "ad_variant_id": "ad_36",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.5
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_24"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 50.0
+    },
+    {
+     "ad_variant_id": "ad_35",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.67
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_24"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": true,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 70.0
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.33
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_24"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": null,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_32",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.0
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_24"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.09
+     },
+     "spend_usd": 70.0
+    },
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.43
+     },
+     "qualifying_outcomes": 7,
+     "scope": {
+      "scope_id": "scope_24"
+     },
+     "secondary": {
+      "limit": 9.0,
+      "meets_limit": false,
+      "name": "compatible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 12.5
+     },
+     "spend_usd": 59.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Mumbai has one Stack Leatherette buy left before the stock refresh. Select the funded variant, then stress-test its reviewed return rate by counting one additional return in the same cohort. Explain what that would mean for release approval and show where the unused dollars sit today. Count eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window.",
+   "secondary_limit_pct": "9",
+   "secondary_metric": "compatible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 49
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_36 in Mumbai with $82 of the $131 budget. It is the only Mumbai option that meets the 9% compatible case return rate limit (at 6.25%), and it delivers $3.40 per order across 15 retained orders. The trap is the Delhi NCR ad_36 at $2.50 per order, which looks cheaper but has a 20% return rate and is not eligible. Adding one more return to the same 15-order cohort would move the rate sharply and could breach the 9% limit, which would put release approval at risk. The $49 stays unallocated because Mumbai is capped at $82 and no other eligible option can take it."
+ }
+}

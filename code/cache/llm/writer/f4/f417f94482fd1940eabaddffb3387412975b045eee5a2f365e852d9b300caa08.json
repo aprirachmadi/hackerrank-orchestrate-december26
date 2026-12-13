@@ -1,0 +1,104 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_433",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_24",
+     "allocation_usd": 110,
+     "scope": {
+      "scope_id": "scope_253"
+     }
+    }
+   ],
+   "as_of": "2026-02-22",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_24 copy",
+      "ad_24 with one rewritten line"
+     ],
+     "available_for_test_usd": 30,
+     "available_per_arm": 17,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per unique confirmed intended guide download and failed guide delivery rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 22,
+     "fits_budget": true,
+     "fits_deadline": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "result_date": "2026-02-25",
+     "sample_size_per_arm": 16,
+     "slot": "accelerated",
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_24",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+     "source_id": "ad_24"
+    }
+   ],
+   "decision_deadline": "2026-02-25",
+   "draft_rationale_from_code": "Fund ad_24 in the United States with $110 ($5.29 per download, failed guide delivery rate 5.56%). The other $30 stays unallocated because ad_24 is capped at $110 by its current ad limit. ad_24 in Canada looks cheaper at $2.50 per download, but that scope isn’t eligible, so only the eligible breakdown counts. The proposed test costs $22 against $30 left, so it fits the budget, and results would land on Feb 25, in time for the deadline. The accelerated slot is used because the standard slot would report on Feb 26, after the deadline.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.29
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_253"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 90.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Postman needs its US general-guide rollout and an A/B design for a first line aimed at platform engineering leads. Keep the general PDF and current CTA. Use the signed test inventory, choose the largest feasible slot with a settled result by February 25, or explain what inventory or timing change would make a trial possible. Credit the first confirmed delivery of the advertised guide per eligible person.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 30
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_24 line \"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\" so it names the qualifying step directly, and keep everything else fixed.",
+    "reason": "This isolates the copy as the only change in the A/B test."
+   }
+  ],
+  "rationale": "Fund ad_24 in the United States with $110, which delivers a cost per download of $5.29 and a failed guide delivery rate of 5.56%, under the 8% limit. Canada's $2.50 per download looks cheaper but is not eligible for this decision, so it does not count. Run the one-line copy test in the accelerated slot for $22 of the $30 left, because results land on February 25, before the deadline, while the standard slot would report on February 26. The remaining $30 stays unallocated because ad_24 is capped at $110 by its current ad limit."
+ }
+}

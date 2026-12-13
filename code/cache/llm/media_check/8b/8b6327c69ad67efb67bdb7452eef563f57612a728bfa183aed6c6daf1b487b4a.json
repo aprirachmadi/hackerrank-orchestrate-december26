@@ -1,0 +1,32 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05
+    ],
+    "md5": "7ac923ccd616010e69dcc2da7f8dd10d",
+    "window": [
+     0,
+     3100
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "A woman on a subway car holds a HERSHEY'S Creme bar visibly in hand, with the package shown in her raised hand at 00:00.6 (\"HERSHEY'S\" text on the wrapper), not an isolated pack shot.",
+  "timestamp": "00:00.6",
+  "verdict": "pass"
+ }
+}

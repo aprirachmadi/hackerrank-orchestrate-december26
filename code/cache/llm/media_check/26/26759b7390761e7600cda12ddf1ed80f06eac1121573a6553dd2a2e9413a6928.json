@@ -1,0 +1,14 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Install Now",
+  "media": [],
+  "requirement": "Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged."
+ },
+ "result": {
+  "evidence": "The served unit is text-only with no image or video, so no working pickup-time choice appears on screen; the note requires it in the video itself.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

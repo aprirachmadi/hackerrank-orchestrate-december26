@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_70",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_351"
+     }
+    }
+   ],
+   "as_of": "2026-09-23",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-26",
+   "draft_rationale_from_code": "Fund ad_92 in California with $125 ($4.18 per order, Air Monarch IV return rate 7.89%). ad_92 has 19 confirmed orders, above the 8 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.18
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_351"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.89
+     },
+     "spend_usd": 79.45
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.95
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_351"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 79.45
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $125 today? The client needs retained eligible Air Monarch IV orders and wants a plan before the booking deadline. Require at least 8 confirmed outcomes before funding an unproven option. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the last $125 today to ad_92 in California, ahead of the 2026-09-26 booking deadline. It has the lowest cost per order at $4.18, 19 confirmed orders (above the 8 required before funding), and an eligible Air Monarch IV return rate of 7.89%, under the 10% limit. We avoided ad_93, which costs $7.95 per order, has only 10 confirmed orders, and has a 7.69% return rate. No test is proposed in this decision."
+ }
+}

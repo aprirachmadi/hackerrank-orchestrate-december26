@@ -1,0 +1,177 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_579",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_210",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_1342"
+     }
+    }
+   ],
+   "as_of": "2026-02-20",
+   "budget_usd": "140",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_579",
+     "finding": "Arm_01 (ad_211) spent $558.46 for 68 qualifying outcomes ($8.21 each); 20 of 360 = 5.56%, which meets the 8% limit. Arm_02 (ad_210) spent $558.46 for 92 qualifying outcomes ($6.07 each); 17 of 289 = 5.88%, which meets the 8% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset",
+      "advertised edition and destination"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_210 copy",
+      "ad_210 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per unique confirmed intended guide download and failed guide delivery rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_210",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Download the assigned Postman guide to managing API sprawl.",
+     "source_id": "ad_210"
+    }
+   ],
+   "decision_deadline": "2026-02-23",
+   "draft_rationale_from_code": "Fund ad_210 in the United States with $140 ($6.07 per download, failed guide delivery rate 5.88%). The ad_210 creative that played meets the signed creative note: The guide cover reads \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default\", so the financial-services edition name…. The completed test ($8.21 versus $6.07 per download) changed the media asset and also the advertised edition and destination, so the result can’t be credited to one edit. Next, test one line of ad copy on its own: current ad_210 copy against ad_210 with one rewritten line.",
+   "media": [
+    {
+     "ad_id": "ad_210",
+     "evidence": "The guide cover reads \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default\", so the financial-services edition name is visible in the served artwork.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1342",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_211",
+     "evidence": "The cover reads \"API Platform Engineering: From API Sprawl to Governed by Default\" and shows a bank-building icon and a dollar coin, which suggest financial services, but no on-screen text names a financial-services edition, so I cannot confirm it is the cleared PDF and cover.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1342",
+     "timestamp": "",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_210",
+     "on_screen_text": [
+      "POSTMAN",
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint.",
+      "Read the guide",
+      "POSTMAN",
+      "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+     ],
+     "summary": "A square paid-social style ad for Postman promoting a financial services platform engineering guide. It features a bold headline about taming API sprawl, supporting copy about platform engineering tips, an orange 'Read the guide' button, and a book-cover mockup with a flat illustration. Note: the supplied ad copy and CTA ('Download the assigned Postman guide', 'Download') do not match the on-screen text, which reads 'Read the guide'.",
+     "visual_details": [
+      "Square 600x600 format with a white-to-peach gradient background that deepens to orange at the bottom left.",
+      "Postman logo at top left: orange circle with a white rocket icon, followed by the uppercase 'POSTMAN' wordmark.",
+      "Large bold black headline in the upper half, left-aligned.",
+      "Black body text in regular weight, left-aligned, beneath the headline.",
+      "Solid orange rectangular button with white text 'Read the guide' at lower left.",
+      "Right side shows a 3D-style book or guide cover mockup, white with an orange spine edge.",
+      "Cover contains a small Postman logo, orange title text, and a flat-style illustration.",
+      "Cover illustration includes a bank building icon, an orange hexagon with a blue checkmark badge, a dollar coin, a bar chart card, and a central orange pedestal with a rocket icon, connected by thin lines.",
+      "Illustrations use an orange, navy, and cream palette with thin outline strokes."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_211",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.21
+     },
+     "qualifying_outcomes": 68,
+     "scope": {
+      "scope_id": "scope_1342"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 558.46
+    },
+    {
+     "ad_variant_id": "ad_210",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.07
+     },
+     "qualifying_outcomes": 92,
+     "scope": {
+      "scope_id": "scope_1342"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.88
+     },
+     "spend_usd": 558.46
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Postman needs one guide placement for its US engineering audience. The two thumbnails look almost the same at a glance. Inspect their covers and the active handoff, explain the completed comparison, and propose a clean audience-message test. Credit the first successful delivery of the exact guide advertised to each eligible person. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Download the assigned Postman guide to managing API sprawl\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change in the follow-up test."
+   }
+  ],
+  "rationale": "Fund ad_210 in the United States with $140: it delivered $6.07 per confirmed guide download versus $8.21 for ad_211, with a 5.88% failed guide delivery rate under the 8% limit. Its cover reads \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default,\" while ad_211's cover names no edition on screen, so it stays unfunded. The completed test changed the media asset, edition and destination together, so that gap can't be credited to one edit. Next, test one copy line on ad_210 against a rewritten version at equal spend, switching only if cost per download drops and failed delivery stays at or below 8% by 2026-02-23."
+ }
+}

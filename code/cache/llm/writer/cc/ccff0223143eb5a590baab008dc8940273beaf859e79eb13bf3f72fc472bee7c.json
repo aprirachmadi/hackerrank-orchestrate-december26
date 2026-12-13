@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_43",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_41",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_333"
+     }
+    }
+   ],
+   "as_of": "2026-03-24",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-27",
+   "draft_rationale_from_code": "Fund ad_41 in California with $160 ($4.15 per order, Fold8 return rate 7.14%). ad_41 has 20 confirmed orders, above the 9 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_41",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.15
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_333"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 82.98
+    },
+    {
+     "ad_variant_id": "ad_42",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.54
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_333"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 82.98
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $160 today? The client needs retained Fold8 switcher orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Yes, commit the last $160 today to ad_41 in California. It has a cost per order of $4.15, lower than ad_42's $7.54, and an eligible Fold8 return rate of 7.14%, under the 10% limit. It has 20 confirmed orders, well above the 9 required before funding. We avoided ad_42, which has only 11 confirmed orders and a higher 7.41% eligible Fold8 return rate."
+ }
+}

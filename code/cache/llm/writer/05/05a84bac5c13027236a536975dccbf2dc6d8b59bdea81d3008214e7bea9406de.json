@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_198",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_81",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1167"
+     }
+    }
+   ],
+   "as_of": "2026-07-05",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-09",
+   "draft_rationale_from_code": "Fund ad_81 in Atlanta with $160 ($3.99 per order, substitution rate 6.25%). delivery_2082 ran in a Atlanta scope that is not eligible for this buy, so it is context, not a benchmark.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.99
+     },
+     "qualifying_outcomes": 315,
+     "scope": {
+      "scope_id": "scope_1167"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 1255.65
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.92
+     },
+     "qualifying_outcomes": 255,
+     "scope": {
+      "scope_id": "scope_1167"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.94
+     },
+     "spend_usd": 1255.65
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for fulfilled first grocery orders? Use delivery_2082 as the reference extract for this review. Count one paid and fulfilled first grocery order per eligible customer.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_81 in Atlanta with the full $160 budget. It delivered a cost per fulfilled first grocery order of $3.99 across 315 qualifying orders on $1255.65 spend, with a substitution rate of 6.25%, within the 10% limit, while ad_82 came in at $4.92. The past campaign report is not a usable benchmark for this client: delivery_2082 ran in an Atlanta area not eligible for this buy, so treat it as background only. No test is proposed in the data, so no comparison is planned before the 2026-07-09 deadline."
+ }
+}

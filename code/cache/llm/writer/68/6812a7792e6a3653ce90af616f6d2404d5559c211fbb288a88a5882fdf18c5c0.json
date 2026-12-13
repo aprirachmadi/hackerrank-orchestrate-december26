@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_603",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_67",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1050"
+     }
+    }
+   ],
+   "as_of": "2026-12-19",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-22",
+   "draft_rationale_from_code": "Fund ad_67 in Greater London with $145 ($5.06 per order, stock-related cancellation rate 5.35%). ad_68 in Greater London looks cheaper at $4.10 per order, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.06
+     },
+     "qualifying_outcomes": 85,
+     "scope": {
+      "scope_id": "scope_1050"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.35
+     },
+     "spend_usd": 430.25
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.56
+     },
+     "qualifying_outcomes": 45,
+     "scope": {
+      "scope_id": "scope_1050"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.33
+     },
+     "spend_usd": 430.25
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for fulfilled featured multipack orders? Explain which breakdown matters. Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Put the full $145 into ad_67 in Greater London. It delivered fulfilled featured multipack orders at $5.06 per order across 85 orders, while ad_68 in the same region cost $9.56 per order across 45 orders on the eligible count. The trap is ad_68's $4.10 per order figure, which comes from a breakdown that isn't eligible, so it should not drive the decision. Both ads meet the 8% limit on stock-related cancellation rate, with ad_67 at 5.35%."
+ }
+}

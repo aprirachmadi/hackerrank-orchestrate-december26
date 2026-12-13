@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_62",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_136",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_675"
+     }
+    }
+   ],
+   "as_of": "2026-10-07",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-10",
+   "draft_rationale_from_code": "Fund ad_136 in the West Coast with $62 ($5.59 per review, first exercise test failure rate 10.34%). The other $63 stays unallocated because ad_136 is capped at $62 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.07
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_674"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.72
+     },
+     "spend_usd": 447.55
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.59
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_675"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.34
+     },
+     "spend_usd": 447.55
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for first submitted reviews of passing agent changes before the next operating cutoff? Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 63
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_136 in the West Coast with $62 and leave the other $63 unallocated. Its cost per review is $5.59 across 80 qualifying reviews, and its first exercise test failure rate of 10.34% meets the 12% limit. Ad_136 is capped at $62 by its current ad limit, and no other eligible option can absorb the remaining $63, so that money has no eligible place to go before the 2026-10-10 deadline. Ad_135 shows a lower cost per review at $4.07, but it is not funded in this decision."
+ }
+}

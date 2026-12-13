@@ -1,0 +1,34 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55
+    ],
+    "md5": "73dbf416854a4fa736226eb32eec514c",
+    "window": null
+   }
+  ],
+  "requirement": "festive get-together multipack video"
+ },
+ "result": {
+  "evidence": "The festive reindeer party animation, the holiday get-together ad copy promoting a featured Red Bull multipack, and the festive-plans file name together match the named festive get-together multipack video.",
+  "timestamp": "00:05.0",
+  "verdict": "pass"
+ }
+}

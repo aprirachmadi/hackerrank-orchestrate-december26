@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_487",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_05",
+     "allocation_usd": 60,
+     "scope": {
+      "scope_id": "scope_576"
+     }
+    }
+   ],
+   "as_of": "2026-01-27",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-01-30",
+   "draft_rationale_from_code": "Fund ad_05 in New York City with $60 ($8.12 per kit request, kit eligibility rejection rate 9.88%). The other $60 stays unallocated because ad_05 is capped at $60 by its current ad limit, and no other eligible option can take the rest. ad_01 in New York City can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_01",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_576"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.52
+     },
+     "spend_usd": 89.35
+    },
+    {
+     "ad_variant_id": "ad_05",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.12
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_576"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "kit_eligibility_rejection_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.88
+     },
+     "spend_usd": 89.35
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $120 today? The client needs verified eligible kit requests and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "kit_eligibility_rejection_rate",
+   "secondary_operator": "<=",
+   "success_event": "confirmed_eligible_kit_request",
+   "unallocated_budget_usd": 60
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_05 in New York City with $60 today and leave the other $60 unallocated, so only $60 of the $120 is committed. ad_05 is the only option with proven results: 11 confirmed qualifying outcomes at $8.12 per confirmed eligible kit request, and a kit eligibility rejection rate of 9.88%, inside the 12% limit. ad_01 in New York City stays unfunded because its cost per outcome is still pending and it has no confirmed outcomes on record, short of the 9 confirmed outcomes required before funding an unproven option. ad_05 is capped at $60 by its current ad limit, and no other eligible option can absorb the rest."
+ }
+}

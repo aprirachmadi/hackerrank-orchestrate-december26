@@ -1,0 +1,31 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: 3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads\nCTA: Try the campaign exercise",
+  "media": [
+   {
+    "file": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "md5": "4440c0e3a7510f095aca5ce2970abcaf"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Cut the bull$pend.",
+   "Linked in (LinkedIn logo, white, bottom left of headline)"
+  ],
+  "summary": "A vertical LinkedIn ad showing a woman in a red sweater pausing mid-thought at a coffee counter in a modern office, with a pour-over coffee setup in the foreground. The white headline \"Cut the bull$pend.\" and the LinkedIn logo sit over the image. The ad copy (\"3M+ views and no conversions?\") and the CTA (\"Try the campaign exercise\") are not visible in the image itself.",
+  "visual_details": [
+   "Vertical 9:16 format with a woman in the center-right, looking up and to the left with a thoughtful expression",
+   "Woman has shoulder-length wavy light brown hair and wears a rust-red crew-neck sweater",
+   "Layered gold chain necklaces are visible at her neck",
+   "She holds a white ceramic mug in her right hand on a light grey countertop, and her left hand is raised near her chin",
+   "Wisps of steam rise from a glass pour-over or carafe on a round wooden board scattered with coffee beans, in the lower left foreground",
+   "Modern office background with glass partition walls, ceiling light fixtures, and a blurred figure at the far left edge",
+   "A small pastry or bread roll on a dark slate board sits at the right edge of the counter",
+   "Bold white sans-serif headline, left-aligned, overlaid on the image over the woman's shoulder area",
+   "Warm, muted colour palette dominated by red, grey, and wood tones"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check which of your household’s unlocked phones qualify before transferring four lines.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "frames": [
+     7.25,
+     7.75,
+     8.25,
+     8.75,
+     9.25,
+     9.75,
+     10.25,
+     10.75,
+     11.25
+    ],
+    "md5": "a2789738e90c4bdc44d0dea65de752cf",
+    "window": [
+     7200,
+     11600
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. Rate-card renewal is still pending. Reserve only the unpriced bring-your-own-phone creative with the “Same phones” proposition visible. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The played frames show a priced offer, \"$25 mo per line ... for 4 lines\", and no \"Same phones\" text appears in any frame.",
+  "timestamp": "00:07.8",
+  "verdict": "fail"
+ }
+}

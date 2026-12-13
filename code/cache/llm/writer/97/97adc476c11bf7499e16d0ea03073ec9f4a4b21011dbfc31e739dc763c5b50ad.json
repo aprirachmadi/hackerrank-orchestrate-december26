@@ -1,0 +1,118 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_276",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_46",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1204"
+     }
+    }
+   ],
+   "as_of": "2026-08-21",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-24",
+   "draft_rationale_from_code": "Fund ad_46 in the Northeast with $120 ($4.45 per download, failed guide delivery rate 5%). The ad_46 creative that played meets the signed creative note: The ad copy promotes an overview of AI factory systems and infrastructure choices, matching the named 'AI factory build and infrastructure guide'…. The placement approval requires the AI factory build and infrastructure guide message; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_46",
+     "evidence": "The ad copy promotes an overview of AI factory systems and infrastructure choices, matching the named 'AI factory build and infrastructure guide' message, and the file name ai-factory-build confirms the theme.",
+     "requirement": "AI factory build and infrastructure guide message",
+     "scope_id": "scope_1204",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_47",
+     "evidence": "The ad copy promotes a download guide on AI deployment cost and capacity for infrastructure teams, over an AI data center image, which matches the AI factory infrastructure guide message.",
+     "requirement": "AI factory build and infrastructure guide message",
+     "scope_id": "scope_1204",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_46",
+     "on_screen_text": [
+      "Small vertical labels on the server panels are present but not legible at this resolution.",
+      "No headline, body copy, or CTA appears within the image itself. The ad copy and \"Learn more\" CTA were supplied separately."
+     ],
+     "summary": "A portrait-format photo of a woman with orange braids in a black top servicing a beige-and-grey server rack in a data-center setting. The image conveys hands-on AI infrastructure work. It has no text overlay, so the headline-style copy and the \"Learn more\" CTA would be added by the ad itself.",
+     "visual_details": [
+      "A woman with long auburn/orange braids, pulled back with a dark headband, in side profile facing left",
+      "She wears a fitted black long-sleeve top and a gold hoop earring, with a small green accent near her ear",
+      "Her right hand grips the edge of a beige, speckled-texture server panel while her left hand rests on the panel's side",
+      "Server racks have dark grey and black chassis with beige front panels, arranged in a vertical stack",
+      "Dark grey cylindrical vent or fan-style perforations line the rack on the left side of the frame",
+      "Portrait-orientation, medium close-up framing with a shallow depth of field that blurs the background racks",
+      "Cool, neutral lighting with a data-center or technical-facility setting"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.45
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_1204"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 400.56
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.45
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_1204"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.12
+     },
+     "spend_usd": 400.56
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should the sizing guide show its audience more explicitly? Placement approval requires the shipped creative to use AI factory build and infrastructure guide message. Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_46 in the Northeast with the full $120 because it produced 90 unique confirmed AI factory guide downloads at $4.45 each, with a 5% failed guide delivery rate under the 8% limit. Keep its shipped copy, which promotes an overview of AI factory systems and infrastructure choices with the 'Learn more' CTA, visible as shipped to meet the placement requirement. Ad_47 matches on cost per download, but its 6.12% failed guide delivery rate makes it the weaker choice. The evidence does not show whether the sizing guide should name its audience more explicitly, so that question stays open. No test is proposed."
+ }
+}

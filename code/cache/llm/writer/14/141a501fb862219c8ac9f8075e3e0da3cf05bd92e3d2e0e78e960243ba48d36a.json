@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_111",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_140",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_370"
+     }
+    }
+   ],
+   "as_of": "2026-11-15",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-18",
+   "draft_rationale_from_code": "Fund ad_140 in the Northeast with $130 ($5.50 per workflow, workflow verification failure rate 10%). ad_139 in the West Coast looks cheaper at $4.07 per workflow, but that scope isn’t eligible, so only the eligible breakdown counts. ad_139 in the Northeast is cheaper at $4.19 per workflow, but its workflow verification failure rate is 13%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_139",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.19
+     },
+     "qualifying_outcomes": 105,
+     "scope": {
+      "scope_id": "scope_370"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": false,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.0
+     },
+     "spend_usd": 440.05
+    },
+    {
+     "ad_variant_id": "ad_140",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.5
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_370"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "workflow_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.0
+     },
+     "spend_usd": 440.05
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $130 when the client is optimizing for first verified assigned workflows after install and caps the workflow verification failure rate at 12%? Count the first assigned workflow after an attributed new install if its output matches the expected result.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "workflow_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_verified_assigned_workflow_after_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_140 in the Northeast with the full $130. It delivers a cost per first verified assigned workflow after install of $5.50, with a workflow verification failure rate of 10%, within the 12% cap. The cheaper ad_139 in the Northeast, at $4.19 per workflow, has a 13% verification failure rate, so it breaks the cap and is not eligible. A cheaper-looking West Coast result does not count because that region is not eligible for this decision."
+ }
+}

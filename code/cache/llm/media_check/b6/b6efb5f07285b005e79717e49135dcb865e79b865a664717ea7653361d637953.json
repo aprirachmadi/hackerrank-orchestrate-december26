@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Download the assigned Postman guide to managing API sprawl.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "md5": "3ee62d49bd463ae5eb3b77d423f6ccb1"
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "evidence": "The guide cover reads \"Platform Engineering for Financial Services: From API Sprawl to Governed by Default\", so the financial-services edition name is visible in the served artwork.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

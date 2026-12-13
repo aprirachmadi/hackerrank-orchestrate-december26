@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_141",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_101",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_387"
+     }
+    }
+   ],
+   "as_of": "2026-07-26",
+   "budget_usd": "135",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-28",
+   "draft_rationale_from_code": "Fund ad_101 in Los Angeles with $135 ($5.62 per order, paid pickup cancellation rate 6%). ad_102 in Orange County looks cheaper at $4.16 per order, but that scope isn’t eligible, so only the eligible breakdown counts. ad_102 in Los Angeles is cheaper at $4.28 per order, but its paid pickup cancellation rate is 9%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.28
+     },
+     "qualifying_outcomes": 210,
+     "scope": {
+      "scope_id": "scope_387"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.0
+     },
+     "spend_usd": 898.7
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.62
+     },
+     "qualifying_outcomes": 160,
+     "scope": {
+      "scope_id": "scope_387"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 898.7
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $135 when the client is optimizing for fulfilled paid featured-drink orders and caps the paid pickup cancellation rate at 8%? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_101 in Los Angeles with the full $135. It delivers fulfilled paid featured tiramisu drink orders at $5.62 each, with a paid pickup cancellation rate of 6%, under the 8% cap. The trap is ad_102 in Los Angeles, which is cheaper at $4.28 per order, but its 9% cancellation rate breaks the cap, so it does not earn the budget. The Orange County figure for ad_102 looks cheaper still, but that breakdown is not eligible and does not count."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_58",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_131",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_241"
+     }
+    }
+   ],
+   "as_of": "2026-08-28",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_58",
+     "finding": "Arm_01 (ad_131) spent $615.90 for 55 qualifying outcomes ($11.20 each); 28 of 315 = 8.89%, which meets the 10% limit. Arm_02 (ad_184) spent $615.90 and its qualifying outcomes are still pending; 50 of 570 = 8.77%, which meets the 10% limit. The arms are not a clean comparison: the publisher check is still open at the cutoff.",
+     "held_fixed": [
+      "offer",
+      "CTA",
+      "media",
+      "original body copy",
+      "market",
+      "channel",
+      "mutually exclusive assignment roster",
+      "matched audit window"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "ad_131 as it ran",
+      "ad_131 with only the opening line of copy changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the opening line of copy only if it lowers cost per verified first sandbox campaign published with first sandbox publish failure rate at or below 10% after both arms settle.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm",
+      "one assignment roster, eligible scope only"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-31",
+   "draft_rationale_from_code": "Fund ad_131 in Texas with $120 ($11.20 per published campaign, first sandbox publish failure rate 8.89%). The completed test isn’t a clean comparison because the publisher check is still open at the cutoff, so its lift can’t be credited; a rerun should assign everyone from one roster in the eligible scope. Next, test the opening line of copy on its own: ad_131 as it ran against ad_131 with only the opening line of copy changed. ad_184 in Texas can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_131",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.2
+     },
+     "qualifying_outcomes": 55,
+     "scope": {
+      "scope_id": "scope_241"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.89
+     },
+     "spend_usd": 615.9
+    },
+    {
+     "ad_variant_id": "ad_184",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_241"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_sandbox_publish_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.77
+     },
+     "spend_usd": 615.9
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Decide whether Texas should finance the newer LinkedIn sandbox ad for the next enrollment. Reconstruct the assigned-arm readout and verify what has actually passed the first-publication check. Say how to revise the comparison or what to wait for if the edit is not ready. Count one first sandbox campaign that passes publication verification per eligible marketer.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_sandbox_publish_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_sandbox_campaign_published",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_131 in Texas with $120 for the next enrollment. It delivered $11.20 per verified first sandbox campaign published, and its first sandbox publish failure rate of 8.89% meets the 10% limit. Don't credit the completed test's lift to either ad: the publisher check was still open at the cutoff, and ad_184's cost per outcome is still pending, so it can't be funded yet. Next, test only the opening line of copy: ad_131 as it ran against ad_131 with only the opening line changed, both drawn from one roster in the eligible Texas scope. Credit the new opening line only if it lowers cost per verified campaign and keeps the failure rate at or below 10% after both arms settle."
+ }
+}

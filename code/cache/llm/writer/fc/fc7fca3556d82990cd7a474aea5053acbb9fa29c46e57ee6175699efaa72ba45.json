@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_436",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_68",
+     "allocation_usd": 72,
+     "scope": {
+      "scope_id": "scope_920"
+     }
+    }
+   ],
+   "as_of": "2026-12-17",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-20",
+   "draft_rationale_from_code": "Fund ad_68 in West Midlands with $72 ($8.62 per order, stock-related cancellation rate 6.35%). The other $73 stays unallocated because ad_68 is capped at $72 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.75
+     },
+     "qualifying_outcomes": 234,
+     "scope": {
+      "scope_id": "scope_919"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 1344.72
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.62
+     },
+     "qualifying_outcomes": 156,
+     "scope": {
+      "scope_id": "scope_920"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.35
+     },
+     "spend_usd": 1344.72
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for fulfilled featured multipack orders before the next operating cutoff? Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 73
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_68 in the West Midlands with $72 for fulfilled featured multipack orders, and leave the other $73 unallocated. Ad_68 delivers each fulfilled order at $8.62, and its stock-related cancellation rate of 6.35% sits under the 8% limit. The trap is the remaining $73: ad_68 is capped at $72 by its current ad limit, and no other eligible option can absorb it, so only $72 of additional spend can actually be used before the 20 December decision deadline. No test is proposed because the decision rests on confirmed figures."
+ }
+}

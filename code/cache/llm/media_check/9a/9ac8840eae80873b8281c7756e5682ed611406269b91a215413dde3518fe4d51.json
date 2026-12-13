@@ -1,0 +1,19 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "md5": "3adb9b8e8bdf318724add19d2659b728"
+   }
+  ],
+  "requirement": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+ },
+ "result": {
+  "evidence": "Both matcha presentations appear together: the left cup labeled 'tea'ramisu Matcha Latte' has a green-topped foam, and the right cup labeled 'with Cap' is matcha with a brown cap, with no oolong artwork shown.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

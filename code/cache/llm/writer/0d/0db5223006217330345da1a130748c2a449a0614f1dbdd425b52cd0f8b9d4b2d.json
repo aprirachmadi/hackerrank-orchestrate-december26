@@ -1,0 +1,229 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_06",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_27",
+     "allocation_usd": 74,
+     "scope": {
+      "scope_id": "scope_02"
+     }
+    },
+    {
+     "ad_variant_id": "ad_27",
+     "allocation_usd": 86,
+     "scope": {
+      "scope_id": "scope_104"
+     }
+    }
+   ],
+   "as_of": "2026-02-04",
+   "budget_usd": "160.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-07",
+   "draft_rationale_from_code": "Fund ad_27 in the United States with $74 ($2.83 per download, guide delivery failure rate 5.26%) and ad_27 in Canada with $86 ($2.84 per download, guide delivery failure rate 5%). ad_24 in Berlin looks cheaper at $1.77 per download, but that scope isn’t eligible, so only the eligible breakdown counts. ad_26 in Canada is cheaper at $2.60 per download, but its guide delivery failure rate is 20%, outside the limit. ad_25 in the United States can’t be funded yet because its guide delivery failure rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.8
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_02"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 56.0
+    },
+    {
+     "ad_variant_id": "ad_27",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.83
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_02"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.26
+     },
+     "spend_usd": 51.0
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.5
+     },
+     "qualifying_outcomes": 14,
+     "scope": {
+      "scope_id": "scope_02"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": null,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 63.0
+    },
+    {
+     "ad_variant_id": "ad_26",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.85
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_02"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 76.0
+    },
+    {
+     "ad_variant_id": "ad_26",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.6
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_104"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.0
+     },
+     "spend_usd": 52.0
+    },
+    {
+     "ad_variant_id": "ad_27",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.84
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_104"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": true,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.0
+     },
+     "spend_usd": 54.0
+    },
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.73
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_104"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": null,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 71.0
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.75
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_104"
+     },
+     "secondary": {
+      "limit": 7.0,
+      "meets_limit": false,
+      "name": "guide_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 69.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Postman's account lead wants one cost-per-download figure for the ad you would renew across the United States and Canada. Build it from the two approved deliveries and explain how that figure differs from the form-submission story. Then split the $160 using each market's own failed-delivery check and cap. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "7",
+   "secondary_metric": "guide_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Renew ad_27 and split the $160 budget: $74 for the United States and $86 for Canada. Its two approved deliveries together cost $51 for 18 downloads and $54 for 19, so the combined cost per download is between $2.83 and $2.84. Each market passed its own 7% delivery-failure cap (5.26% and 5%). The figure counts only unique, confirmed downloads of the intended guide, not form submissions. Cheaper ads were excluded: ad_26 in Canada is $2.60 per download but fails the cap at 20%, and ad_25 in the United States is still pending its delivery check."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Take up to 40% off select styles. Valid in participating stores now through December 28, 2026.\nCTA: Get Directions",
+  "media": [
+   {
+    "file": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "md5": "7a95d83a757d97742a8bcb84dfddf832"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Up to 40% off select styles",
+   "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer.",
+   "new balance (on each of the three shopping bags)"
+  ],
+  "summary": "A minimalist New Balance holiday promotion showing three branded shopping bags (white, red, grey) on a beige backdrop under a centered serif headline offering up to 40% off select styles. The bottom fine print gives the offer window as November 19 through December 28, 2026, valid on newbalance.com and in participating stores. The image itself does not show the 'Get Directions' CTA or the 'now through December 28, 2026' wording from the supplied ad copy, so those details differ from the on-screen text.",
+  "visual_details": [
+   "New Balance stacked-N logo in black at top center",
+   "Three paper shopping bags centered on a warm beige seamless background, with soft shadows beneath them",
+   "Left bag: white with red tissue paper spilling from the top and a red 'new balance' wordmark",
+   "Center bag: larger, solid red, with white tissue paper at the top and a white 'new balance' wordmark",
+   "Right bag: grey-taupe with white tissue paper at the top and a white 'new balance' wordmark",
+   "Headline set in large black serif type, centered, with 'Up to 40% off' above 'select styles'",
+   "Small black serif fine print block centered at the bottom",
+   "Product-free, minimalist studio composition with a neutral, muted palette apart from the red accents",
+   "No people, no product shoes shown, and no 'Get Directions' button or other CTA visible in this still"
+  ]
+ }
+}

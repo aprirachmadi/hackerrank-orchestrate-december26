@@ -1,0 +1,33 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Use the assigned Stripe Payment Link to complete a test-mode checkout.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "frames": [
+     20.75,
+     21.25,
+     21.75,
+     22.25,
+     22.75,
+     23.25,
+     23.75,
+     24.25
+    ],
+    "md5": "b2ffd793f23471d2c516298555aef268",
+    "window": [
+     20700,
+     24500
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "The purple title card reads \"Start selling in minutes with payment links\" in white, clearly legible across the played frames, and no checkout capture appears.",
+  "timestamp": "00:20.8",
+  "verdict": "pass"
+ }
+}

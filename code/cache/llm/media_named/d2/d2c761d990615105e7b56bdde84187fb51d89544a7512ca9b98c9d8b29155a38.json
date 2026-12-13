@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "md5": "fbf581ab114aac834463c9fe4d67dd36"
+   }
+  ],
+  "requirement": "AirPods Max 2 creative"
+ },
+ "result": {
+  "evidence": "The served ad is an Apple Watch Series 12 heart rate sensing creative with file name apple-watch-series-12, not the AirPods Max 2 creative the placement approval requires.",
+  "timestamp": "",
+  "verdict": "fail"
+ }
+}

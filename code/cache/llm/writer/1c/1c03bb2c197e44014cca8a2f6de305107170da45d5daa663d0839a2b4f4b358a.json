@@ -1,0 +1,185 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_216",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_195",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1169"
+     }
+    }
+   ],
+   "as_of": "2026-03-26",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_216",
+     "finding": "Arm_01 (ad_194) spent $775.44 for 69 qualifying outcomes ($11.24 each); 40 of 536 = 7.46%, which meets the 10% limit. Arm_02 (ad_195) spent $775.44 for 93 qualifying outcomes ($8.34 each); 28 of 427 = 6.56%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "played video window 00:07.8–00:12 versus 00:00–00:05.2"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:03.7–00:05.2 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible Fold8 switcher order and eligible fold8 return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_195",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:03.7–00:05.2 moment.",
+     "reason": "That segment drew 62 CTA clicks from 7364 playbacks (0.84 per 100) versus 0.40 in the current opening.",
+     "reference": "00:03.7–00:05.2",
+     "source_id": "video-segment_524"
+    }
+   ],
+   "decision_deadline": "2026-03-29",
+   "draft_rationale_from_code": "Fund ad_195 in California with $160 ($8.34 per order, Fold8 return rate 6.56%). The ad_195 creative that played meets the signed creative note: The on-screen text \"SAMSUNG presents\" is clearly visible over the cast on the sofa in the opening frames at 00:00.1. ad_194 is held back because what played does not meet that note: No 'Samsung presents' introduction appears in any played frame; the only on-screen text is the 'Quick Share' title and the small Quick Share… at 00:07.8–00:11.8. The completed test ($11.24 versus $8.34 per order) changed only the played video window (00:07.8–00:12 versus 00:00–00:05.2), so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_194",
+     "evidence": "No 'Samsung presents' introduction appears in any played frame; the only on-screen text is the 'Quick Share' title and the small Quick Share disclaimer at the bottom.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1169",
+     "timestamp": "00:07.8–00:11.8",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_195",
+     "evidence": "The on-screen text \"SAMSUNG presents\" is clearly visible over the cast on the sofa in the opening frames.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. This renewal is for the cast-led opening in the teaser slot. The “Samsung presents” introduction must be visible in the served window. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1169",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_195",
+     "on_screen_text": [
+      "00:00.1 SAMSUNG presents",
+      "00:01.3 switchers",
+      "00:08.2 Quick Share available between select Galaxy devices and compatible Apple devices; subj. to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop is a registered trademark of Apple Inc.",
+      "00:08.8 Quick Share available between select Galaxy devices and compatible Apple devices; subj. to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop is a registered trademark of Apple Inc.",
+      "00:09.4 Quick Share",
+      "00:10.1 Quick Share",
+      "00:10.1 Quick Share prompt: Accept / Decline",
+      "00:12.6 The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+      "00:13.2 The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+      "00:13.8 The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+      "00:14.4 SAMSUNG"
+     ],
+     "summary": "A 15-second Samsung social video for the Galaxy Z Fold8 Ultra and Fold8, themed around Quick Share file sharing. It opens with a lifestyle vignette of three people on a sofa (a 'switchers' title card), moves to close-ups of the lilac Fold8 and a Quick Share prompt, then closes on a product hero shot of the plum Ultra and lilac Fold8 with the 'with Quick Share' tagline and a SAMSUNG end card. Small print notes Quick Share availability and an AirDrop trademark disclaimer. The ad copy ('Explore what you can do on the Galaxy Z Fold8') and the 'Learn More' CTA were supplied with the request and do not appear on screen.",
+     "visual_details": [
+      "00:00.1-00:01.9 Woman in a pale yellow cardigan with curly hair sits on a navy velvet sofa holding a lilac foldable phone; a man in a green textured shirt sits beside her, holding a dark phone.",
+      "00:00.1-00:01.3 White 'SAMSUNG presents' and 'switchers' title cards overlay the living room; framed abstract art and a brass globe lamp in the background.",
+      "00:01.9-02:50 Close-ups of the man in a green textured shirt and then in a white tank top, speaking, with a thin gold chain necklace.",
+      "00:03.2 Close-up of the woman with curly hair, gold hoop earring and pearl ring, looking down.",
+      "00:04.4-05.1 Medium two-shot on the sofa; the woman holds a small white card, the man gestures while talking.",
+      "00:05.7-06.3 Older woman with long highlighted hair, brown knit top and gold ring, seated in a cream chair; a hand enters frame in the foreground at 00:06.3.",
+      "00:06.9-07.6 Man in a white tank top leaning forward with a gold chain, a navy cushion visible at the bottom edge.",
+      "00:08.2-08.8 Close-up of a hand holding the lilac Galaxy Z Fold8 with dual rear cameras, showing a 12:45 lock screen; the woman's ring is visible.",
+      "00:09.4-10.1 Product shot on a wooden table: a hand holds an unfolded phone on a home screen with a Quick Share card, and a finger taps 'Accept'.",
+      "00:11.3-11.9 Shirtless man on a navy sofa, speaking, with a gold necklace; framed artwork and a wooden sideboard behind him.",
+      "00:12.6-13.8 Product hero shot: dark plum Galaxy Z Fold8 Ultra and lilac Fold8 standing on a wooden table, rear cameras visible, a black phone at the right edge, blurred bookshelf background; slight push-in across frames.",
+      "00:14.4 Black end card with white SAMSUNG wordmark centered."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_195",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.34
+     },
+     "qualifying_outcomes": 93,
+     "scope": {
+      "scope_id": "scope_1169"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.56
+     },
+     "spend_usd": 775.44
+    },
+    {
+     "ad_variant_id": "ad_194",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 11.24
+     },
+     "qualifying_outcomes": 69,
+     "scope": {
+      "scope_id": "scope_1169"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_fold8_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 775.44
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The California Fold8 team wants to renew one of the two edits actually shown to switchers. Check the video playback window and check the current brief for the placement. How much of the observed lift can the team use, and what should a follow-up isolate? Count one paid, fulfilled Fold8 switcher order per eligible household after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_fold8_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_fold8_switcher_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video with the 00:03.7–00:05.2 moment (source video-segment_524).",
+    "reason": "That segment drew 62 CTA clicks from 7364 playbacks (0.84 per 100) versus 0.40 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_195 in California with $160 today: it delivered $8.34 per order versus $11.24 for ad_194, with a 6.56% eligible Fold8 return rate under the 10% limit. Ad_194 stays off because its played frames lack the required 'SAMSUNG presents' introduction, which ad_195 shows at 00:00.1. The only changed element was the played video window (00:07.8–00:12 versus 00:00–00:05.2), so that window explains the full gap. Next, test the 00:03.7–00:05.2 moment as the opening of ad_195 against the current opening, holding audience, copy, CTA, offer and placement fixed; switch only if cost per retained eligible Fold8 switcher order falls and return rate stays at or below 10%."
+ }
+}

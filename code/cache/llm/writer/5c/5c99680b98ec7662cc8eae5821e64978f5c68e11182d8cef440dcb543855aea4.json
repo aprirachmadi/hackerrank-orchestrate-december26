@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_309",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_38",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_484"
+     }
+    }
+   ],
+   "as_of": "2026-11-08",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-11-12",
+   "draft_rationale_from_code": "Fund ad_38 in California with $155 ($7.40 per trade-in estimate, invalid estimate rate 6%). ad_37 in New York looks cheaper at $5.18 per trade-in estimate, but that scope isn’t eligible, so only the eligible breakdown counts. ad_37 in California is cheaper at $5.45 per trade-in estimate, but its invalid estimate rate is 9%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_37",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.45
+     },
+     "qualifying_outcomes": 266,
+     "scope": {
+      "scope_id": "scope_484"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": false,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.0
+     },
+     "spend_usd": 1450.96
+    },
+    {
+     "ad_variant_id": "ad_38",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.4
+     },
+     "qualifying_outcomes": 196,
+     "scope": {
+      "scope_id": "scope_484"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 1450.96
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $155 when the client is optimizing for first completed eligible trade-in estimates and caps the invalid estimate rate at 8%? Count the first completed trade-in estimate for a supported device and condition.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_38 in California with the full $155. It is the only option that meets the 8% cap on invalid estimates, at 6%, and it costs $7.40 per completed eligible trade-in estimate across 196 outcomes. ad_37 in California is cheaper at $5.45 per estimate, but its invalid estimate rate is 9%, which breaks the limit. The $5.18 figure for ad_37 in New York looks cheaper, but that region is not eligible, so it does not count."
+ }
+}

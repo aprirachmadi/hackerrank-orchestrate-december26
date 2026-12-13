@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_121",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_92",
+     "allocation_usd": 52,
+     "scope": {
+      "scope_id": "scope_319"
+     }
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "allocation_usd": 70,
+     "scope": {
+      "scope_id": "scope_320"
+     }
+    }
+   ],
+   "as_of": "2026-09-23",
+   "budget_usd": "184",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_92 copy",
+      "ad_92 with one rewritten line"
+     ],
+     "available_for_test_usd": 62,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible air monarch iv order and eligible air monarch iv return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 60,
+     "fits_budget": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_92",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+     "source_id": "ad_92"
+    }
+   ],
+   "decision_deadline": "2026-09-26",
+   "draft_rationale_from_code": "Fund ad_92 in California with $52 ($3.54 per order, Air Monarch IV return rate 7.55%) and ad_93 in New York with $70 ($4.84 per order, Air Monarch IV return rate 8.16%). The other $62 stays unallocated because ad_92 is capped at $52 by its current ad limit and New York is capped at $70, and no other eligible option can take the rest. The proposed test costs $60 against $62 left, so it fits the budget. ad_93 in California is cheaper at $2.79 per order, but its Air Monarch IV return rate is 13.11%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.54
+     },
+     "qualifying_outcomes": 26,
+     "scope": {
+      "scope_id": "scope_319"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.55
+     },
+     "spend_usd": 92.0
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.84
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_320"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.16
+     },
+     "spend_usd": 92.0
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.79
+     },
+     "qualifying_outcomes": 33,
+     "scope": {
+      "scope_id": "scope_319"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.11
+     },
+     "spend_usd": 92.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Nike wants more first purchases to stay sold after the returns window. Propose a test that gives buyers a size cue earlier. Use the mature evidence to fund the approved rollout placements in California and New York up to their applicable caps. Assess a separate test slot in California using the balance after those rollout allocations. A useful comparison requires at least $27 of media per arm plus a one-time $6 setup fee. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 62
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\" so it names the qualifying step directly, and keep everything else in the ad fixed.",
+    "reason": "This isolates the copy as the only change in the test."
+   }
+  ],
+  "rationale": "Fund ad_92 in California with $52 and ad_93 in New York with $70, since both meet the 10% Air Monarch IV return limit, which leaves $62 unallocated. ad_92 costs $3.54 per order with a 7.55% return rate, and ad_93 costs $4.84 per order with an 8.16% return rate. The trap to avoid is ad_93 in California, which is cheaper at $2.79 per order but has a 13.11% return rate, outside the limit. Run the one-line copy test in California for $60 ($27 per arm plus a $6 setup fee) from the $62 left, and switch only if it lowers cost per retained Air Monarch IV order while the return rate stays at or below 10% after both arms settle. The budget covers the test, and the 2026-09-26 decision deadline leaves time to act on the result."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_226",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_433"
+     }
+    }
+   ],
+   "as_of": "2026-04-26",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-30",
+   "draft_rationale_from_code": "Fund ad_76 in Greater London with $155 ($5.71 per test drive, dealer no-show rate 16%). ad_75 in West Midlands looks cheaper at $4.33 per test drive, but that scope isn’t eligible, so only the eligible breakdown counts. ad_75 in Greater London is cheaper at $4.41 per test drive, but its dealer no-show rate is 19%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.41
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_433"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": false,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 19.0
+     },
+     "spend_usd": 485.05
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.71
+     },
+     "qualifying_outcomes": 85,
+     "scope": {
+      "scope_id": "scope_433"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 16.0
+     },
+     "spend_usd": 485.05
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $155 when the client is optimizing for attended eligible Kangoo E-Tech test drives and caps the dealer no-show rate at 18%? Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_76 in Greater London with the full $155 before 2026-04-30. It is the only option that meets the 18% dealer no-show cap, with a 16% no-show rate and $5.71 per attended eligible Kangoo E-Tech test drive. The trap to avoid is ad_75 in Greater London, which is cheaper at $4.41 per test drive but has a 19% no-show rate, so it breaks the cap and is excluded. No creative changes or further test are proposed."
+ }
+}

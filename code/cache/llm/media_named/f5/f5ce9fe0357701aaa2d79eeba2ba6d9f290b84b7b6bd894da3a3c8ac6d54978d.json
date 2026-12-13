@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "md5": "22854fb9ad2d18aa58ef36af9e720385"
+   }
+  ],
+  "requirement": "Parbhani participating parlour wording and storefront creative"
+ },
+ "result": {
+  "evidence": "The served still shows an Amul parlour storefront with 'Amul Parlour now open at Vidya Nagar, Nandkheda Road, Parbhani' wording, and the ad copy references a participating Amul parlour in Parbhani, matching the named package.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

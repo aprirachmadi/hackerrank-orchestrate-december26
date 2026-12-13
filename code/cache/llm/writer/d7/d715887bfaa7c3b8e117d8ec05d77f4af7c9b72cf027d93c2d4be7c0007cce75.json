@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_545",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_98",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_608"
+     }
+    }
+   ],
+   "as_of": "2026-10-14",
+   "budget_usd": "130",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-18",
+   "draft_rationale_from_code": "Fund ad_98 in Colorado with $65 ($10.79 per order, seven-day uninstall rate 7.95%). The other $65 stays unallocated because ad_98 is capped at $65 by its current ad limit, and no other eligible option can take the rest. ad_97 in Colorado can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_608"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.25
+     },
+     "spend_usd": 118.68
+    },
+    {
+     "ad_variant_id": "ad_98",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.79
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_608"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.95
+     },
+     "spend_usd": 118.68
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $130 today? The client needs fulfilled first app orders and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 65
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Commit $65 today to ad_98 in Colorado, not the full $130, and leave the other $65 unallocated for now. ad_98 is the only option with a confirmed cost per order, $10.79 across 11 qualifying first app orders, and its seven-day uninstall rate of 7.95% meets the 10% limit. The remaining $65 stays unallocated because ad_98 is capped at $65 by its current ad limit and no other eligible option can absorb it. ad_97 in Colorado can't be funded yet because its cost per order results are still pending at the cutoff, even though its seven-day uninstall rate of 7.25% passes."
+ }
+}

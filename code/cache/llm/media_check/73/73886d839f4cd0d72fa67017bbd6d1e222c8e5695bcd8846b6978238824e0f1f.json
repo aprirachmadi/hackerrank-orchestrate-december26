@@ -1,0 +1,33 @@
+{
+ "kind": "media_check",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check which of your household’s unlocked phones qualify before transferring four lines.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "frames": [
+     1.75,
+     2.25,
+     2.75,
+     3.25,
+     3.75,
+     4.25,
+     4.75,
+     5.25
+    ],
+    "md5": "a2789738e90c4bdc44d0dea65de752cf",
+    "window": [
+     1700,
+     5400
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The current price-led slot is cleared only if the starting monthly price and four-line qualifier are both legible on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "evidence": "Played frames show only \"Same phones. New plan.\" and phone-case imagery; no starting monthly price or four-line qualifier appears as on-screen text.",
+  "timestamp": "00:01.7-00:05.4",
+  "verdict": "fail"
+ }
+}

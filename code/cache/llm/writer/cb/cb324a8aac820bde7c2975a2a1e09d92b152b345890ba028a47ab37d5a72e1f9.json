@@ -1,0 +1,141 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_85",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_97",
+     "allocation_usd": 130,
+     "scope": {
+      "scope_id": "scope_213"
+     }
+    }
+   ],
+   "as_of": "2026-10-17",
+   "budget_usd": "130",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_85",
+     "finding": "Arm_01 (ad_97) spent $476.84 for 84 qualifying outcomes ($5.68 each); 63 of 665 = 9.47%, which meets the 10% limit. Arm_02 (ad_174) spent $476.84 for 147 qualifying outcomes ($3.24 each); seven-day uninstall rate is pending.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_97 copy",
+      "ad_97 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled first app order from new install and seven-day uninstall rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_97",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+     "source_id": "ad_97"
+    }
+   ],
+   "decision_deadline": "2026-10-21",
+   "draft_rationale_from_code": "Fund ad_97 in Colorado with $130 ($5.68 per order, seven-day uninstall rate 9.47%). The completed test ($5.68 versus $3.24 per order) changed only the opening line of copy, so the difference can be credited to that change. Next, test one line of ad copy on its own: current ad_97 copy against ad_97 with one rewritten line. ad_174 in Colorado can’t be funded yet because its seven-day uninstall rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_97",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.68
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_213"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.47
+     },
+     "spend_usd": 476.84
+    },
+    {
+     "ad_variant_id": "ad_174",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.24
+     },
+     "qualifying_outcomes": 147,
+     "scope": {
+      "scope_id": "scope_213"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": null,
+      "name": "seven_day_uninstall_rate",
+      "operator": "<=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 476.84
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Review the A/B report for fulfilled first app orders. Can the team apply the proposed creative edit in Colorado before the next flight? Use the first paid app order after an ad-attributed new install, once the order is fulfilled.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "seven_day_uninstall_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_first_app_order_from_new_install",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” so it names the qualifying step directly, keeping everything else in the ad fixed.",
+    "reason": "This isolates the copy as the only change being tested."
+   }
+  ],
+  "rationale": "Fund ad_97 in Colorado with the full $130. It delivered $5.68 per fulfilled first app order from a new install, and its seven-day uninstall rate of 9.47% is within the 10% limit. Ad_174 had a lower cost of $3.24 per order, but its seven-day uninstall rate is still pending, so it cannot be funded yet. The completed test changed only the opening line of copy, so that line explains the cost gap. The proposed copy edit cannot be applied to the Colorado flight yet because its test has not run; it must settle before the 2026-10-21 deadline."
+ }
+}

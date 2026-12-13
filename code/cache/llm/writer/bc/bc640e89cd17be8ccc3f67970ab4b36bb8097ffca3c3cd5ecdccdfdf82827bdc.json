@@ -1,0 +1,130 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_611",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_135",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1058"
+     }
+    }
+   ],
+   "as_of": "2026-10-09",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-10-12",
+   "draft_rationale_from_code": "Fund ad_135 in the Northeast with $125 ($3.71 per review, first exercise test failure rate 10.34%). It beats ad_136 in the Northeast, which also meets the limit but costs $3.10 per review.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.71
+     },
+     "qualifying_outcomes": 80,
+     "scope": {
+      "scope_id": "scope_1058"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.34
+     },
+     "spend_usd": 297.16
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.19
+     },
+     "qualifying_outcomes": 48,
+     "scope": {
+      "scope_id": "scope_1058"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.52
+     },
+     "spend_usd": 297.16
+    },
+    {
+     "ad_variant_id": "ad_135",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.75
+     },
+     "qualifying_outcomes": 44,
+     "scope": {
+      "scope_id": "scope_1059"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.84
+     },
+     "spend_usd": 297.16
+    },
+    {
+     "ad_variant_id": "ad_136",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.1
+     },
+     "qualifying_outcomes": 96,
+     "scope": {
+      "scope_id": "scope_1059"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "first_exercise_test_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.41
+     },
+     "spend_usd": 297.16
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Where would the next spend be backed by the most efficient qualified delivery for first submitted reviews of passing agent changes? Explain which breakdown matters. Credit one review per eligible developer once the assigned change passes the tests and they submit the review.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "first_exercise_test_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_submitted_review_of_passing_agent_change",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_135 in the Northeast with the full $125, since it delivers first submitted reviews of passing agent changes at $3.71 per review (cost per outcome) with a first exercise test failure rate of 10.34%, under the 12% limit. The draft's comparison is wrong: ad_136 in the Northeast costs $6.19 per review, not $3.10. The $3.10 figure belongs to ad_136 in the other region, where it is the cheapest option (96 qualifying reviews, 9.41% failure rate), while ad_135 there costs $6.75. Because efficiency differs by region, ad_136 in the other region may be the better source of reviews, so test it against ad_135 in the Northeast before the 2026-10-12 deadline."
+ }
+}

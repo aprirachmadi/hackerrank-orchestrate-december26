@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_123",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_176",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_217"
+     }
+    }
+   ],
+   "as_of": "2026-07-25",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_123",
+     "finding": "Arm_01 (ad_102) spent $606.06 for 78 qualifying outcomes ($7.77 each); 28 of 424 = 6.6%, which meets the 8% limit. Arm_02 (ad_176) spent $606.06 for 162 qualifying outcomes ($3.74 each); 36 of 480 = 7.5%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy",
+      "CTA no label versus “Learn More”"
+     ]
+    },
+    {
+     "arms": [
+      "ad_102 as it ran",
+      "ad_102 with only the opening line of copy changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the opening line of copy only if it lowers cost per fulfilled paid featured tiramisu drink order with paid pickup cancellation rate at or below 8% after both arms settle.",
+     "held_fixed": [
+      "CTA no label",
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-27",
+   "draft_rationale_from_code": "Fund ad_176 in Los Angeles with $135 ($3.74 per order, paid pickup cancellation rate 7.5%). The completed test ($7.77 versus $3.74 per order) changed the opening line of copy and also the CTA (no label versus “Learn More”), so the result can’t be credited to one edit. It can be repeated only in eligible markets (Los Angeles); Orange County is not eligible. Next, test the opening line of copy on its own: ad_102 as it ran against ad_102 with only the opening line of copy changed.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.77
+     },
+     "qualifying_outcomes": 78,
+     "scope": {
+      "scope_id": "scope_217"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.6
+     },
+     "spend_usd": 606.06
+    },
+    {
+     "ad_variant_id": "ad_176",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.74
+     },
+     "qualifying_outcomes": 162,
+     "scope": {
+      "scope_id": "scope_217"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.5
+     },
+     "spend_usd": 606.06
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in fulfilled paid featured-drink orders. What can we claim and where could we repeat it? Count a paid order for a featured tiramisu drink once it is fulfilled and count each order ID once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_176 in Los Angeles with $135, since it delivered a $3.74 cost per order versus $7.77 for ad_102, with a paid pickup cancellation rate of 7.5%, under the 8% limit. You can't credit the gain to the opening line of copy alone, because the test also changed the CTA (no label versus \"Learn More\"). Repeat it only in Los Angeles, as Orange County is not eligible. Next, run ad_102 as it ran against ad_102 with only the opening line changed, and credit the opening line only if cost per fulfilled paid featured tiramisu drink order and the 8% cancellation limit both hold after both arms settle."
+ }
+}

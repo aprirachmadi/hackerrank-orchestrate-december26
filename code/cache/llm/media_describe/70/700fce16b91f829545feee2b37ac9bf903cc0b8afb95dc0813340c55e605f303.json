@@ -1,0 +1,36 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Download the assigned Postman guide to managing API sprawl.\nCTA: Download",
+  "media": [
+   {
+    "file": "media/postman/api-platform-guide-908447204974668.jpg",
+    "md5": "483559cb1efcc1136a3e731941dff993"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "POSTMAN",
+   "A faster way to tame API sprawl.",
+   "Platform engineering tips for a growing API footprint.",
+   "Read the guide",
+   "POSTMAN",
+   "API Platform Engineering:",
+   "From API Sprawl to Governed by Default"
+  ],
+  "summary": "A square Postman paid-social style ad promoting a guide titled 'API Platform Engineering: From API Sprawl to Governed by Default.' It uses the headline 'A faster way to tame API sprawl.' with an orange-and-white palette, a 'Read the guide' button, and a booklet mockup with an isometric illustration. The supplied ad copy and CTA say 'Download' and 'Download', but the creative's button reads 'Read the guide', so the CTA wording differs between the copy and the image.",
+  "visual_details": [
+   "Square 600x600 still image with a white-to-peach/orange gradient background that deepens toward the bottom left.",
+   "Postman logo in the top left: orange circle with a white comet/rocket icon, followed by black uppercase 'POSTMAN' wordmark.",
+   "Large bold black headline in the upper left, set across two lines.",
+   "Dark grey body text in the middle left, set across three lines.",
+   "Solid orange rectangular button with white text 'Read the guide' in the lower left.",
+   "On the right, a white booklet mockup with rounded corners and a thin dark outline, shown at a slight perspective.",
+   "Booklet cover has a small Postman logo, orange heading text, and a dark subtitle.",
+   "Booklet illustration uses an isometric, line-art style: a bank building in a browser window, an orange hexagon with a blue checkmark in a second window, a gold dollar coin, a bar chart card, and a central orange Postman-logo platform connected by lines.",
+   "Some small orange sparkle accents decorate the illustration."
+  ]
+ }
+}

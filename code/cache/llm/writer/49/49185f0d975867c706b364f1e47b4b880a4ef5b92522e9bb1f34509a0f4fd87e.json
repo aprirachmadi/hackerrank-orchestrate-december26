@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_592",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_75",
+     "allocation_usd": 69,
+     "scope": {
+      "scope_id": "scope_315"
+     }
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 78,
+     "scope": {
+      "scope_id": "scope_316"
+     }
+    }
+   ],
+   "as_of": "2026-04-22",
+   "budget_usd": "204",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_75 copy",
+      "ad_75 with one rewritten line"
+     ],
+     "available_for_test_usd": 57,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per attended eligible kangoo e tech test drive and dealer no-show rate stays at or below 18% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 56,
+     "fits_budget": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_75",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+     "source_id": "ad_75"
+    }
+   ],
+   "decision_deadline": "2026-04-26",
+   "draft_rationale_from_code": "Fund ad_75 in Greater London with $69 ($4.52 per test drive, dealer no-show rate 16%) and ad_76 in West Midlands with $78 ($6.50 per test drive, dealer no-show rate 15.22%). The other $57 stays unallocated because ad_75 is capped at $69 by its current ad limit and West Midlands is capped at $78, and no other eligible option can take the rest. The proposed test costs $56 against $57 left, so it fits the budget. ad_76 in Greater London is cheaper at $3.47 per test drive, but its dealer no-show rate is 20.69%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.52
+     },
+     "qualifying_outcomes": 23,
+     "scope": {
+      "scope_id": "scope_315"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 16.0
+     },
+     "spend_usd": 104.0
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.5
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_316"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.22
+     },
+     "spend_usd": 104.0
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.47
+     },
+     "qualifying_outcomes": 30,
+     "scope": {
+      "scope_id": "scope_315"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": false,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 20.69
+     },
+     "spend_usd": 104.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Renault wants small-fleet buyers to arrive for the right electric van at a participating dealer. Recommend an A/B test of a clearer booking cue. Use the mature evidence to fund the approved rollout placements in Greater London and West Midlands up to their applicable caps. Assess a separate test slot in Greater London using the balance after those rollout allocations. A useful comparison requires at least $28 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Count one attended Kangoo E-Tech test drive in the featured trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 57
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite one line of the ad_75 ad copy, currently \"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\", so it names the qualifying step directly while everything else stays fixed.",
+    "reason": "This keeps the copy as the only change in the test, so any difference in results can be attributed to the wording."
+   }
+  ],
+  "rationale": "Fund ad_75 in Greater London at $69 and ad_76 in West Midlands at $78, and hold the remaining $57 for a copy test in Greater London. Both placements meet the 18% dealer no-show limit, with cost per test drive of $4.52 and $6.50. The trap avoided is ad_76 in Greater London, which looks cheaper at $3.47 per test drive but has a 20.69% dealer no-show rate, above the limit. The test changes one line of ad_75's copy, costs $56 with $28 per arm, and fits the $57 left; switch only if cost per test drive falls while no-show stays at or below 18%. The decision is due by 2026-04-26."
+ }
+}

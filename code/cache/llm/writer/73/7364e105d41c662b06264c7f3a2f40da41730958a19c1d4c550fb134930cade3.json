@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_438",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_163",
+     "allocation_usd": 135,
+     "scope": {
+      "scope_id": "scope_179"
+     }
+    }
+   ],
+   "as_of": "2026-04-10",
+   "budget_usd": "135",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_438",
+     "finding": "Arm_01 (ad_58) spent $597.90 for 72 qualifying outcomes ($8.30 each); 60 of 534 = 11.24%, which meets the 12% limit. Arm_02 (ad_163) spent $597.90 for 156 qualifying outcomes ($3.83 each); 72 of 666 = 10.81%, which meets the 12% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy",
+      "CTA “Schedule a test post” versus “Learn More”"
+     ]
+    },
+    {
+     "arms": [
+      "ad_58 as it ran",
+      "ad_58 with only the opening line of copy changed"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Credit the opening line of copy only if it lowers cost per first confirmed two-channel cross post with two-channel publication failure rate at or below 12% after both arms settle.",
+     "held_fixed": [
+      "CTA “Schedule a test post”",
+      "audience",
+      "placement",
+      "offer",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-13",
+   "draft_rationale_from_code": "Fund ad_163 in US Eastern with $135 ($3.83 per cross-post, two-channel publication failure rate 10.81%). The completed test ($8.30 versus $3.83 per cross-post) changed the opening line of copy and also the CTA (“Schedule a test post” versus “Learn More”), so the result can’t be credited to one edit. It can be repeated only in eligible markets (US Eastern); US Pacific is not eligible. Next, test the opening line of copy on its own: ad_58 as it ran against ad_58 with only the opening line of copy changed.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_58",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.3
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_179"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 11.24
+     },
+     "spend_usd": 597.9
+    },
+    {
+     "ad_variant_id": "ad_163",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.83
+     },
+     "qualifying_outcomes": 156,
+     "scope": {
+      "scope_id": "scope_179"
+     },
+     "secondary": {
+      "limit": 12.0,
+      "meets_limit": true,
+      "name": "two_channel_publication_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 10.81
+     },
+     "spend_usd": 597.9
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+   "secondary_limit_pct": "12",
+   "secondary_metric": "two_channel_publication_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_confirmed_two_channel_cross_post",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_163 in US Eastern with the full $135: its first confirmed two-channel cross-posts cost $3.83 each versus $8.30 for ad_58, with a 10.81% two-channel publication failure rate, under the 12% limit. We can't credit one edit, because the test changed both the opening line of copy and the CTA (“Schedule a test post” versus “Learn More”), so the win can only be repeated as a bundle in US Eastern, not US Pacific. Next, test the opening line alone: ad_58 as it ran versus ad_58 with only that line changed, and credit the line only if cost per cross-post and failure rate at or below 12% both hold after both arms settle."
+ }
+}

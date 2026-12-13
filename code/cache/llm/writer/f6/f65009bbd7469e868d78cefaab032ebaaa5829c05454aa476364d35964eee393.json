@@ -1,0 +1,121 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_132",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_09",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1127"
+     }
+    }
+   ],
+   "as_of": "2026-12-18",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-21",
+   "draft_rationale_from_code": "Fund ad_09 in Twin Cities with $125 (170 confirmed units so far, late gift fulfillment rate 4.17%). ad_11 is held back because what played does not meet that note: The served ad shows AirPods Max 2 headphones with copy and file name about AirPods Max, not the required Apple Watch close-up creative. The placement approval requires the Apple Watch close-up; keep that creative visible as shipped.",
+   "media": [
+    {
+     "ad_id": "ad_09",
+     "evidence": "The ad shows two Apple Watch Series 12 units as a mid-scale product hero shot with headline copy, and nothing in the file name, copy, or visuals identifies it as the named 'Apple Watch close-up' package.",
+     "requirement": "Apple Watch close-up",
+     "scope_id": "scope_1127",
+     "timestamp": "n/a",
+     "verdict": "unclear"
+    },
+    {
+     "ad_id": "ad_11",
+     "evidence": "The served ad shows AirPods Max 2 headphones with copy and file name about AirPods Max, not the required Apple Watch close-up creative.",
+     "requirement": "Apple Watch close-up",
+     "scope_id": "scope_1127",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_09",
+     "on_screen_text": [
+      "New",
+      "The most accurate heart rate sensing in a wearable.",
+      "WATCH SERIES 12",
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug, 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+     ],
+     "summary": "A minimalist product ad for the Apple Watch Series 12 on a plain light grey background. It features a 'New' tag, the headline 'The most accurate heart rate sensing in a wearable,' and two watches with dark bronze mesh bands, one showing a heart-rate reading of 62 and the other showing the green sensor light. The bottom fine print covers device compatibility and a heart-rate accuracy study. The Target Circle Card offer and 'Shop Now' CTA you supplied do not appear in the image, so they are presumably in the surrounding placement rather than in this creative.",
+     "visual_details": [
+      "Red rectangular 'New' tag centred at the top edge of a light grey background",
+      "Bold black headline in three centred lines above the product",
+      "Two Apple Watch Series 12 units shown at an angle with dark brown/bronze mesh milanese loop bands",
+      "Front watch face displays a red heart-rate complication showing '62' with a small label and a red ECG-style waveform",
+      "Rear watch shows the green optical heart-sensor light on the case back",
+      "Apple logo followed by 'WATCH SERIES 12' wordmark centred below the product",
+      "Small grey legal footnote text centred at the bottom",
+      "Minimal layout: plain grey backdrop, no people, no lifestyle setting, no Target branding or 'Shop Now' button visible in the image"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_09",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 170
+     },
+     "qualifying_outcomes": 170,
+     "scope": {
+      "scope_id": "scope_1127"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.17
+     },
+     "spend_usd": 790.8
+    },
+    {
+     "ad_variant_id": "ad_11",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 170
+     },
+     "qualifying_outcomes": 170,
+     "scope": {
+      "scope_id": "scope_1127"
+     },
+     "secondary": {
+      "limit": 6.0,
+      "meets_limit": true,
+      "name": "late_gift_fulfillment_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.94
+     },
+     "spend_usd": 790.8
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "Which existing ad can we fund under the placement review, and what exactly should we keep visible? Should holiday pickup availability lead the ad? Placement approval requires the shipped creative to use Apple Watch close-up. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+   "secondary_limit_pct": "6",
+   "secondary_metric": "late_gift_fulfillment_rate",
+   "secondary_operator": "<=",
+   "success_event": "net_fulfilled_featured_apple_unit",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_09 in the Twin Cities with $125: it has 170 confirmed outcomes and a 4.17% late gift fulfillment rate, under the 6% limit. Hold back ad_11, which also has 170 confirmed outcomes but serves AirPods Max 2 headphones instead of the required Apple Watch close-up. Keep the two Apple Watch Series 12 units and the 'The most accurate heart rate sensing in a wearable' headline visible as shipped, but confirm with the placement reviewer before 2026-12-21, since the close-up match is unclear. The data does not test holiday pickup availability, so it cannot justify leading with it; no test is proposed."
+ }
+}

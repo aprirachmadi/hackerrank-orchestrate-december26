@@ -1,0 +1,62 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\nCTA: Shop now",
+  "media": [
+   {
+    "file": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "frames": [
+     0.05,
+     0.68,
+     1.3,
+     1.93,
+     2.55,
+     3.18,
+     3.8,
+     4.43,
+     5.06,
+     5.68,
+     6.31,
+     6.93,
+     7.56,
+     8.19,
+     8.81,
+     9.44,
+     10.06,
+     10.69,
+     11.31,
+     11.94,
+     12.57,
+     13.19,
+     13.82,
+     14.44
+    ],
+    "md5": "0a4ffb37688e62f48abc41ecb0c00422",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Calico Critters®",
+   "*Actual product may differ in design and specifications (small print, 00:02.5 to 00:11.9, partly cropped in some frames)",
+   "Calico Critters (packaging, 00:12.6 to 00:14.4)",
+   "Red Roof Cozy Cottage Starter Home (packaging and banner, 00:12.6 to 00:14.4)",
+   "Premier chalet douillet au toit rouge (French subtitle on banner, 00:12.6 to 00:14.4)",
+   "Small print and warning text on packaging side panels, not legible at this resolution (00:12.6 to 00:14.4)"
+  ],
+  "summary": "A short product video for the Calico Critters Red Roof Cozy Cottage Starter Home playset. It opens with an animated exterior of the cottage, shows two children and then the girl playing with the house and figurines, moves through animated room scenes (door, sofa, bedroom, bathroom), and closes on a split-screen of the retail box and the staged set. The on-screen text is limited to the brand logo, a recurring product-variation disclaimer, and the packaging name in English and French. The ad copy and the 'Shop now' CTA you supplied do not appear in any of the frames.",
+  "visual_details": [
+   "00:00.1 to 00:00.7: Calico Critters logo in a tan badge at upper left over a sunny animated landscape with a red-roofed cream cottage, green trees, a wooden fence, flower planters and a row of figurines in front",
+   "00:01.9: Two live-action children sit at a white table with the cottage between them; a curly-haired girl on the left and a boy in a light green sweater on the right, both smiling with mouths open",
+   "00:02.5: The boy in the green sweater leans in and touches the cottage's wooden front door; small print runs along the bottom edge",
+   "00:03.8 to 00:04.4: Close-up of the curly-haired girl smiling beside the cottage; a chocolate rabbit figurine in a red dress stands on the upstairs balcony",
+   "00:05.7 to 00:06.3: Animated exterior shot with pink-red roof, arched upstairs window, balcony, wooden door, pink mailbox, hedges and mountains in the background; a rabbit figurine in a red polka-dot dress stands at the door",
+   "00:07.6 to 00:08.2: Split-screen; left shows the rabbit opening the door, right shows it seated on a pink floral sofa beside a round wooden coffee table",
+   "00:08.8 to 00:10.1: Split-screen; left shows the rabbit tucked into a pink bed with a patterned quilt under the red roof, right shows a rabbit in a blue dress beside a clawfoot bathtub",
+   "00:10.7 to 00:11.9: The girl holds a rabbit figurine in a red dress up to her cheek, smiling, with the red-roofed cottage at the right edge",
+   "00:12.6 to 00:14.4: Product packaging box on the left (red roof, rabbit in upstairs window, branded header) beside a staged scene on the right of the cottage's interior with a bathtub, ladder, sofa and dining table on a grassy outdoor backdrop"
+  ]
+ }
+}

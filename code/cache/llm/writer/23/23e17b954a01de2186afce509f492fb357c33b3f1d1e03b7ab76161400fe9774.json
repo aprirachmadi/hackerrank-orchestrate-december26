@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_63",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_28",
+     "allocation_usd": 131,
+     "scope": {
+      "scope_id": "scope_345"
+     }
+    }
+   ],
+   "as_of": "2026-03-13",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-03-17",
+   "draft_rationale_from_code": "Fund ad_28 in Dallas–Fort Worth with $131 (15 projected four-line switchs, number transfer failure rate 7.69%). The other $14 stays unallocated because ad_28 is capped at $131 by its current ad limit, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 48
+     },
+     "projected_outcomes": 15,
+     "qualifying_outcomes": 48,
+     "scope": {
+      "scope_id": "scope_345"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 414.16
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "max_confirmed_outcomes",
+      "status": "confirmed",
+      "unit": "count",
+      "value": 64
+     },
+     "projected_outcomes": 9,
+     "qualifying_outcomes": 64,
+     "scope": {
+      "scope_id": "scope_345"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 414.16
+    }
+   ],
+   "objective": "max_confirmed_outcomes",
+   "question": "AT&T can book just one activation block in Dallas–Fort Worth. Which produces more completed four-line households before the cutoff for this offer? Use the signed block quotes and keep the household transfer-failure ceiling. Credit one eligible household when four distinct lines are active and required transfers finish within seven days of the ad click. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 14
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_28 in Dallas–Fort Worth with $131, which projects 15 completed four-line households before the cutoff. Ad_29 has more confirmed households so far (64 versus 48), but once its block is scaled to its signed amount it projects only 9, so the raw lead is the trap to avoid. Both ads pass the 10% transfer-failure ceiling (ad_28 at 7.69%, ad_29 at 7.46%), so eligibility does not decide it. The remaining $14 stays unallocated because ad_28 is capped at $131 and no other eligible option can take the rest."
+ }
+}

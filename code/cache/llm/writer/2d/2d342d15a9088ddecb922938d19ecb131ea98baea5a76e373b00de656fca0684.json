@@ -1,0 +1,171 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_93",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_214",
+     "allocation_usd": 155,
+     "scope": {
+      "scope_id": "scope_1108"
+     }
+    }
+   ],
+   "as_of": "2026-11-06",
+   "budget_usd": "155",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_93",
+     "finding": "Arm_01 (ad_214) spent $703.52 for 74 qualifying outcomes ($9.51 each); 24 of 504 = 4.76%, which meets the 8% limit. Arm_02 (ad_215) spent $703.52 for 100 qualifying outcomes ($7.04 each); 32 of 536 = 5.97%, which meets the 8% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_214 copy",
+      "ad_214 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first completed eligible trade in estimate and invalid estimate rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_214",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Check your current phone model and condition for an eligible trade-in estimate.",
+     "source_id": "ad_214"
+    }
+   ],
+   "decision_deadline": "2026-11-10",
+   "draft_rationale_from_code": "Fund ad_214 in California with $155 ($9.51 per trade-in estimate, invalid estimate rate 4.76%). The ad_214 creative that played meets the signed creative note: The served still shows a black iPhone front and back render, the dark device hero the note clears, with no silver device visible. ad_215 is held back because what played does not meet that note: The served still shows a silver iPhone in a front-and-back render, which the note explicitly does not approve; the approved dark device hero is not…. The completed test ($9.51 versus $7.04 per trade-in estimate) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_214",
+     "evidence": "The served still shows a black iPhone front and back render, the dark device hero the note clears, with no silver device visible.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1108",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_215",
+     "evidence": "The served still shows a silver iPhone in a front-and-back render, which the note explicitly does not approve; the approved dark device hero is not shown.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1108",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_214",
+     "on_screen_text": [
+      "No text appears in the image itself apart from the Apple logo on the back. The ad copy and CTA were supplied separately: \"Check your current phone model and condition for an eligible trade-in estimate.\" / \"Check trade-in value\""
+     ],
+     "summary": "A clean studio product shot of a black smartphone (appears to be a recent iPhone Pro-style model) on a white background, showing both back and front. The image carries no marketing text beyond the Apple logo. The supplied ad copy invites viewers to check their current phone model and condition for an eligible trade-in estimate, with a \"Check trade-in value\" call to action. The visual is product-focused and uncluttered, so the message depends on the copy and CTA rather than the image.",
+     "visual_details": [
+      "Still product image of a black smartphone shown front and back, side by side, on a plain white background",
+      "Back view: matte black glass panel with a centred white Apple logo",
+      "Camera module: raised black plateau in the upper left with three lenses in a triangular arrangement and a flash/sensor element",
+      "Front view: black edge-to-edge display with a pill-shaped cutout at the top centre",
+      "Display wallpaper: dark grey abstract design with curved, glowing white-grey ribbon shapes stacked vertically",
+      "Metallic black side rails visible along the edges, with button details on the left side",
+      "Clean studio lighting with soft shadows beneath the device, centred composition, no people or additional props"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_214",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.51
+     },
+     "qualifying_outcomes": 74,
+     "scope": {
+      "scope_id": "scope_1108"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 703.52
+    },
+    {
+     "ad_variant_id": "ad_215",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.04
+     },
+     "qualifying_outcomes": 100,
+     "scope": {
+      "scope_id": "scope_1108"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "invalid_estimate_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.97
+     },
+     "spend_usd": 703.52
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The California trade-in placement needs one existing iPhone render. Check the actual product image against the active inventory requirement, summarize the past readout, and suggest a controlled next test. Count one verified trade-in estimate for an eligible model and condition according to the request. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "invalid_estimate_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_completed_eligible_trade_in_estimate",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Check your current phone model and condition for an eligible trade-in estimate.\" to name the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, so any difference in cost per trade-in estimate can be credited to that line."
+   }
+  ],
+  "rationale": "Fund ad_214 in California with $155: its served image is a black iPhone front and back render that meets the signed dark device hero approval. It delivered $9.51 per trade-in estimate with a 4.76% invalid estimate rate, under the 8% limit. Hold ad_215 back because its served silver iPhone render is explicitly not approved, despite its lower $7.04 per trade-in estimate. The two arms changed only the media asset, so that cheaper cost cannot justify running an unapproved image. Test one rewritten copy line on ad_214 against the current copy, switching only if it lowers cost per trade-in estimate and keeps the invalid estimate rate at or below 8%."
+ }
+}

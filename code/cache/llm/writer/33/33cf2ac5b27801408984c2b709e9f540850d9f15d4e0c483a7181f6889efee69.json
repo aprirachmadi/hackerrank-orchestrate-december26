@@ -1,0 +1,222 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_25",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_113",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_94"
+     }
+    }
+   ],
+   "as_of": "2026-02-15",
+   "budget_usd": "171.0",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-18",
+   "draft_rationale_from_code": "Fund ad_113 in the West Coast with $65 ($3.33 per project, published workflow verification rate 94%). The other $106 stays unallocated because the West Coast is capped at $65, and no other eligible option can take the rest. ad_114 in Melbourne looks cheaper at $2.17 per project, but that scope isn’t eligible, so only the eligible breakdown counts. ad_116 in the Northeast can’t be funded yet because its published workflow verification rate is still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.37
+     },
+     "qualifying_outcomes": 19,
+     "scope": {
+      "scope_id": "scope_53"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": false,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 82.61
+     },
+     "spend_usd": 64.0
+    },
+    {
+     "ad_variant_id": "ad_115",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_53"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": false,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 93.75
+     },
+     "spend_usd": 60.0
+    },
+    {
+     "ad_variant_id": "ad_116",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.15
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_53"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": null,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 54.0
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.6
+     },
+     "qualifying_outcomes": 10,
+     "scope": {
+      "scope_id": "scope_53"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": false,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 90.91
+     },
+     "spend_usd": 76.0
+    },
+    {
+     "ad_variant_id": "ad_115",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.12
+     },
+     "qualifying_outcomes": 17,
+     "scope": {
+      "scope_id": "scope_94"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": false,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 80.95
+     },
+     "spend_usd": 70.0
+    },
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.33
+     },
+     "qualifying_outcomes": 15,
+     "scope": {
+      "scope_id": "scope_94"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": true,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 94.0
+     },
+     "spend_usd": 50.0
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.38
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_94"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": null,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "pending",
+      "unit": "percent",
+      "value": null
+     },
+     "spend_usd": 57.0
+    },
+    {
+     "ad_variant_id": "ad_116",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.89
+     },
+     "qualifying_outcomes": 9,
+     "scope": {
+      "scope_id": "scope_94"
+     },
+     "secondary": {
+      "limit": 94.0,
+      "meets_limit": false,
+      "name": "published_workflow_verification_rate",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 90.0
+     },
+     "spend_usd": 53.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Lovable's West Coast reviewer is treating a result exactly at the quality floor as a rejection. Apply the operator in the request and reserve the supported spend. Then calculate the rate if one of the currently verified projects failed review with the cohort size held fixed. Count one first published project per builder after its URL and prescribed workflow are verified.",
+   "secondary_limit_pct": "94",
+   "secondary_metric": "published_workflow_verification_rate",
+   "secondary_operator": ">=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 106
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_113 in the West Coast with $65 and leave the other $106 of the $171 budget unallocated. Its 94.0% published workflow verification rate meets the 94% floor because the rule is at-or-above, so a result exactly at the floor is a pass, not a rejection, and its cost per outcome is $3.33 across 15 qualifying outcomes. The margin is thin: if one verified project failed review with the cohort held at 15, the rate would drop below the 94% floor, so confirm the review result before the 2026-02-18 decision deadline."
+ }
+}

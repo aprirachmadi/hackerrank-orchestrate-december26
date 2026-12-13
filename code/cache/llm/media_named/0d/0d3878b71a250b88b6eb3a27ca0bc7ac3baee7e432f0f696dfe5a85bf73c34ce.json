@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "md5": "75346ac1cdad9bf1391365c01008540c"
+   }
+  ],
+  "requirement": "AI factory build and infrastructure guide message"
+ },
+ "result": {
+  "evidence": "The ad copy promotes an overview of AI factory systems and infrastructure choices, matching the named 'AI factory build and infrastructure guide' message, and the file name ai-factory-build confirms the theme.",
+  "timestamp": "",
+  "verdict": "pass"
+ }
+}

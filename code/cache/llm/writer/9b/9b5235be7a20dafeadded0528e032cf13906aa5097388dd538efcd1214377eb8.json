@@ -1,0 +1,114 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_529",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_93",
+     "allocation_usd": 62,
+     "scope": {
+      "scope_id": "scope_994"
+     }
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "allocation_usd": 35,
+     "scope": {
+      "scope_id": "scope_995"
+     }
+    }
+   ],
+   "as_of": "2026-09-24",
+   "budget_usd": "125",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-09-27",
+   "draft_rationale_from_code": "Fund ad_93 in California with $62 ($3.19 per order, Air Monarch IV return rate 7.5%) and ad_93 in New York with $35 ($6.15 per order, Air Monarch IV return rate 4.76%). The other $28 stays unallocated because ad_93 is capped at $62 by its current ad limit and New York is capped at $35, and no other eligible option can take the rest.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_92",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.55
+     },
+     "qualifying_outcomes": 140,
+     "scope": {
+      "scope_id": "scope_994"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 637.0
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.19
+     },
+     "qualifying_outcomes": 200,
+     "scope": {
+      "scope_id": "scope_994"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.5
+     },
+     "spend_usd": 637.0
+    },
+    {
+     "ad_variant_id": "ad_93",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.15
+     },
+     "qualifying_outcomes": 110,
+     "scope": {
+      "scope_id": "scope_995"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 4.76
+     },
+     "spend_usd": 676.8
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The latest performance deck credits one creative for retained eligible Air Monarch IV orders. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it. An Air Monarch IV order counts once it is paid for, fulfilled, and kept through the return window.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 28
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_93 with $62 in California and $35 in New York, leaving $28 of the $125 budget unallocated. In California, ad_93 has the lowest cost per order at $3.19 across 200 qualifying outcomes, with a 7.5% Air Monarch IV return rate under the 10% limit, beating ad_92 at $4.55 per order and a 6.67% return rate. Ad_93 in New York costs $6.15 per order, still within the return limit at 4.76%. The $28 stays unallocated because ad_93 is capped at $62 and New York at $35, and no other eligible option can absorb it."
+ }
+}

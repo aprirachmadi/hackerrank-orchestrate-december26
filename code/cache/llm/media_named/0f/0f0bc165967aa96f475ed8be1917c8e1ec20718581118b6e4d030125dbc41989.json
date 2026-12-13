@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "md5": "4bdaa3eeceeb4677a77871ceca6c9532"
+   }
+  ],
+  "requirement": "Battle Royale first-session explainer"
+ },
+ "result": {
+  "evidence": "The ad shares the Battle Royale theme, but it is a static 'Introducing' title card whose copy only promises to show how the format works, so it cannot be confirmed as the first-session explainer.",
+  "timestamp": "",
+  "verdict": "unclear"
+ }
+}

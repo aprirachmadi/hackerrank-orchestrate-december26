@@ -1,0 +1,34 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.\nCTA: Learn more",
+  "media": [
+   {
+    "file": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55
+    ],
+    "md5": "fb8644c51e05222cbf44d350cf79073c",
+    "window": null
+   }
+  ],
+  "requirement": "weekend retailer availability multipack video"
+ },
+ "result": {
+  "evidence": "The ad copy asks viewers to check whether the featured Red Bull multipack is available from their retailer for weekend drinks, matching the named weekend retailer availability multipack theme, while the end card shows the two-can product.",
+  "timestamp": "00:04.5",
+  "verdict": "pass"
+ }
+}

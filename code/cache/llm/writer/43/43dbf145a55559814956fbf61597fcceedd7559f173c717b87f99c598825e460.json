@@ -1,0 +1,107 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_424",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_157",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_165"
+     }
+    }
+   ],
+   "as_of": "2026-08-22",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_424",
+     "finding": "Arm_01 (ad_46) spent $544.24 for 52 qualifying outcomes ($10.47 each); 24 of 336 = 7.14%, which meets the 8% limit. Arm_02 (ad_157) spent $544.24 for 108 qualifying outcomes ($5.04 each); 28 of 396 = 7.07%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "original body copy",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "opening line of copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-25",
+   "draft_rationale_from_code": "Fund ad_157 in the Northeast with $120 ($5.04 per download, failed guide delivery rate 7.07%). The completed test ($10.47 versus $5.04 per download) changed only the opening line of copy, so the difference can be credited to that change. It can be repeated only in eligible markets (Northeast); West Coast is not eligible.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.47
+     },
+     "qualifying_outcomes": 52,
+     "scope": {
+      "scope_id": "scope_165"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 544.24
+    },
+    {
+     "ad_variant_id": "ad_157",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.04
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_165"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.07
+     },
+     "spend_usd": 544.24
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The account team credits a single creative edit for the improvement in unique confirmed AI factory guide downloads. What can we claim and where could we repeat it? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_157 in the Northeast with the full $120. It delivered unique confirmed AI factory guide downloads at $5.04 each versus $10.47 for ad_46, with a failed guide delivery rate of 7.07%, inside the 8% limit. The gap can be credited to the opening line of copy, the only element varied while audience, platform, placement, media asset, offer, body copy, CTA and spend stayed fixed. Repeat it only in the Northeast, since the West Coast is not eligible."
+ }
+}

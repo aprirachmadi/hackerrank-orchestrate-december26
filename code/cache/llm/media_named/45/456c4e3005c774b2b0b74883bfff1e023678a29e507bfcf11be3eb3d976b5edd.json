@@ -1,0 +1,19 @@
+{
+ "kind": "media_named",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "md5": "fbf581ab114aac834463c9fe4d67dd36"
+   }
+  ],
+  "requirement": "Apple Watch close-up"
+ },
+ "result": {
+  "evidence": "The ad shows two Apple Watch Series 12 units as a mid-scale product hero shot with headline copy, and nothing in the file name, copy, or visuals identifies it as the named 'Apple Watch close-up' package.",
+  "timestamp": "n/a",
+  "verdict": "unclear"
+ }
+}

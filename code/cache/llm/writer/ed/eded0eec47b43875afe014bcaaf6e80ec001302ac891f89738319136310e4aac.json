@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_498",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_68",
+     "allocation_usd": 72,
+     "scope": {
+      "scope_id": "scope_583"
+     }
+    }
+   ],
+   "as_of": "2026-12-16",
+   "budget_usd": "145",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-12-19",
+   "draft_rationale_from_code": "Fund ad_68 in Greater London with $72 ($8.60 per order, stock-related cancellation rate 5.41%). The other $73 stays unallocated because ad_68 is capped at $72 by its current ad limit, and no other eligible option can take the rest. ad_67 in Greater London can’t be funded yet because its results are still pending at the cutoff.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_67",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "pending",
+      "unit": "USD",
+      "value": null
+     },
+     "qualifying_outcomes": null,
+     "scope": {
+      "scope_id": "scope_583"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.25
+     },
+     "spend_usd": 111.76
+    },
+    {
+     "ad_variant_id": "ad_68",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.6
+     },
+     "qualifying_outcomes": 13,
+     "scope": {
+      "scope_id": "scope_583"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "stock_related_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.41
+     },
+     "spend_usd": 111.76
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $145 today? The client needs fulfilled featured multipack orders and wants a plan before the booking deadline. Require at least 11 confirmed outcomes before funding an unproven option. Count each paid order for the featured multipack once it is fulfilled.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "stock_related_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_featured_multipack_order",
+   "unallocated_budget_usd": 73
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_68 in Greater London with $72 today, and leave the other $73 unallocated. Its current ad limit caps it at $72, and no other eligible option can take the rest, so we cannot commit the full $145 today. ad_68 is the only option with confirmed results: $8.60 cost per order across 13 qualifying outcomes (above the 11 required), and a stock-related cancellation rate of 5.41%, under the 8% limit. We avoided funding ad_67 in Greater London because its cost per order is still pending at the cutoff, even though its 6.25% cancellation rate passes. Revisit ad_67 once its cost per order is confirmed, before the 2026-12-19 decision deadline."
+ }
+}

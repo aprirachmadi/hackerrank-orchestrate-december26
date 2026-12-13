@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_343",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_82",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_500"
+     }
+    }
+   ],
+   "as_of": "2026-07-03",
+   "budget_usd": "160",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-07-07",
+   "draft_rationale_from_code": "Fund ad_82 in Atlanta with $160 ($89.40 projected net value from 29 orders, substitution rate 7.23%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_81",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 57.3
+     },
+     "projected_outcomes": 41,
+     "qualifying_outcomes": 176,
+     "scope": {
+      "scope_id": "scope_500"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 683.04
+    },
+    {
+     "ad_variant_id": "ad_82",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 89.4
+     },
+     "projected_outcomes": 29,
+     "qualifying_outcomes": 128,
+     "scope": {
+      "scope_id": "scope_500"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.23
+     },
+     "spend_usd": 683.04
+    }
+   ],
+   "objective": "net_value",
+   "question": "Amazon Grocery wants the bigger contribution from its next Atlanta first-order placement. Check the signed per-basket contribution and the per-order offer credit as well as the approved substitution rate. Count one paid and fulfilled first grocery order per eligible customer. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_eligible_first_grocery_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_82 in Atlanta with the full $160 budget, leaving nothing unallocated. Its projected net value is $89.40 from 29 projected orders, compared with $57.30 for ad_81, so it delivers the larger contribution Amazon Grocery asked for. The trap is ad_81's higher count of qualifying outcomes (176 versus 128), which does not translate into more net value after the per-order offer credit and reservation price are subtracted. Both ads pass the substitution limit of 10%, and ad_82's confirmed substitution rate of 7.23% is the lower of the two, so it is the clear choice."
+ }
+}

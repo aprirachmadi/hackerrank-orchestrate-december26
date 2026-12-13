@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_421",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_24",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_546"
+     }
+    }
+   ],
+   "as_of": "2026-02-18",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-21",
+   "draft_rationale_from_code": "Fund ad_24 in the United States with $140 ($5.38 per download, failed guide delivery rate 5.83%). ad_24 has 20 confirmed downloads, above the 9 the client requires before funding.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.38
+     },
+     "qualifying_outcomes": 20,
+     "scope": {
+      "scope_id": "scope_546"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.83
+     },
+     "spend_usd": 107.67
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.79
+     },
+     "qualifying_outcomes": 11,
+     "scope": {
+      "scope_id": "scope_546"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.83
+     },
+     "spend_usd": 107.67
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Can we commit the last $140 today? The client needs unique intended PDF downloads and wants a plan before the booking deadline. Require at least 9 confirmed outcomes before funding an unproven option. Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Commit the full $140 to ad_24 in the United States today, ahead of the February 21 booking deadline. It delivers unique confirmed guide downloads at $5.38 each, the lowest cost per download of the two options compared, and it has 20 confirmed downloads, well above the 9 required before funding. Its failed guide delivery rate is 5.83%, within the 8% limit, so it passes both the cost and quality checks. The trap avoided is ad_25, which also meets the delivery limit but costs $9.79 per download, so it receives no funds."
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_639",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_188",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1455"
+     }
+    }
+   ],
+   "as_of": "2026-05-22",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_639",
+     "finding": "Arm_01 (ad_71) spent $115.62 for 16 qualifying outcomes ($7.23 each); 10 of 109 = 9.17%, which meets the 10% limit. Arm_02 (ad_188) spent $115.62 for 27 qualifying outcomes ($4.28 each); 9 of 107 = 8.41%, which meets the 10% limit.",
+     "held_fixed": [
+      "audience eligibility",
+      "platform",
+      "placement",
+      "media asset",
+      "offer",
+      "destination",
+      "CTA",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "copy language English versus Marathi"
+     ]
+    }
+   ],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-24",
+   "draft_rationale_from_code": "Fund ad_188 in Nashik with $150 ($4.28 per purchase, invalid campaign code rate 8.41%). ad_72 in Parbhani looks cheaper at $3.07 per purchase, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [
+    {
+     "ad_id": "ad_188",
+     "on_screen_text": [
+      "Amul",
+      "Real Milk. Real Ice Cream.",
+      "Amul",
+      "अमूल",
+      "Ice-cream Parlour",
+      "The Taste of India",
+      "Real Milk Real Ice-cream",
+      "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+     ],
+     "summary": "An Amul ice-cream parlour promotional graphic. A photo of the storefront and interior sits above a dark blue panel with the headline 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' and a full address in Sambhajinagar, Maharashtra. Decorative circular ice-cream icons and a light blue top band frame the design. The Marathi ad copy and 'Learn more' CTA were supplied with the request and do not appear in the image itself.",
+     "visual_details": [
+      "Light blue sky background with white cloud shapes at top and right, and a small Indian flag icon at top right.",
+      "Amul logo with tagline 'Real Milk. Real Ice Cream.' at top left.",
+      "Photo of an Amul ice-cream parlour storefront with a dark blue fascia sign showing the Amul logo in white script and Devanagari 'अमूल'.",
+      "Glass storefront with a pink 'Ice-cream Parlour' badge and a wall graphic reading 'The Taste of India'.",
+      "Interior with orange bean-bag style seats, small round tables, and a menu board with coloured circular items.",
+      "Dark blue lower panel with white bold uppercase headline centred over the storefront photo.",
+      "Decorative circular icons: a pink circle with an ice-cream cup at left, a purple circle with spoons at right, and an orange circle with an ice-cream cup at bottom centre, plus a small ice-cream icon above the address.",
+      "White address text in the bottom centre of the blue panel."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_71",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.23
+     },
+     "qualifying_outcomes": 16,
+     "scope": {
+      "scope_id": "scope_1455"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 9.17
+     },
+     "spend_usd": 115.62
+    },
+    {
+     "ad_variant_id": "ad_188",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.28
+     },
+     "qualifying_outcomes": 27,
+     "scope": {
+      "scope_id": "scope_1455"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "invalid_campaign_code_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.41
+     },
+     "spend_usd": 115.62
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Panchvati, Nashik Amul parlour needs a rollout decision. Both arms use the same storefront image. Check the address visible in the asset and the account’s production rule before authorizing spend. A rollout ad can use confirmed Panchvati copy with a creative that shows the correct location or displays no other store address. The storefront image must run in full because production is locked until after the deadline. No alternate artwork, crop, or text-only version is approved for this flight. What can go live, and what did the historical test isolate? Count one eligible paid parlour purchase per campaign code, verified by the store receipt.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "invalid_campaign_code_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_eligible_in_store_purchase",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Do not authorize the $150 for ad_188 in the Panchvati, Nashik rollout. Its storefront image shows a Sambhajinagar address, which breaks the rule that rollout creative must show the correct location or no other store address, and production stays locked until after 2026-05-24, so no corrected artwork can run. The historical test isolated copy language only: the Marathi version (ad_188) cost $4.28 per qualifying outcome versus $7.23 for ad_71, and both stayed within the 10% invalid campaign code limit (8.41% and 9.17%). The $3.07 figure for ad_72 is not an eligible result and should not drive this decision. Once production unlocks, retest the Panchvati address with a corrected storefront image and count verified in-store purchases by campaign code."
+ }
+}

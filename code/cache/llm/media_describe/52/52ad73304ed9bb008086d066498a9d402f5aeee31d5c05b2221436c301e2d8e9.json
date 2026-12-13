@@ -1,0 +1,32 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "md5": "34cfde8d05ad303164c55fa6ec89a905"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "AIR (on the heel air unit)",
+   "Partially visible lettering near the collar/tongue that appears to read \"onarch\", not fully legible",
+   "Tiny print on the midsole side near the forefoot, not legible at this resolution"
+  ],
+  "summary": "A studio product shot of a white and navy Nike Air Monarch IV training shoe on a plain white background. The shoe is shown in side profile with a silver-and-navy Swoosh, visible heel Air unit, and navy trim. The accompanying ad copy promotes it as a trainer for days on and off the field, with a \"Shop Now\" call to action. Note that the copy and CTA are supplied with the creative, not visible in the image itself.",
+  "visual_details": [
+   "Single white low-top training shoe shown in a side profile facing left",
+   "White leather upper with navy blue trim along the collar, heel, and sole edges",
+   "Silver Swoosh logo with navy outline on the side panel",
+   "Navy stitching and accent lines on the midsole",
+   "Thick white foam midsole with a visible navy-tinted outsole edge",
+   "Visible Air unit window in the heel",
+   "Woven white laces with navy eyelets and a padded collar",
+   "Plain white studio background with a soft shadow beneath the shoe",
+   "Product-only framing with no people, models, or lifestyle setting"
+  ]
+ }
+}

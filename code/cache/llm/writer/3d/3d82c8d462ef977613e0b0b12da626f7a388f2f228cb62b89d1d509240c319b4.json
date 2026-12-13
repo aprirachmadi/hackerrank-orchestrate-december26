@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_400",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_46",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_902"
+     }
+    }
+   ],
+   "as_of": "2026-08-20",
+   "budget_usd": "120",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-08-23",
+   "draft_rationale_from_code": "Fund ad_46 in the Northeast with $120 ($5.85 per download, failed guide delivery rate 5.56%). It beats ad_47 in the West Coast, which also meets the limit but costs $8.78 per download.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_46",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.85
+     },
+     "qualifying_outcomes": 108,
+     "scope": {
+      "scope_id": "scope_902"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.56
+     },
+     "spend_usd": 631.86
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 8.78
+     },
+     "qualifying_outcomes": 72,
+     "scope": {
+      "scope_id": "scope_903"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 5.73
+     },
+     "spend_usd": 631.86
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which additional spend can we actually use for unique confirmed AI factory guide downloads before the next operating cutoff? Credit the first confirmed delivery of the assigned AI factory guide after an eligible ad click.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_ai_factory_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_46 in the Northeast with the full $120 before the 2026-08-23 deadline, since that is the spend we can put to work for unique confirmed AI factory guide downloads. It delivers each download at $5.85, and its failed guide delivery rate of 5.56% is within the 8% limit. The trap avoided is ad_47 in the West Coast, which also meets the limit but costs $8.78 per download. No creative changes are proposed and no test is needed because no comparisons were run."
+ }
+}

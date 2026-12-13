@@ -1,0 +1,147 @@
+{
+ "kind": "writer_repair",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_32",
+  "draft": {
+   "creative": [
+    {
+     "proposed_change": "Rewrite the line \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" so it names the qualifying step directly, and keep everything else in ad_102 fixed.",
+     "reason": "This isolates the copy as the only change, so any difference in cost per fulfilled order can be attributed to the rewritten line."
+    }
+   ],
+   "rationale": "Fund ad_102 in Los Angeles with the full $40. It produced 18 fulfilled paid pickups on $36 ($2 per order, 2.0% cancellation), versus 12 for ad_101 ($3 per order, 3.0%), and both meet the 8% limit. The test changed cup composition and featured flavor together, so it cannot show that single-cup framing caused the lift; at equal spend the observed gap is 6 more fulfilled pickups. Next, run the one-line copy test (current ad_102 copy versus one rewritten line), switching only if cost per fulfilled paid featured tiramisu drink order falls while cancellations stay at or below 8%. To isolate the framing claim, run a follow-up that changes only the single-cup framing with featured flavor held fixed."
+  },
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_102",
+     "allocation_usd": 40,
+     "scope": {
+      "scope_id": "scope_123"
+     }
+    }
+   ],
+   "as_of": "2026-07-12",
+   "budget_usd": "40",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_32",
+     "finding": "Arm_01 (ad_102) spent $36 for 18 qualifying outcomes ($2 each); 2 of 100 = 2.0%, which meets the 8% limit. Arm_02 (ad_101) spent $36 for 12 qualifying outcomes ($3 each); 3 of 100 = 3.0%, which meets the 8% limit.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "caption",
+      "spend"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "cup composition",
+      "featured flavor"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_102 copy",
+      "ad_102 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per fulfilled paid featured tiramisu drink order and paid pickup cancellation rate stays at or below 8% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_102",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+     "source_id": "ad_102"
+    }
+   ],
+   "decision_deadline": "2026-07-14",
+   "draft_rationale_from_code": "Fund ad_102 in Los Angeles with $40 ($2 per order, paid pickup cancellation rate 2%). It beats ad_101 in Los Angeles, which also meets the limit but costs $3 per order. Next, test one line of ad copy on its own: current ad_102 copy against ad_102 with one rewritten line.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_102",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.0
+     },
+     "qualifying_outcomes": 18,
+     "scope": {
+      "scope_id": "scope_123"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 2.0
+     },
+     "spend_usd": 36.0
+    },
+    {
+     "ad_variant_id": "ad_101",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.0
+     },
+     "qualifying_outcomes": 12,
+     "scope": {
+      "scope_id": "scope_123"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "paid_pickup_cancellation_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 3.0
+     },
+     "spend_usd": 36.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "CHAGEE's designer says the single-cup framing caused the Los Angeles lift. Recover the observed difference in fulfilled pickups at equal spend from the finished test. Decide which still to use for the existing $40 and specify a follow-up that can isolate the framing claim. Use fulfilled orders for the advertised tiramisu drinks, with each paid pickup counted once.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "paid_pickup_cancellation_rate",
+   "secondary_operator": "<=",
+   "success_event": "fulfilled_paid_featured_tiramisu_drink_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\" so it names the qualifying step directly, and keep everything else in ad_102 fixed.",
+    "reason": "This isolates the copy as the only change, so any difference in cost per fulfilled order can be attributed to the rewritten line."
+   }
+  ],
+  "rationale": "Fund ad_102 in Los Angeles with the full $40. It produced 18 fulfilled paid pickups on $36 of spend ($2 per order, 2.0% cancellation rate), versus 12 for ad_101 ($3 per order, 3.0%), and both meet the 8% limit. The test changed cup composition and featured flavor together, so it cannot show that single-cup framing caused the lift; the observed gap at equal spend is 18 versus 12 fulfilled pickups. Next, run the one-line copy test, switching only if cost per fulfilled paid featured tiramisu drink order falls while cancellations stay at or below 8%. To isolate the framing claim, run a follow-up that changes only the single-cup framing with featured flavor held fixed."
+ }
+}

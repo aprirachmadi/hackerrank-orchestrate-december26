@@ -1,0 +1,149 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_100",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_127",
+     "allocation_usd": 95,
+     "scope": {
+      "scope_id": "scope_1383"
+     }
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "allocation_usd": 65,
+     "scope": {
+      "scope_id": "scope_1384"
+     }
+    }
+   ],
+   "as_of": "2026-05-05",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_127",
+      "ad_127 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained order with featured Creme Bar and featured bar substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “could an isolated first-flavor shot improve qualified orders?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_127",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (could an isolated first-flavor shot improve qualified orders) and keep the rest of ad_127 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "could an isolated first-flavor shot improve qualified orders?",
+     "source_id": "ad_127"
+    }
+   ],
+   "decision_deadline": "2026-05-09",
+   "draft_rationale_from_code": "Fund ad_127 in the Northeast with $95 ($4.73 per order, featured bar substitution rate 7.98%) and ad_128 in the Midwest with $65 ($7.27 per order, featured bar substitution rate 7.62%). The draft test (“could an isolated first-flavor shot improve qualified orders?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_127 that changes only that one element. ad_129 in the Northeast is cheaper at $3.38 per order, but its featured bar substitution rate is 15.38%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_127",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.73
+     },
+     "qualifying_outcomes": 140,
+     "scope": {
+      "scope_id": "scope_1383"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.98
+     },
+     "spend_usd": 661.71
+    },
+    {
+     "ad_variant_id": "ad_128",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.27
+     },
+     "qualifying_outcomes": 91,
+     "scope": {
+      "scope_id": "scope_1384"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.62
+     },
+     "spend_usd": 661.71
+    },
+    {
+     "ad_variant_id": "ad_129",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.38
+     },
+     "qualifying_outcomes": 196,
+     "scope": {
+      "scope_id": "scope_1383"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 15.38
+     },
+     "spend_usd": 661.71
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "How should we split $160 across the two approved markets for retained orders containing a featured Creme Bar? Say whether the proposed creative comparison should affect today’s spend. The draft creative question is ‘could an isolated first-flavor shot improve qualified orders?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count a paid and fulfilled order only if it retains a featured Creme Bar after returns and substitutions.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Make only the change this question describes (could an isolated first-flavor shot improve qualified orders?) and keep the rest of ad_127 fixed.",
+    "reason": "It answers the draft question directly and isolates one change."
+   }
+  ],
+  "rationale": "Fund ad_127 in the Northeast with $95 and ad_128 in the Midwest with $65, using the full $160. Ad_127 delivers $4.73 per retained order with a featured Creme Bar and a featured bar substitution rate of 7.98%, while ad_128 delivers $7.27 with 7.62%. Ad_129 is cheaper at $3.38 per order, but its featured bar substitution rate is 15.38%, above the 10% limit, so it is excluded. The creative comparison is still awaiting approval and should not change today's spend; once approved, run the two-arm test on ad_127 that changes only the isolated first-flavor shot, and switch only if cost per order drops while the featured bar substitution rate stays at or below 10%."
+ }
+}

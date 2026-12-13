@@ -1,0 +1,152 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_352",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_28",
+     "allocation_usd": 69,
+     "scope": {
+      "scope_id": "scope_299"
+     }
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "allocation_usd": 75,
+     "scope": {
+      "scope_id": "scope_300"
+     }
+    }
+   ],
+   "as_of": "2026-03-11",
+   "budget_usd": "215",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_28 copy",
+      "ad_28 with one rewritten line"
+     ],
+     "available_for_test_usd": 71,
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per four distinct lines active and ports complete and number transfer failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "estimated_cost_usd": 64,
+     "fits_budget": true,
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_28",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+     "source_id": "ad_28"
+    }
+   ],
+   "decision_deadline": "2026-03-15",
+   "draft_rationale_from_code": "Fund ad_28 in Dallas–Fort Worth with $69 ($3.58 per four-line switch, number transfer failure rate 7.55%) and ad_29 in Houston with $75 ($4.43 per four-line switch, number transfer failure rate 7.84%). The other $71 stays unallocated because ad_28 is capped at $69 by its current ad limit and Houston is capped at $75, and no other eligible option can take the rest. The proposed test costs $64 against $71 left, so it fits the budget. ad_29 in Dallas–Fort Worth is cheaper at $2.82 per four-line switch, but its number transfer failure rate is 13.11%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_28",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 3.58
+     },
+     "qualifying_outcomes": 26,
+     "scope": {
+      "scope_id": "scope_299"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.55
+     },
+     "spend_usd": 93.0
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.43
+     },
+     "qualifying_outcomes": 21,
+     "scope": {
+      "scope_id": "scope_300"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.84
+     },
+     "spend_usd": 93.0
+    },
+    {
+     "ad_variant_id": "ad_29",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 2.82
+     },
+     "qualifying_outcomes": 33,
+     "scope": {
+      "scope_id": "scope_299"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": false,
+      "name": "number_transfer_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 13.11
+     },
+     "spend_usd": 93.0
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "AT&T is seeing interest from households that may have fewer than four eligible phones. Recommend a test that could qualify them earlier. Use the mature evidence to fund the approved rollout placements in Dallas–Fort Worth and Houston up to their applicable caps. Assess a separate test slot in Dallas–Fort Worth using the balance after those rollout allocations. A useful comparison requires at least $32 of media per arm. Specify the comparison, what would justify switching, and whether the budget and any stated review date support it. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "number_transfer_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "four_distinct_lines_active_and_ports_complete",
+   "unallocated_budget_usd": 71
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_28 line \"Bring four eligible phones and see whether your household qualifies\" so it names the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, so any difference in results can be attributed to the wording."
+   }
+  ],
+  "rationale": "Fund ad_28 in Dallas–Fort Worth with $69 at $3.58 per four-line switch and a 7.55% number transfer failure rate, and fund ad_29 in Houston with $75 at $4.43 per switch and a 7.84% failure rate. Ad_29 in Dallas–Fort Worth is cheaper at $2.82 per switch, but its 13.11% number transfer failure rate breaks the 10% limit, so it stays unfunded. For households with fewer than four phones, test one rewritten line of ad_28 copy in Dallas–Fort Worth at $32 per arm ($64 total, which fits the $71 left), and keep the current copy unless the edit lowers cost per outcome while the failure rate stays at or below 10%."
+ }
+}

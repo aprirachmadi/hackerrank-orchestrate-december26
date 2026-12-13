@@ -1,0 +1,174 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_588",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_218",
+     "allocation_usd": 125,
+     "scope": {
+      "scope_id": "scope_1353"
+     }
+    }
+   ],
+   "as_of": "2026-09-25",
+   "budget_usd": "125",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_588",
+     "finding": "Arm_01 (ad_218) spent $518.14 for 69 qualifying outcomes ($7.51 each); 23 of 322 = 7.14%, which meets the 10% limit. Arm_02 (ad_219) spent $518.14 for 93 qualifying outcomes ($5.57 each); 28 of 399 = 7.02%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_218 copy",
+      "ad_218 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible air monarch iv order and eligible air monarch iv return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_218",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+     "source_id": "ad_218"
+    }
+   ],
+   "decision_deadline": "2026-09-28",
+   "draft_rationale_from_code": "Fund ad_218 in California with $125 ($7.51 per order, Air Monarch IV return rate 7.14%). The ad_218 creative that played meets the signed creative note: The served still shows an all-black Nike Air Monarch IV with black leather upper, black sole, and black laces, matching the black SKU the note…. ad_219 is held back because what played does not meet that note: The still shows a white sneaker with navy trim and a silver swoosh, not the all-black shoe the note requires, so it appears to be the white SKU the…. The completed test ($7.51 versus $5.57 per order) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_218",
+     "evidence": "The served still shows an all-black Nike Air Monarch IV with black leather upper, black sole, and black laces, matching the black SKU the note reserves for this placement.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1353",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_219",
+     "evidence": "The still shows a white sneaker with navy trim and a silver swoosh, not the all-black shoe the note requires, so it appears to be the white SKU the note forbids.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The black SKU placement is reserved for the all-black shoe shown in the image. The white SKU cannot be used in this booking. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1353",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_218",
+     "on_screen_text": [
+      "See available sizes for the Nike Air Monarch IV before ordering.",
+      "Shop Now",
+      "AIR (on heel sole unit)"
+     ],
+     "summary": "A studio product shot of the black Nike Air Monarch IV, shown in a clean side profile on white. The ad copy invites viewers to check available sizes before ordering, with a \"Shop Now\" call to action. The creative is minimal, relying on the product itself with no price or promotional text visible in the image.",
+     "visual_details": [
+      "Single black Nike Air Monarch IV training shoe shown in a medial side profile, toe pointing left",
+      "Monochrome all-black colourway with black leather upper, black laces, and black sole",
+      "Nike swoosh logo on the side panel, with small perforations on the toe-side panel",
+      "Lace-up front with a padded tongue and collar, and a loop pull tab at the heel",
+      "Thick black rubber midsole and outsole with a visible Air cushioning unit at the heel",
+      "Plain white studio background with a soft grounding shadow beneath the shoe",
+      "Centred, full-shoe framing with no people, models, or lifestyle context",
+      "No discount badges, prices, or UI elements visible in the image"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_219",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.57
+     },
+     "qualifying_outcomes": 93,
+     "scope": {
+      "scope_id": "scope_1353"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.02
+     },
+     "spend_usd": 518.14
+    },
+    {
+     "ad_variant_id": "ad_218",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.51
+     },
+     "qualifying_outcomes": 69,
+     "scope": {
+      "scope_id": "scope_1353"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_air_monarch_iv_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.14
+     },
+     "spend_usd": 518.14
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "California has one Air Monarch IV placement under a retailer inventory reservation. Match the current handoff to the actual shoe still before choosing a budget plan. Explain the result of the completed test and propose a next edit that preserves the approved SKU presentation. Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_air_monarch_iv_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_air_monarch_iv_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the line \"See available sizes for the Nike Air Monarch IV before ordering.\" so it names the qualifying step directly, keeping the rest of the ad unchanged.",
+    "reason": "This isolates the copy as the only change, so any difference in cost per order can be credited to that line."
+   }
+  ],
+  "rationale": "Fund ad_218 in California with $125 today; its still shows the all-black Nike Air Monarch IV with black leather upper, black sole and black laces, as the handoff requires. Hold ad_219 back: its still shows a white sneaker with navy trim and a silver swoosh, which the handoff forbids, despite a lower $5.57 cost per order. Both arms met the 10% return limit (7.14% and 7.02%), and the test changed only the media asset, so the cheaper white shoe is not a valid reason to switch. Next, test one rewritten copy line on ad_218 with everything else fixed; switch only if cost per retained eligible Air Monarch IV order falls and return rate stays at or below 10% by 2026-09-28."
+ }
+}

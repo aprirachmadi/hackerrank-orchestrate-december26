@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_349",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_25",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_507"
+     }
+    }
+   ],
+   "as_of": "2026-02-20",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-23",
+   "draft_rationale_from_code": "Fund ad_25 in the United States with $140 ($7.01 per download, intended audience share of delivered guides 80%). ad_24 in Berlin looks cheaper at $4.05 per download, but that scope isn’t eligible, so only the eligible breakdown counts. ad_24 in the United States is cheaper at $5.01 per download, but its intended audience share of delivered guides is 77.5%, outside the limit.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.01
+     },
+     "qualifying_outcomes": 126,
+     "scope": {
+      "scope_id": "scope_507"
+     },
+     "secondary": {
+      "limit": 80.0,
+      "meets_limit": false,
+      "name": "intended_audience_share_of_delivered_guides",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 77.5
+     },
+     "spend_usd": 631.08
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.01
+     },
+     "qualifying_outcomes": 90,
+     "scope": {
+      "scope_id": "scope_507"
+     },
+     "secondary": {
+      "limit": 80.0,
+      "meets_limit": true,
+      "name": "intended_audience_share_of_delivered_guides",
+      "operator": ">=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 80.0
+     },
+     "spend_usd": 631.08
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Postman’s acquisition lead needs to justify the next US guide buy. Minimize cost per confirmed intended-guide download among ads whose delivered guides pass the audience audit. Credit the first confirmed delivery of the version advertised to that person. The audited rate must be at least 80%. Divide audited successful PDF deliveries to people whose role fits the advertised guide by all audited successful PDF deliveries. The audit combines role verification with the guide’s audience list. It excludes failed deliveries from the denominator.",
+   "secondary_limit_pct": "80",
+   "secondary_metric": "intended_audience_share_of_delivered_guides",
+   "secondary_operator": ">=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_25 in the United States with the full $140 budget. It is the cheapest option that passes the audience audit: its delivered guides reach 80.0% intended audience, meeting the 80% minimum, at $7.01 per download. The trap is ad_24 in the United States, which looks cheaper at $5.01 per download but reaches only 77.5% intended audience, so it fails the audit and cannot be funded. No creative changes are recommended and no test is proposed."
+ }
+}

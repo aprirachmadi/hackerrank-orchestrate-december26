@@ -1,0 +1,169 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_192",
+  "facts": {
+   "allocations": [],
+   "as_of": "2026-07-16",
+   "budget_usd": "150",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_192",
+     "finding": "Arm_01 (ad_201) spent $685.71 for 69 qualifying outcomes ($9.94 each); 20 of 315 = 6.35%, which meets the 10% limit. Arm_02 (ad_200) spent $685.71 for 51 qualifying outcomes ($13.45 each); 20 of 300 = 6.67%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "played video window 00:31.7–00:35.8 versus 00:00.4–00:04.4"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:34.6–00:35.8 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained eligible soundgear clips order and eligible soundgear clips return rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_201",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:34.6–00:35.8 moment.",
+     "reason": "That segment drew 63 CTA clicks from 9246 playbacks (0.68 per 100) versus 0.32 in the current opening.",
+     "reference": "00:34.6–00:35.8",
+     "source_id": "video-segment_563"
+    }
+   ],
+   "decision_deadline": "2026-07-19",
+   "draft_rationale_from_code": "Hold the full $150 for now: no eligible ad's served creative meets the signed creative requirement. ad_200 is held back because what played does not meet that note: The played frames mainly show her facing or angled toward the camera, and the earbud at the ear looks dark purple rather than showing a visible blue… at 00:00.5–00:04.0. ad_201 is held back because what played does not meet that note: Most of the played footage is front-facing or low-angle selfie shots (for example 00:31.8 and 00:35.8) where the ear clip is not visible. The brief… at 00:33.8. The completed test ($9.94 versus $13.45 per order) changed only the played video window (00:31.7–00:35.8 versus 00:00.4–00:04.4), so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_200",
+     "evidence": "The played frames mainly show her facing or angled toward the camera, and the earbud at the ear looks dark purple rather than showing a visible blue open-ear clip; the closest side-on frames (02.5 and 03.0) do not make the clip position clear.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1161",
+     "timestamp": "00:00.5–00:04.0",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_201",
+     "evidence": "Most of the played footage is front-facing or low-angle selfie shots (for example 00:31.8 and 00:35.8) where the ear clip is not visible. The brief side-on shots (00:33.8 to 00:34.8) show the blue clip, but the wearer appears to be standing still at the curb in 00:34.2 to 00:34.8, not moving.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1161",
+     "timestamp": "00:33.8",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_201",
+     "on_screen_text": [
+      "00:00.1 — \"Signed up for a 5K with my runner sister... accidentally joined training camp\"",
+      "00:13.5 — \"...her two seconds later\"",
+      "00:51.7 — Partial red banner reading \"JBL\" (logo visible)"
+     ],
+     "summary": "A casual, vlog-style social video in which two women share a 5K training story: they sign up for a race and end up at a training camp, with overlaid captions. Scenes move from outdoor street runs and hotel-room prep to a race-day event with a JBL-branded banner. Blue/purple ear clips are visible on the women throughout, consistent with the product being promoted. The supplied ad copy and CTA (\"Shop now\") do not appear as on-screen text in the frames provided.",
+     "visual_details": [
+      "00:00.1 — Outdoor sunny street; woman in mauve sports bra and leggings with a hair bun and a black hydration vest, looking back over her shoulder; blue sky and green tree in background",
+      "00:04.5 — Two women indoors in a hotel room; one in mauve activewear, one in a black zip-up jacket; both wear blue/purple over-ear clips",
+      "00:09.0 — Woman in black zip-up top standing in a hotel room with a bed; second woman in mauve visible in the background mid-motion",
+      "00:13.5 — Close-up of woman in mauve set adjusting a black vest with reflective straps, hotel door behind her",
+      "00:18.0 — Two women in hotel room; one holds a blue object and a phone, the other touches her ear with a hand",
+      "00:22.5 — Close-up; woman in black jacket holds a blue-purple clip near her face, purple ear clip visible",
+      "00:29.3 — Low-angle outdoor shot under bright blue sky; woman in black jacket with hand on chest, white wristband",
+      "00:33.8 — Profile close-up of woman with a blue over-ear clip on her ear, street and parked cars behind",
+      "00:38.3 — Long shadows of two people on pavement, one with a white sneaker in frame",
+      "00:42.8 — Outdoor event; woman in mauve top and vest high-fiving the camera, crowd and parked white car behind",
+      "00:47.2 — Selfie of two women at outdoor event by a wooden fence and tent structure; one wears a black cap and vest, the other a black top with a blue ear clip",
+      "00:51.7 — Outdoor stage/booth with red JBL banner, DJ setup and crowd; hand gesture in foreground"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_200",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 13.45
+     },
+     "qualifying_outcomes": 51,
+     "scope": {
+      "scope_id": "scope_1161"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.67
+     },
+     "spend_usd": 685.71
+    },
+    {
+     "ad_variant_id": "ad_201",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 9.94
+     },
+     "qualifying_outcomes": 69,
+     "scope": {
+      "scope_id": "scope_1161"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_soundgear_clips_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.35
+     },
+     "spend_usd": 685.71
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note. Which version can we buy, what did the completed trial establish, and how would you test a single creative edit next? Count an eligible Soundgear Clips order once it is paid, fulfilled, and kept through the return window. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_soundgear_clips_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_soundgear_clips_order",
+   "unallocated_budget_usd": 150
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the video with the 00:34.6–00:35.8 moment, once the edit is re-checked for side-on framing with the wearer moving.",
+    "reason": "That segment drew 63 CTA clicks from 9246 playbacks (0.68 per 100) versus 0.32 in the current opening, but the wearer stands still at 00:34.2–00:34.8, so it does not yet meet the moving-wearer requirement."
+   }
+  ],
+  "rationale": "Hold the full $150 today: neither ad_200 nor ad_201 shows the blue open-ear clip side-on with the wearer moving, so neither can go live. ad_200 fails at 00:00.5–00:04.0, where she faces the camera and the earbud looks dark purple; ad_201 fails at 00:33.8, where the clip shows but the wearer is standing still. The completed trial favored ad_201 at $9.94 per order versus $13.45 for ad_200, and only the played video window changed (00:31.7–00:35.8 versus 00:00.4–00:04.4); both return rates stayed at or below 10%. Once a version passes the framing check, test the 00:34.6–00:35.8 opening against the current one, switching only if cost per retained order falls and returns stay at or below 10%."
+ }
+}

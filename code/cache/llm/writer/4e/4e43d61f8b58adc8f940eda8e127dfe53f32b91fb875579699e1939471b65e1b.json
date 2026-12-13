@@ -1,0 +1,126 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_375",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_113",
+     "allocation_usd": 82,
+     "scope": {
+      "scope_id": "scope_1415"
+     }
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "allocation_usd": 48,
+     "scope": {
+      "scope_id": "scope_1416"
+     }
+    }
+   ],
+   "as_of": "2026-02-04",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "Current ad_113",
+      "ad_113 with only the change the draft question asks about"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per verified first published working project and post publish verification failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "the change in the draft question: “when should the workflow check appear in the ad?”"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_113",
+     "element": "draft creative change",
+     "proposed_change": "Make only the change this question describes (when should the workflow check appear in the ad) and keep the rest of ad_113 fixed.",
+     "reason": "It answers the draft question directly and isolates one change.",
+     "reference": "when should the workflow check appear in the ad?",
+     "source_id": "ad_113"
+    }
+   ],
+   "decision_deadline": "2026-02-07",
+   "draft_rationale_from_code": "Fund ad_113 in the Northeast with $82 ($6.51 per project, post publish verification failure rate 7.69%) and ad_114 in the West Coast with $48 ($10.06 per project, post publish verification failure rate 7.45%). The other $15 stays unallocated because the shared $130 cap on ad_113 and ad_114 is used up. The draft test (“when should the workflow check appear in the ad?”) is still awaiting approval, so it doesn’t change today’s spend. Once approved, run it as a two-arm test on ad_113 that changes only that one element.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_113",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.51
+     },
+     "qualifying_outcomes": 102,
+     "scope": {
+      "scope_id": "scope_1415"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.69
+     },
+     "spend_usd": 664.2
+    },
+    {
+     "ad_variant_id": "ad_114",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.06
+     },
+     "qualifying_outcomes": 66,
+     "scope": {
+      "scope_id": "scope_1416"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.45
+     },
+     "spend_usd": 664.2
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The client has $145 left. How many dollars can go into next week’s budget to support verified first published working projects, and how would you test the second variant later? The shared cap covers ad_113 and ad_114 together. The shared cap published and effective on 2026-01-28 was $153. The shared cap published and effective on 2026-02-03 is $130. The draft creative question is ‘when should the workflow check appear in the ad?’ The test is awaiting approval. Give the current rollout allocation and recommend a comparison if it addresses the question. Count one first published project per builder after its URL and prescribed workflow are verified.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "post_publish_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 15
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Change only the timing of the workflow check in ad_113, answering when it should appear in the ad, and keep everything else in ad_113 fixed.",
+    "reason": "This answers the draft question directly by isolating one change to the ad."
+   }
+  ],
+  "rationale": "Fund ad_113 in the Northeast with $82 and ad_114 in the West Coast with $48, for $130 total under the shared cap effective 2026-02-03 (which replaces the earlier $153 cap), and keep the remaining $15 unallocated. Ad_113 delivers $6.51 per verified first published working project versus $10.06 for ad_114, and both stay within the post publish verification failure rate limit of 10% (7.69% and 7.45%). The workflow-check timing test is still awaiting approval, so it does not change today's spend; once approved, run it as two arms on ad_113 that change only that element, and switch only if cost per verified project falls while the failure rate stays at or below 10%."
+ }
+}

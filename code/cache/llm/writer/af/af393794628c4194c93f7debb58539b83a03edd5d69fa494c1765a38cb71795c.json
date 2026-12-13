@@ -1,0 +1,84 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_417",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_24",
+     "allocation_usd": 140,
+     "scope": {
+      "scope_id": "scope_540"
+     }
+    }
+   ],
+   "as_of": "2026-02-22",
+   "budget_usd": "140",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-02-25",
+   "draft_rationale_from_code": "Fund ad_24 in the United States with $140 ($4 per download, failed guide delivery rate 8%). ad_24 in Canada looks cheaper at $3.89 per download, but that scope isn’t eligible, so only the eligible breakdown counts.",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_24",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.0
+     },
+     "qualifying_outcomes": 84,
+     "scope": {
+      "scope_id": "scope_540"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 335.84
+    },
+    {
+     "ad_variant_id": "ad_25",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.25
+     },
+     "qualifying_outcomes": 64,
+     "scope": {
+      "scope_id": "scope_540"
+     },
+     "secondary": {
+      "limit": 8.0,
+      "meets_limit": true,
+      "name": "failed_guide_delivery_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.0
+     },
+     "spend_usd": 335.84
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Which creative earns the next $140 when the client is optimizing for unique intended PDF downloads and caps the failed guide delivery rate at 8%? Credit one download per eligible person when delivery of the guide advertised to them is confirmed.",
+   "secondary_limit_pct": "8",
+   "secondary_metric": "failed_guide_delivery_rate",
+   "secondary_operator": "<=",
+   "success_event": "unique_confirmed_intended_guide_download",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_24 in the United States with the full $140, since it has the lowest eligible cost per download at $4.00 across 84 unique confirmed guide downloads. Its failed guide delivery rate is 8.0%, which meets the 8% limit. The $3.89 figure for Canada doesn't count because that market isn't eligible, so it's excluded. ad_25 is eligible but costs $5.25 per download, so it doesn't earn the budget. Decide by 2026-02-25."
+ }
+}

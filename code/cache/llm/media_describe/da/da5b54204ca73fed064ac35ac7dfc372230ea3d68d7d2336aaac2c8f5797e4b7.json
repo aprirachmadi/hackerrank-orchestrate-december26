@@ -1,0 +1,34 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy. Garmin fēnix 8 Smartwatch.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+    "md5": "51c2186500ee0eb0699771cee90d4eeb"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Save $250",
+   "FÉNIX",
+   "10",
+   "10",
+   "AUG",
+   "SEC 38",
+   "S M T W T F S"
+  ],
+  "summary": "A square holiday promotional ad for the Garmin fēnix 8 smartwatch on a blue background with a yellow price tag and ornaments. The headline 'Save $250' is the main offer. The supplied ad copy ('When you give a Garmin, they get new ways to track their health and wellness...') and the 'Shop Now' CTA are not visible in the image itself.",
+  "visual_details": [
+   "Solid royal blue background with a faint white line-art pattern of holiday and gift icons",
+   "Large white bold sans-serif headline 'Save $250' in the upper left",
+   "Yellow price-tag shape with a circular punch hole, placed behind the watch and angled slightly",
+   "Two glossy yellow paper-style ornaments hanging from thin cords in the upper right corner",
+   "Garmin fēnix 8 smartwatch shown at a three-quarter angle, with a dark gray/black metal bezel and a black-and-gray two-tone silicone strap",
+   "Watch face displays a colorful digital time of 10:10 in white and red, a red-to-orange arc gauge at the top, small activity and metric widgets, a date row, and a seconds dial",
+   "Product is the clear focal point, centered on the tag, with the whole composition in a square format"
+  ]
+ }
+}

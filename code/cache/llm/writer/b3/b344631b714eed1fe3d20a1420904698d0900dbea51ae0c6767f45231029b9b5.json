@@ -1,0 +1,86 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_282",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_34",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_471"
+     }
+    }
+   ],
+   "as_of": "2026-05-15",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-17",
+   "draft_rationale_from_code": "Fund ad_34 in Mumbai with $150 ($68.75 projected net value from 25 orders, case return rate 7.25%).",
+   "media": [],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 21.2
+     },
+     "projected_outcomes": 32,
+     "qualifying_outcomes": 196,
+     "scope": {
+      "scope_id": "scope_471"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.63
+     },
+     "spend_usd": 904.12
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "net_value",
+      "status": "projected",
+      "unit": "USD",
+      "value": 68.75
+     },
+     "projected_outcomes": 25,
+     "qualifying_outcomes": 154,
+     "scope": {
+      "scope_id": "scope_471"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.25
+     },
+     "spend_usd": 904.12
+    }
+   ],
+   "objective": "net_value",
+   "question": "Mumbai asks which DailyObjects ad supports the stronger net contribution after offer credits and media. Compare the two signed reservations with the return ceiling and leave the money open if neither has positive value. Credit only paid and fulfilled eligible Stack Leatherette orders still kept after the return window. The reservations are full-budget alternatives. Use at most one and leave the budget unallocated if neither offers positive net value. For each, project whole qualifying outcomes by multiplying its reservation price by historical outcomes per historical ad dollar and rounding down. Use the signed contribution per qualifying order before incentives, subtract the per-order incentive in this request, then subtract the reservation price from total contribution. Use the settled historical secondary rate to check eligibility.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_34 in Mumbai with the full $150 and leave nothing unallocated. Its projected net value of $68.75 from 25 orders is well above the $21.2 projected for ad_33, which would bring in 32 orders but less net value. Ad_34's eligible case return rate of 7.25% is under the 10% ceiling, and ad_33 also passes at 7.63%, so the return check does not separate them. Both were measured on the same $904.12 of historical spend, so the net value comparison is like for like."
+ }
+}
