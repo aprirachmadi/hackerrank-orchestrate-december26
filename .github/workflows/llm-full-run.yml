@@ -2,7 +2,7 @@
 # The key comes from a repository secret and is passed only as an environment variable; nothing here prints it.
 # After the run, the saved model answers (code/cache/llm/) are committed back to this branch, so anyone can
 # rebuild the same output.csv with `python3 code/main.py --llm cache` and no key. output.csv itself is only
-# uploaded as an artifact, never committed.
+# uploaded as an artifact, never committed. (run 2: reuses saved answers, adds side-by-side checks)
 name: LLM full run (500 cases)
 
 on:

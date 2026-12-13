@@ -202,6 +202,36 @@ def describe(store, ad, window=None):
                          use_model=llm.vision_model(), max_tokens=4000)
 
 
+COMPARE_SCHEMA = {"type": "object", "properties": {"choice": {"type": "string"}, "evidence": {"type": "string"},
+                                                    "timestamp": {"type": "string"}},
+                  "required": ["choice", "evidence", "timestamp"], "additionalProperties": False}
+
+SYSTEM_COMPARE = (
+    "You compare served ad creatives for a marketing team. Each ad below is shown by frames from the part of its "
+    "video that actually played (timestamps in the original file) or by its still image(s). A signed placement note "
+    "says what the creative must or must not show. Pick the one ad whose played creative best meets the note, "
+    "comparing the ads with each other: a 'caption' means text burned into the frames, not the ad copy. Answer "
+    "choice with that ad's ID, or 'none' only if no ad comes close. Evidence is one short sentence on the visual "
+    "detail that decides it, with its timestamp (mm:ss.s), or an empty string for a still image.")
+
+
+def compare(store, ads, cands, requirement, windows):
+    """Side by side: which candidate best meets the requirement. {'choice','evidence','timestamp'} or None."""
+    blocks, ident = [], []
+    for c in cands:
+        win = windows.get(c["ad_id"])
+        b, i, copy = _content(store, ads[c["ad_id"]], win)
+        if any("frames" in x and not x["frames"] for x in i):
+            return None
+        blocks.append({"type": "text", "text": f"Ad {c['ad_id']}" + (f" (played {ts(win[0])}–{ts(win[1])})" if win else "")
+                                               + f":\n{copy}"})
+        blocks += b
+        ident.append({"ad": c["ad_id"], "media": i, "copy": copy})
+    blocks.append({"type": "text", "text": f"Signed placement note:\n{requirement}\n\nWhich ad meets it?"})
+    return llm.call_json("media_compare", {"ads": ident, "requirement": requirement}, SYSTEM_COMPARE, blocks,
+                         COMPARE_SCHEMA, use_model=llm.vision_model(), max_tokens=4000)
+
+
 def creative_requirement(c, cands):
     """The creative requirement that applies to a candidate: its own active limit when that limit talks about
     what the creative shows, else (a 'cross-check this unit' row) the requirement on another ad in the scope."""
@@ -234,6 +264,18 @@ def gate(req, store, cands, requirement=None):
             results[(c["ad_id"], c["scope_id"])] = dict(r, requirement=need, window=win)
     if not any(r["verdict"] in ("pass", "fail") for r in results.values()):
         return results
+    checked = [c for c in cands if (c["ad_id"], c["scope_id"]) in results]
+    if (not requirement and len({c["ad_id"] for c in checked}) >= 2
+            and all(results[(c["ad_id"], c["scope_id"])]["verdict"] == "fail" for c in checked)
+            and len({results[(c["ad_id"], c["scope_id"])]["requirement"] for c in checked}) == 1):
+        # every arm failed on its own: ask once with the arms side by side, which is steadier
+        r = compare(store, ads, checked, results[(checked[0]["ad_id"], checked[0]["scope_id"])]["requirement"],
+                    {c["ad_id"]: results[(c["ad_id"], c["scope_id"])]["window"] for c in checked})
+        if r and r.get("choice") in {c["ad_id"] for c in checked}:
+            for c in checked:
+                if c["ad_id"] == r["choice"]:
+                    results[(c["ad_id"], c["scope_id"])].update(verdict="pass", evidence=r["evidence"],
+                                                                timestamp=r["timestamp"])
     for c in cands:
         r = results.get((c["ad_id"], c["scope_id"]))
         if not r:
