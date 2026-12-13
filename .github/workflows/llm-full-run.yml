@@ -1,0 +1,85 @@
+# Runs the agent with a model on all 500 cases, once per push that changes this file.
+# The key comes from a repository secret and is passed only as an environment variable; nothing here prints it.
+# After the run, the saved model answers (code/cache/llm/) are committed back to this branch, so anyone can
+# rebuild the same output.csv with `python3 code/main.py --llm cache` and no key. output.csv itself is only
+# uploaded as an artifact, never committed.
+name: LLM full run (500 cases)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/campaign-agent]
+    paths: [.github/workflows/llm-full-run.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: llm-full-run
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      CAMPAIGN_API_KEY: ${{ secrets.LLM_API_KEY || secrets.ORVIX_API_KEY || secrets.CAMPAIGN_API_KEY || secrets.ANTHROPIC_API_KEY }}
+      CAMPAIGN_BASE_URL: https://api.orvix.id/v1
+      CAMPAIGN_MODEL: orvix/claude-haiku-5.5
+      CAMPAIGN_RPM: "50"            # stay under the gateway's 60 requests per minute
+      CAMPAIGN_MAX_FAILURES: "40"   # stop spending if calls keep failing; the code's answers fill the rest
+    steps:
+      - name: Check that the key secret is set
+        id: key
+        run: |
+          if [ -z "$CAMPAIGN_API_KEY" ]; then
+            echo "::error title=No key secret::No key secret found (LLM_API_KEY). Add it under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          echo "::notice title=Key secret::A key secret is set (its value is hidden)."
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg (video frames)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Check the gateway accepts the key (status code only)
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" -A "campaign-agent/1.0" -H "Authorization: Bearer $CAMPAIGN_API_KEY" "$CAMPAIGN_BASE_URL/models")
+          echo "::notice title=Gateway check::GET /models returned HTTP $code"
+          [ "$code" = "200" ] || exit 1
+      - name: Baseline run without a model (for comparison)
+        run: python3 code/main.py --llm off --out output_nomodel.csv --traces /tmp/traces_nomodel.jsonl
+      - name: Run the agent on all 500 cases with the model
+        run: python3 code/main.py --workers 4 2>&1 | tee run.log
+      - name: Evaluate
+        if: always() && steps.key.outcome == 'success'
+        run: |
+          python3 code/evaluation/main.py | tail -1
+          python3 code/evaluation/sample_check.py | tail -7 > sample_check.txt
+          echo "::notice title=Sample check::$(tr '\n' ';' < sample_check.txt)"
+      - name: Show results
+        if: always() && steps.key.outcome == 'success'
+        run: python3 code/evaluation/ci_notes.py --full run.log output_nomodel.csv
+      - name: Save the model answers to the branch
+        if: always() && steps.key.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add code/cache/llm
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "Model answers from the full 500-case run (orvix/claude-haiku-5.5)"
+          git push -q origin HEAD:claude/campaign-agent
+          echo "::notice title=Saved::Model answers committed to claude/campaign-agent as $(git rev-parse --short HEAD)"
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.key.outcome == 'success'
+        with:
+          name: llm-full-run
+          path: |
+            output.csv
+            output_nomodel.csv
+            run.log
+            code/evaluation/traces.jsonl
+            code/evaluation/evaluation.md
+            code/evaluation/usage_report.md
+          if-no-files-found: warn

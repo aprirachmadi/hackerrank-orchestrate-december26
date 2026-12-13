@@ -116,6 +116,26 @@ def _count(m, **kw):
                                  "cache_hits": 0, "failures": 0})
         for k, v in kw.items():
             u[k] += v or 0
+        cap = int(os.environ.get("CAMPAIGN_MAX_FAILURES", "0") or 0)
+        if cap and not _state.get("refused") and sum(x["failures"] for x in USAGE.values()) >= cap:
+            _state["refused"] = True  # too many failed calls: stop spending, the code's answers fill the rest
+            print(f"error: {cap} model calls failed, so no more calls are made in this run (CAMPAIGN_MAX_FAILURES)")
+
+
+_pace = {"next": 0.0}
+
+
+def _wait_turn():
+    """At most CAMPAIGN_RPM request starts per minute across threads (unset = no limit)."""
+    rpm = float(os.environ.get("CAMPAIGN_RPM", "0") or 0)
+    if rpm <= 0:
+        return
+    with _lock:
+        now = time.monotonic()
+        start = max(now, _pace["next"])
+        _pace["next"] = start + 60.0 / rpm
+    if start > now:
+        time.sleep(start - now)
 
 
 def call_json(kind, payload, system, content, schema, use_model=None, max_tokens=16000):
@@ -133,10 +153,10 @@ def call_json(kind, payload, system, content, schema, use_model=None, max_tokens
         return rec["result"]
     if mode() != "api":
         return None
+    if _state.get("refused"):
+        _count(md, failures=1)
+        return None
     if provider() == "openai":
-        if _state.get("refused"):
-            _count(md, failures=1)
-            return None
         result, used = _openai_call(kind, md, system, content, schema, max_tokens)
         if result is None:
             return None
@@ -267,6 +287,7 @@ def _openai_call(kind, md, system, content, schema, max_tokens):
     url = base_url() + "/chat/completions"
     reply = None
     for attempt in range(6):
+        _wait_turn()
         req = urllib.request.Request(url, data=data, method="POST", headers={
             "Content-Type": "application/json", "Accept": "application/json", "User-Agent": "campaign-agent/1.0",
             "Authorization": "Bearer " + os.environ.get("CAMPAIGN_API_KEY", "")})
