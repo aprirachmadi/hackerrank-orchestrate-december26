@@ -82,7 +82,11 @@ The full 500-row run takes about a second, does not crash, and passes all 9 buil
    try, else the code's text. Modes: `--llm auto|on|cache|off`; no key = the old deterministic output, byte for byte.
    Dec 13: `llm.py` also talks to an OpenAI-compatible gateway (CAMPAIGN_BASE_URL + CAMPAIGN_API_KEY + CAMPAIGN_MODEL;
    the user's key is for Orvix, model orvix/claude-haiku-5.5). `.github/workflows/llm-3case-test.yml` runs the
-   3 test cases on GitHub with the key secret and posts results as annotations on the check run.
+   3 test cases on GitHub with the key secret (LLM_API_KEY) and posts results as annotations on the check run.
+   Real runs, Dec 13: run 1 picked ad_201 in case_71 and failed ad_64 in case_61; after the media prompt fixes
+   (caption vs ad copy, SYSTEM_NAMED for placement packages) run 2 got all three right (ad_200, ad_64, ad_92),
+   11 calls, 44,421 tokens, 0 failures, 3/3 evaluator pass. Orvix needs a User-Agent header (403 without it).
+   Not yet run on all 500 with a model; code.zip still holds the no-model build.
 5. ~~Upgrade the evaluator, reports, README, code.zip~~ Done Dec 13 (evaluator has ad-cap, named-delivery, family
    and rationale checks; 500/500 pass). Rebuild `code.zip` after any code change (see README). Still to do by the
    user: `chat_transcript.zip` (log.txt + agent-trace.zip, after the sessions close) and the uploads.
