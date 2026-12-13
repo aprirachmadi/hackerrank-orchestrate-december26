@@ -27,6 +27,7 @@ jobs:
       CAMPAIGN_MODEL: orvix/claude-haiku-5.5
     steps:
       - name: Check that the key secret is set
+        id: key
         run: |
           if [ -z "$CAMPAIGN_API_KEY" ]; then
             echo "::error title=No key secret::No secret named ORVIX_API_KEY, CAMPAIGN_API_KEY or ANTHROPIC_API_KEY was found. Add one under Settings > Secrets and variables > Actions > New repository secret, then re-run this workflow."
@@ -42,13 +43,13 @@ jobs:
       - name: Run the agent on 3 cases
         run: python3 code/main.py --cases case_71,case_61,case_68 --workers 2 2>&1 | tee run.log
       - name: Evaluate the 3 cases
-        if: always()
+        if: always() && steps.key.outcome == 'success'
         run: python3 code/evaluation/main.py --test
       - name: Show results
-        if: always()
+        if: always() && steps.key.outcome == 'success'
         run: python3 code/evaluation/ci_notes.py run.log
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.key.outcome == 'success'
         with:
           name: llm-3case-test
           path: |
