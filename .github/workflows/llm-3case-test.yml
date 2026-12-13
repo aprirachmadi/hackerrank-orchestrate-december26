@@ -1,6 +1,6 @@
 # Runs the agent with a model on three test cases only (case_71, case_61, case_68) and shows the results as
 # annotations on the run. It never runs all 500 cases. The key comes from a repository secret and is passed
-# only as an environment variable; nothing here prints it. Pushing a change to this file starts a run.
+# only as an environment variable; nothing here prints it. Pushing a change to this file starts a run (run 2).
 name: LLM 3-case test
 
 on:
