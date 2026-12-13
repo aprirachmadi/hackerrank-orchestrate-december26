@@ -86,7 +86,13 @@ The full 500-row run takes about a second, does not crash, and passes all 9 buil
    Real runs, Dec 13: run 1 picked ad_201 in case_71 and failed ad_64 in case_61; after the media prompt fixes
    (caption vs ad copy, SYSTEM_NAMED for placement packages) run 2 got all three right (ad_200, ad_64, ad_92),
    11 calls, 44,421 tokens, 0 failures, 3/3 evaluator pass. Orvix needs a User-Agent header (403 without it).
-   Not yet run on all 500 with a model; code.zip still holds the no-model build.
+   Full 500-case run, Dec 13 (.github/workflows/llm-full-run.yml): 708 calls, 13 failed (11 non-JSON replies,
+   2 gateway timeouts), 500/500 evaluator pass, samples unchanged (37/37 allocations). Model answers are saved in
+   code/cache/llm (commit e144ebd); `python3 code/main.py --llm cache` rebuilds that output with no key.
+   Funding changed in 26 cases. Against traps_media.md B6: right on case_236, 237, 249, 513, 570, 614; wrong on
+   case_71 (holds all; flipped ad_200 to fail) and case_192 (holds all; expected ad_201). Idea: when every
+   candidate fails, ask once with both arms side by side. code.zip and the tracked evaluation files still hold the
+   no-model build; decide which output.csv to submit before rebuilding.
 5. ~~Upgrade the evaluator, reports, README, code.zip~~ Done Dec 13 (evaluator has ad-cap, named-delivery, family
    and rationale checks; 500/500 pass). Rebuild `code.zip` after any code change (see README). Still to do by the
    user: `chat_transcript.zip` (log.txt + agent-trace.zip, after the sessions close) and the uploads.
