@@ -1,0 +1,180 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_86",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_208",
+     "allocation_usd": 160,
+     "scope": {
+      "scope_id": "scope_1106"
+     }
+    }
+   ],
+   "as_of": "2026-05-07",
+   "budget_usd": "160",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_86",
+     "finding": "Arm_01 (ad_209) spent $791.44 for 75 qualifying outcomes ($10.55 each); 32 of 432 = 7.41%, which meets the 10% limit. Arm_02 (ad_208) spent $791.44 for 101 qualifying outcomes ($7.84 each); 24 of 368 = 6.52%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "media asset"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:02.2–00:03.1 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per retained order with featured Creme Bar and featured bar substitution rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_208",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:02.2–00:03.1 moment.",
+     "reason": "That segment drew 63 CTA clicks from 9343 playbacks (0.67 per 100) versus 0.31 in the current opening.",
+     "reference": "00:02.2–00:03.1",
+     "source_id": "video-segment_608"
+    }
+   ],
+   "decision_deadline": "2026-05-11",
+   "draft_rationale_from_code": "Fund ad_208 in the Northeast with $160 ($7.84 per order, featured bar substitution rate 6.52%). The ad_208 creative that played meets the signed creative note: A woman on a subway car holds a HERSHEY'S Creme bar visibly in hand, with the package shown in her raised hand at 00:00.6 (\"HERSHEY'S\" text on the… at 00:00.6. ad_209 is held back because what played does not meet that note: The bar-holding shots show only a hand against a blurred background, with no visible train rider. The one train-interior frame at 00:03.0 shows… at 00:03.0. The completed test ($10.55 versus $7.84 per order) changed only the media asset, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_208",
+     "evidence": "A woman on a subway car holds a HERSHEY'S Creme bar visibly in hand, with the package shown in her raised hand at 00:00.6 (\"HERSHEY'S\" text on the wrapper), not an isolated pack shot.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1106",
+     "timestamp": "00:00.6",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_209",
+     "evidence": "The bar-holding shots show only a hand against a blurred background, with no visible train rider. The one train-interior frame at 00:03.0 shows dancers in a subway car, and none of them holds the HERSHEY'S bar.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1106",
+     "timestamp": "00:03.0",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_208",
+     "on_screen_text": [
+      "HERSHEY'S (on candy wrappers, 00:00.7, 00:07.6, 00:11.9–00:14.4)",
+      "NEW (00:11.9–00:14.4)",
+      "HERSHEY'S (large white end-card logo, 00:11.9–00:14.4)",
+      "Creme Bars (script, end card, 00:11.9–00:14.4)",
+      "Hershey's Avenue (partly legible station sign, 00:10.1)"
+     ],
+     "summary": "A short vertical video ad for New HERSHEY'S Creme Bars set in a subway. It features several people (a blonde woman in yellow, a dancing woman in leather, a bald bearded man, and others) interacting with the bars and dancing on the train, then cuts to a motion-blurred end card with the product name. The ad copy (\"Check which featured HERSHEY'S Creme Bars are available at a participating retailer.\") and the \"Shop Now\" CTA were supplied with the request and do not appear in the sampled frames.",
+     "visual_details": [
+      "00:00.1: Woman with long platinum-blonde hair, clear-framed glasses, yellow cropped knit top with white collar, black shoulder bag, Hershey's bar in hand, subway car interior with passengers blurred behind",
+      "00:00.7: Same woman holds up a Hershey's bar wrapper toward camera, smiling; pole and passengers in background",
+      "00:01.9: Extreme close-up of woman's glasses and face as she bites a Hershey's bar, shallow depth of field",
+      "00:02.5: Woman in yellow top and black fringed skirt eats the bar, subway car with passengers and red emergency equipment visible",
+      "00:03.8: Low-angle wide shot; woman in yellow top dances while holding a pole, a figure in a red fluffy garment in the foreground, passengers seated",
+      "00:04.4: Close-up of woman with black bob and bangs, black leather jacket, white high-neck top, arm raised to a handrail",
+      "00:05.7: Same woman in white top, studded belt and black leather jacket, dancing on a pole in a subway car",
+      "00:06.3: Woman with long brown hair and dark top sits on a blue bench, gesturing, partly obscured by a foreground pole",
+      "00:07.6: Bald bearded man in glasses, dark blazer and turtleneck, holds up a Hershey's bar and points upward",
+      "00:08.2–00:08.8: Inverted, handheld shots of a woman with black hair and red lipstick gripping a pole",
+      "00:10.1–00:10.7: Woman with long dark wavy hair, black leather jacket and teal top on a subway platform under fluorescent lights; station sign visible",
+      "00:11.9–00:14.4: End card. Two hands, one with a light-wrapper bar and one with a purple-wrapper bar, held against a motion-blurred subway car; 'NEW HERSHEY'S Creme Bars' centred in white type with script subtitle. Background blur increases and fades between frames",
+      "Overall palette: warm yellow and red accents against cool blue-grey subway interiors; handheld, fast-cut style"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_208",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.84
+     },
+     "qualifying_outcomes": 101,
+     "scope": {
+      "scope_id": "scope_1106"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.52
+     },
+     "spend_usd": 791.44
+    },
+    {
+     "ad_variant_id": "ad_209",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 10.55
+     },
+     "qualifying_outcomes": 75,
+     "scope": {
+      "scope_id": "scope_1106"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "featured_bar_substitution_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.41
+     },
+     "spend_usd": 791.44
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "A Northeast retail partner wants one Hershey’s Creme Bar creative for the next placement. Match the delivered opening to the approved context, then tell the partner what the finished A/B result supports and what to test next. Count a paid fulfilled basket only while it retains an eligible featured Creme Bar after returns and substitutions. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "featured_bar_substitution_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_order_with_featured_creme_bar",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_208 video with the 00:02.2–00:03.1 moment.",
+    "reason": "That segment drew 63 CTA clicks from 9343 playbacks (0.67 per 100), versus 0.31 for the current opening."
+   }
+  ],
+  "rationale": "Fund ad_208 in the Northeast with $160 today. It delivers $7.84 per order and a 6.52% featured bar substitution rate, inside the 10% limit, and its 00:00.6 frame shows a woman on a subway car visibly holding a HERSHEY'S Creme bar, as the signed creative note requires. ad_209 is held back: it cost $10.55 per order and shows no train rider holding the bar, so it fails that note. The completed test changed only the media asset, so that cost gap is credited to the asset change. Next, test opening ad_208 with the 00:02.2–00:03.1 moment against the current opening, keeping copy, CTA, offer, audience and placement fixed, and switch only if cost per retained order falls and the substitution rate stays at or below 10%."
+ }
+}

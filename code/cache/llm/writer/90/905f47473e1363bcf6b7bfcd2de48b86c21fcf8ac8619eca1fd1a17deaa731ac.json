@@ -1,0 +1,134 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_303",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_33",
+     "allocation_usd": 150,
+     "scope": {
+      "scope_id": "scope_1225"
+     }
+    }
+   ],
+   "as_of": "2026-05-15",
+   "budget_usd": "150",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-05-17",
+   "draft_rationale_from_code": "Fund ad_33 in Mumbai with $150 ($4.42 per order, case return rate 8%). The ad_33 creative that played meets the signed creative note: Slide 01 opens the carousel with several case colors (navy, red, tan, black), and a later slide 03 shows a dark-red case held in hand by a woman. ad_34 is held back because what played does not meet that note: The served creative is a single still image showing one dark-red case held in hand, with no multi-colour opening card and no swipe sequence, so it is….",
+   "media": [
+    {
+     "ad_id": "ad_33",
+     "evidence": "Slide 01 opens the carousel with several case colors (navy, red, tan, black), and a later slide 03 shows a dark-red case held in hand by a woman.",
+     "requirement": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.",
+     "scope_id": "scope_1225",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_34",
+     "evidence": "The served creative is a single still image showing one dark-red case held in hand, with no multi-colour opening card and no swipe sequence, so it is a stand-alone tile that the note rules out.",
+     "requirement": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking.",
+     "scope_id": "scope_1225",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_33",
+     "on_screen_text": [
+      "Stack Leatherette",
+      "A Finer Way To Stack",
+      "Simply Timeless",
+      "A Refined Silhouette of Rich Leatherette.",
+      "Elevated Protection",
+      "Raised Camera Bezel For Everyday Protection.",
+      "Always In Control",
+      "Intuitive Camera Control For Effortless Interaction.",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating",
+      "Do More With Stack",
+      "Mix. Match. Make It Yours!"
+     ],
+     "summary": "An 8-slide Instagram-style carousel for DA's Stack Leatherette phone cases. It moves from product reveal (fanned colourways) to features (leatherette silhouette, raised camera bezel, camera control with a layered materials diagram), lifestyle shots of people holding the cases, and a styling slide showing accessories (crossbody strap, magnetic stand, card wallet). The provided ad copy is 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' There is no call to action in the creative. The slides are still images, so no video timestamps apply.",
+     "visual_details": [
+      "Slide 1: Fanned row of Stack cases in navy, burgundy, tan and black on a light grey background, with a blue case in front-left, a black case in the bottom-left corner, and a blue accessory clip visible.",
+      "Slide 1: DA logo top right.",
+      "Slide 2: Close-up of a navy leatherette case with three camera lenses and a light blue camera plate, shown with a second case slightly out of focus behind it. Raised bezel and side buttons are visible.",
+      "Slide 3: Woman in a black blazer and dark trousers looking down at a burgundy case held in her hand, with a ring and a brown leather watch visible. Neutral grey background.",
+      "Slide 4: Close-up of a tan/beige case showing the raised camera bezel around three silver-rimmed lenses on a white camera plate.",
+      "Slide 5: Diagram with an exploded-layer graphic of a burgundy case, with thin layers labelled Matte Glass, Metal Frame, Silicone, Printed Circuit Board and Silicone Coating. Pinkish-red palette on off-white background.",
+      "Slide 6: Man in an olive-green suit holding a black case with a white camera plate near his thigh, wearing black Chelsea boots. Red chair leg visible at right, grey studio backdrop.",
+      "Slide 7: Product lineup on a grey gradient backdrop: navy and burgundy cases on the left, a tan case hanging from a green-and-white crossbody strap, a black case on an orange magnetic ring stand, and a black wallet-style case with a yellow card slot on the right.",
+      "Slide 8: Three cases (navy, burgundy and black) arranged on a red round bistro table against a light background, shown from above.",
+      "Consistent minimal studio photography with a clean white or grey background, the DA logo on several slides, and a uniform text layout (headline top left, subline below)."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_33",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.42
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_1225"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 8.0
+     },
+     "spend_usd": 495.46
+    },
+    {
+     "ad_variant_id": "ad_34",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 4.42
+     },
+     "qualifying_outcomes": 112,
+     "scope": {
+      "scope_id": "scope_1225"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "eligible_case_return_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.55
+     },
+     "spend_usd": 495.46
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "Product wants to show DailyObjects shoppers the color choices before the fit detail. With the Mumbai slot in the current placement note, can we use the existing gallery or only the in-hand shot? Give the amount and which cards should survive a refresh. A kept eligible paid and fulfilled Stack Leatherette order is one success.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "eligible_case_return_rate",
+   "secondary_operator": "<=",
+   "success_event": "retained_eligible_stack_case_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Fund ad_33 in Mumbai with the full $150: it delivers $4.42 per order and an 8% eligible case return rate, under the 10% limit. Yes, the existing gallery can run, because ad_33 opens on the card showing navy, red, tan and black cases and later shows a dark-red case held in hand. We held back ad_34, a single in-hand still that the signed booking rules out, despite its lower 7.55% return rate. For a refresh, keep the colour-fan opener and the burgundy in-hand card."
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Find the Stack Leatherette case for your phone model and pick the colour that suits you.\nCTA: (none)",
+  "media": [
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "md5": "3f6bf44b10a962127a242c6ce52ddeed"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "md5": "b1a19731d79740b20d096d29ea6daf27"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "md5": "34316821746844b9e6065b65793e95ac"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "md5": "e24b48b6514a5001734e5e9439a9d317"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "md5": "e2bb39b06e09c6f0bd02ae1cbd05f390"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "md5": "c89ba283bf998cd0186f780282a6b961"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "md5": "bae81c55fee2976353e52f406c594f9b"
+   },
+   {
+    "file": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "md5": "5b9542ecb5359fcafcfd6b0ad9951fec"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Stack Leatherette",
+   "A Finer Way To Stack",
+   "Simply Timeless",
+   "A Refined Silhouette of Rich Leatherette.",
+   "Elevated Protection",
+   "Raised Camera Bezel For Everyday Protection.",
+   "Always In Control",
+   "Intuitive Camera Control For Effortless Interaction.",
+   "Matte Glass",
+   "Metal Frame",
+   "Silicone",
+   "Printed Circuit Board",
+   "Silicone Coating",
+   "Do More With Stack",
+   "Mix. Match. Make It Yours!"
+  ],
+  "summary": "An 8-slide Instagram-style carousel for DA's Stack Leatherette phone cases. It moves from product reveal (fanned colourways) to features (leatherette silhouette, raised camera bezel, camera control with a layered materials diagram), lifestyle shots of people holding the cases, and a styling slide showing accessories (crossbody strap, magnetic stand, card wallet). The provided ad copy is 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' There is no call to action in the creative. The slides are still images, so no video timestamps apply.",
+  "visual_details": [
+   "Slide 1: Fanned row of Stack cases in navy, burgundy, tan and black on a light grey background, with a blue case in front-left, a black case in the bottom-left corner, and a blue accessory clip visible.",
+   "Slide 1: DA logo top right.",
+   "Slide 2: Close-up of a navy leatherette case with three camera lenses and a light blue camera plate, shown with a second case slightly out of focus behind it. Raised bezel and side buttons are visible.",
+   "Slide 3: Woman in a black blazer and dark trousers looking down at a burgundy case held in her hand, with a ring and a brown leather watch visible. Neutral grey background.",
+   "Slide 4: Close-up of a tan/beige case showing the raised camera bezel around three silver-rimmed lenses on a white camera plate.",
+   "Slide 5: Diagram with an exploded-layer graphic of a burgundy case, with thin layers labelled Matte Glass, Metal Frame, Silicone, Printed Circuit Board and Silicone Coating. Pinkish-red palette on off-white background.",
+   "Slide 6: Man in an olive-green suit holding a black case with a white camera plate near his thigh, wearing black Chelsea boots. Red chair leg visible at right, grey studio backdrop.",
+   "Slide 7: Product lineup on a grey gradient backdrop: navy and burgundy cases on the left, a tan case hanging from a green-and-white crossbody strap, a black case on an orange magnetic ring stand, and a black wallet-style case with a yellow card slot on the right.",
+   "Slide 8: Three cases (navy, burgundy and black) arranged on a red round bistro table against a light background, shown from above.",
+   "Consistent minimal studio photography with a clean white or grey background, the DA logo on several slides, and a uniform text layout (headline top left, subline below)."
+  ]
+ }
+}

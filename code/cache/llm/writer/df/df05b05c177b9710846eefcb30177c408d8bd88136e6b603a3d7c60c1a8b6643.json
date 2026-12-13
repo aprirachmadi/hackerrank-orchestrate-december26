@@ -1,0 +1,170 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_455",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_217",
+     "allocation_usd": 120,
+     "scope": {
+      "scope_id": "scope_1301"
+     }
+    }
+   ],
+   "as_of": "2026-11-19",
+   "budget_usd": "120",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_455",
+     "finding": "Arm_01 (ad_216) spent $509.04 for 93 qualifying outcomes ($5.47 each); 35 of 469 = 7.46%, which meets the 10% limit. Arm_02 (ad_217) spent $509.04 for 69 qualifying outcomes ($7.38 each); 35 of 448 = 7.81%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "caption language"
+     ]
+    },
+    {
+     "arms": [
+      "Current ad_217 copy",
+      "ad_217 with one rewritten line"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per first paid delivered eligible app order and first-order delivery failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "placement",
+      "offer",
+      "media",
+      "CTA",
+      "spend per arm"
+     ],
+     "status": "proposed",
+     "varied": [
+      "one line of ad copy"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_217",
+     "element": "ad copy",
+     "proposed_change": "Rewrite this line to name the qualifying step directly; keep everything else fixed.",
+     "reason": "Isolates the copy as the only change.",
+     "reference": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+     "source_id": "ad_217"
+    }
+   ],
+   "decision_deadline": "2026-11-22",
+   "draft_rationale_from_code": "Fund ad_217 in Hyderabad with $120 ($7.38 per order, first-order delivery failure rate 7.81%). The ad_217 creative that played meets the signed creative note: The served ad copy is in Telugu and explains the offer: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి...' (New to Flipkart? See the…. ad_216 is held back because what played does not meet that note: The served still shows only a model in a black Nike polo with no Telugu text, and the body copy and CTA supplied are English ('New to Flipkart?...…. The completed test ($5.47 versus $7.38 per order) changed only the caption language, so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_216",
+     "evidence": "The served still shows only a model in a black Nike polo with no Telugu text, and the body copy and CTA supplied are English ('New to Flipkart?... Shop Now').",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1301",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_217",
+     "evidence": "The served ad copy is in Telugu and explains the offer: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి...' (New to Flipkart? See the first-order offer in the app...).",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.",
+     "scope_id": "scope_1301",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_217",
+     "on_screen_text": [
+      "Swoosh logo (white, on the left chest of the shirt; no printed words visible in the image)"
+     ],
+     "summary": "A studio product shot of a black Nike polo shirt worn by a man against a plain light backdrop. The image itself contains no ad copy or CTA. The Telugu copy and the 'Shop Now' CTA were supplied separately in the brief. The copy translates roughly to: 'New to Flipkart? Check the first-order offer in the app and choose styles delivered to your pincode.' The creative pairs a clean apparel image with a first-order offer and a delivery-to-pincode message.",
+     "visual_details": [
+      "Man with short, dark, twisted or curly hair, standing in a three-quarter pose and looking off to the side",
+      "Black short-sleeve polo shirt with a folded collar and a two-button placket",
+      "White Nike Futura-style swoosh logo embroidered on the left chest",
+      "One hand in the pocket of black shorts with a dark grid or check pattern",
+      "Plain white or light grey seamless studio backdrop",
+      "Medium, waist-up-to-knee framing with even studio lighting and no props"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_216",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 5.47
+     },
+     "qualifying_outcomes": 93,
+     "scope": {
+      "scope_id": "scope_1301"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.46
+     },
+     "spend_usd": 509.04
+    },
+    {
+     "ad_variant_id": "ad_217",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 7.38
+     },
+     "qualifying_outcomes": 69,
+     "scope": {
+      "scope_id": "scope_1301"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "first_order_delivery_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.81
+     },
+     "spend_usd": 509.04
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Hyderabad account has two near-identical first-order assets. Check the actual delivered message and the current placement handoff before releasing the budget. State what the comparison supports and a useful next test inside the approved language. Credit one first app order once it is paid, delivered, and eligible for the campaign. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "first_order_delivery_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "first_paid_delivered_eligible_app_order",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Rewrite the ad_217 Telugu line 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి...' to name the qualifying step directly, keeping everything else fixed.",
+    "reason": "This isolates the copy as the only change, so any difference in results can be credited to that line."
+   }
+  ],
+  "rationale": "Fund ad_217 in Hyderabad with the $120 today, because its served Telugu copy meets the signed requirement, and it delivered $7.38 per order with a 7.81% first-order delivery failure rate, under the 10% limit. ad_216 stays held back: it cost $5.47 per order in a test that changed only caption language, but its served version shows only a black Nike polo with English body copy and a Shop Now button, failing the Telugu handoff. Next, test one rewritten Telugu line in ad_217 against the current copy, with audience, placement, offer, and CTA fixed, and switch only if cost per first paid delivered eligible app order drops while the failure rate stays at or below 10%."
+ }
+}

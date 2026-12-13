@@ -1,0 +1,34 @@
+{
+ "kind": "media_compare",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "ads": [
+   {
+    "ad": "ad_54",
+    "copy": "Ad copy: Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\nCTA: Learn More",
+    "media": [
+     {
+      "file": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "md5": "245bc03d23a7d365d3bba02be3e43207"
+     }
+    ]
+   },
+   {
+    "ad": "ad_55",
+    "copy": "Ad copy: Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.\nCTA: Request a demo",
+    "media": [
+     {
+      "file": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+      "md5": "5785af5d14eab3388f088b7af82b733e"
+     }
+    ]
+   }
+  ],
+  "requirement": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+ },
+ "result": {
+  "choice": "ad_54",
+  "evidence": "",
+  "timestamp": ""
+ }
+}

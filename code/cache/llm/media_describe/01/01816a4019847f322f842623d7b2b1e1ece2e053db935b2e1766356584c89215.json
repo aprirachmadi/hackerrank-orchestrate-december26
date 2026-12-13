@@ -1,0 +1,65 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "frames": [
+     0.05,
+     0.68,
+     1.3,
+     1.93,
+     2.55,
+     3.18,
+     3.8,
+     4.43,
+     5.06,
+     5.68,
+     6.31,
+     6.93,
+     7.56,
+     8.18,
+     8.81,
+     9.44,
+     10.06,
+     10.69,
+     11.31,
+     11.94,
+     12.56,
+     13.19,
+     13.82,
+     14.44
+    ],
+    "md5": "7ac923ccd616010e69dcc2da7f8dd10d",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "HERSHEY'S (on candy wrappers, 00:00.7, 00:07.6, 00:11.9–00:14.4)",
+   "NEW (00:11.9–00:14.4)",
+   "HERSHEY'S (large white end-card logo, 00:11.9–00:14.4)",
+   "Creme Bars (script, end card, 00:11.9–00:14.4)",
+   "Hershey's Avenue (partly legible station sign, 00:10.1)"
+  ],
+  "summary": "A short vertical video ad for New HERSHEY'S Creme Bars set in a subway. It features several people (a blonde woman in yellow, a dancing woman in leather, a bald bearded man, and others) interacting with the bars and dancing on the train, then cuts to a motion-blurred end card with the product name. The ad copy (\"Check which featured HERSHEY'S Creme Bars are available at a participating retailer.\") and the \"Shop Now\" CTA were supplied with the request and do not appear in the sampled frames.",
+  "visual_details": [
+   "00:00.1: Woman with long platinum-blonde hair, clear-framed glasses, yellow cropped knit top with white collar, black shoulder bag, Hershey's bar in hand, subway car interior with passengers blurred behind",
+   "00:00.7: Same woman holds up a Hershey's bar wrapper toward camera, smiling; pole and passengers in background",
+   "00:01.9: Extreme close-up of woman's glasses and face as she bites a Hershey's bar, shallow depth of field",
+   "00:02.5: Woman in yellow top and black fringed skirt eats the bar, subway car with passengers and red emergency equipment visible",
+   "00:03.8: Low-angle wide shot; woman in yellow top dances while holding a pole, a figure in a red fluffy garment in the foreground, passengers seated",
+   "00:04.4: Close-up of woman with black bob and bangs, black leather jacket, white high-neck top, arm raised to a handrail",
+   "00:05.7: Same woman in white top, studded belt and black leather jacket, dancing on a pole in a subway car",
+   "00:06.3: Woman with long brown hair and dark top sits on a blue bench, gesturing, partly obscured by a foreground pole",
+   "00:07.6: Bald bearded man in glasses, dark blazer and turtleneck, holds up a Hershey's bar and points upward",
+   "00:08.2–00:08.8: Inverted, handheld shots of a woman with black hair and red lipstick gripping a pole",
+   "00:10.1–00:10.7: Woman with long dark wavy hair, black leather jacket and teal top on a subway platform under fluorescent lights; station sign visible",
+   "00:11.9–00:14.4: End card. Two hands, one with a light-wrapper bar and one with a purple-wrapper bar, held against a motion-blurred subway car; 'NEW HERSHEY'S Creme Bars' centred in white type with script subtitle. Background blur increases and fades between frames",
+   "Overall palette: warm yellow and red accents against cool blue-grey subway interiors; handheld, fast-cut style"
+  ]
+ }
+}

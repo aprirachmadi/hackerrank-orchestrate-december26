@@ -1,0 +1,62 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Order in the Starbucks app and choose a pickup time at a participating store.\nCTA: Install Now",
+  "media": [
+   {
+    "file": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "frames": [
+     0.05,
+     0.55,
+     1.05,
+     1.55,
+     2.05,
+     2.55,
+     3.05,
+     3.55,
+     4.05,
+     4.55,
+     5.05,
+     5.55,
+     6.05,
+     6.55,
+     7.05,
+     7.55,
+     8.05,
+     8.55,
+     9.05,
+     9.55
+    ],
+    "md5": "4adb322dfdea67461ebb863e3e6bba05",
+    "window": null
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "STARBUCKS® REWARDS",
+   "[FUNKY MUSIC]",
+   "Coffee break? We've got you. (00:01.1)",
+   "Order ahead in the app (00:03.0)",
+   "Pick the time that works for you (00:05.0-00:07.5)",
+   "Pickup time (00:05.0-00:07.5)",
+   "3–6 mins or schedule (00:05.0-00:07.5)",
+   "ASAP in 3-6 mins (00:05.0-00:07.5)",
+   "11:10-11:15 (00:05.5-00:06.5)",
+   "11:15-11:20 (00:06.5)",
+   "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details. (00:07.5-00:09.6)",
+   "Download the app and join (00:08.6-00:09.6)"
+  ],
+  "summary": "A vertical Starbucks Rewards ad that moves from a smiling woman holding an iced green drink, to a phone-and-keys shot promoting ordering ahead in the app, to a close-up of coffee with an app mockup for choosing a pickup time (ASAP in 3-6 mins or a scheduled window). It ends on a 'Download the app and join' end card with a rewards disclaimer. The brief's ad copy and 'Install Now' CTA are not shown as on-screen text in these frames.",
+  "visual_details": [
+   "00:00.1-00:01.1: Smiling woman with auburn hair in a dark green knit sweater holds up a green iced drink with a Starbucks logo; dim indoor background with a window.",
+   "00:00.1-00:01.1: Woman has green nail polish and a gold ring on her hand.",
+   "00:02.0-00:03.0: Close-up of a hand in a denim jacket holding a gold phone, with a keychain and keys, outdoors against a blue sky and trees.",
+   "00:04.0-00:09.6: Macro shot of a coffee drink with swirling cream, dark espresso streaks, and small droplets on a warm brown background.",
+   "00:05.0-00:07.5: Overlaid app UI with a dark green pickup-time card, clock icon, up/down chevrons, and a scrolling time-picker list.",
+   "Serif headline typography in white, with a small sans-serif Starbucks Rewards wordmark at top.",
+   "00:07.5-00:09.6: Fine print disclaimer runs along the bottom edge of the frame."
+  ]
+ }
+}

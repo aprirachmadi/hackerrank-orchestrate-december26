@@ -1,0 +1,120 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_625",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_76",
+     "allocation_usd": 128,
+     "scope": {
+      "scope_id": "scope_1375"
+     }
+    }
+   ],
+   "as_of": "2026-04-24",
+   "budget_usd": "155",
+   "comparisons": [],
+   "creative_recommendations": [],
+   "decision_deadline": "2026-04-28",
+   "draft_rationale_from_code": "Fund ad_76 in Greater London with $128 ($6.27 per test drive, dealer no-show rate 14.29%). The other $27 stays unallocated because ad_76 is capped at $128 by its current ad limit, and no other eligible option can take the rest. The ad_76 creative that played meets the signed creative note: The artwork itself carries the overlay \"RENAULT KANGOO E-TECH ELECTRIC\", and the copy keeps the participating-dealer invitation with the Book Now CTA. ad_75 is held back because what played does not meet that note: The artwork shows only \"RENAULT KANGOO VAN\" and a \"KANGOO VAN\" grille badge; no E-Tech Electric trim text or badge is visible, and the E-Tech mention…. The latest signed placement note (ad-limit_692) says: Keep the participating-dealer invitation. Those details must survive any refresh.",
+   "media": [
+    {
+     "ad_id": "ad_75",
+     "evidence": "The artwork shows only \"RENAULT KANGOO VAN\" and a \"KANGOO VAN\" grille badge; no E-Tech Electric trim text or badge is visible, and the E-Tech mention appears only in the ad copy.",
+     "requirement": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+     "scope_id": "scope_1375",
+     "timestamp": "",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_76",
+     "evidence": "The artwork itself carries the overlay \"RENAULT KANGOO E-TECH ELECTRIC\", and the copy keeps the participating-dealer invitation with the Book Now CTA.",
+     "requirement": "This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.",
+     "scope_id": "scope_1375",
+     "timestamp": "",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_76",
+     "on_screen_text": [
+      "RENAULT KANGOO",
+      "E-TECH ELECTRIC",
+      "Renault diamond logo (no words)"
+     ],
+     "summary": "A vertical still ad for the Renault Kangoo E-Tech Electric van. A white panel van is shown in a sunny, urban-style setting with a green wall and blue building, with the headline 'RENAULT KANGOO E-TECH ELECTRIC' in the upper left and the Renault diamond logo in the lower right. The supplied ad copy (fleet test-drive offer) and 'Book Now' CTA are not visible in the image itself; they come from the separate ad copy provided.",
+     "visual_details": [
+      "White Renault Kangoo E-Tech Electric panel van, front three-quarter view angled toward the right",
+      "Van shows front grille, LED headlight signature, alloy wheel, and side sliding door panel",
+      "Bright sunlit scene with a dark asphalt foreground and long shadows",
+      "Green wall on the left edge and a blue-painted brick building with a dark window on the right",
+      "Clear blue sky at the top of the frame",
+      "Large white outlined Renault diamond logo placed in the lower right-center",
+      "White sans-serif headline text in the upper left over the green wall area",
+      "Portrait (vertical) format, roughly 9:16"
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_75",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.27
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_1375"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.0
+     },
+     "spend_usd": 376.3
+    },
+    {
+     "ad_variant_id": "ad_76",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 6.27
+     },
+     "qualifying_outcomes": 60,
+     "scope": {
+      "scope_id": "scope_1375"
+     },
+     "secondary": {
+      "limit": 18.0,
+      "meets_limit": true,
+      "name": "dealer_no_show_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 14.29
+     },
+     "spend_usd": 376.3
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "We need to book the Renault dealer-calendar placement in Greater London today. Compare the copy and artwork of both apparently eligible units to the signed conditions. Which one can be reserved, and what exact cue belongs in future dealer-calendar artwork? Count one attended test drive in the featured electric trim per eligible business.",
+   "secondary_limit_pct": "18",
+   "secondary_metric": "dealer_no_show_rate",
+   "secondary_operator": "<=",
+   "success_event": "attended_eligible_kangoo_e_tech_test_drive",
+   "unallocated_budget_usd": 27
+  }
+ },
+ "result": {
+  "creative": [],
+  "rationale": "Reserve ad_76 in Greater London for $128 and leave $27 unallocated. Its artwork shows the exact trim, with \"RENAULT KANGOO E-TECH ELECTRIC\" overlaid in the image, and the participating-dealer invitation and Book Now CTA stay in the copy. ad_75 is held back because its artwork shows only \"RENAULT KANGOO VAN\" and the E-Tech mention appears only in the caption. Ad_76 delivers a $6.27 cost per attended test drive with a 14.29% dealer no-show rate, inside the 18% limit. The $27 stays unallocated because ad_76 is capped at $128 by its current ad limit and no other eligible option can take it. Future dealer-calendar artwork must show \"RENAULT KANGOO E-TECH ELECTRIC\" in the image itself, not just in the copy."
+ }
+}

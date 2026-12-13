@@ -1,0 +1,183 @@
+{
+ "kind": "writer",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "case": "case_126",
+  "facts": {
+   "allocations": [
+    {
+     "ad_variant_id": "ad_199",
+     "allocation_usd": 145,
+     "scope": {
+      "scope_id": "scope_1120"
+     }
+    }
+   ],
+   "as_of": "2026-02-06",
+   "budget_usd": "145",
+   "comparisons": [
+    {
+     "arms": [
+      "arm_01",
+      "arm_02"
+     ],
+     "comparison_id": "ab-test_126",
+     "finding": "Arm_01 (ad_198) spent $801.90 for 39 qualifying outcomes ($20.56 each); 45 of 612 = 7.35%, which meets the 10% limit. Arm_02 (ad_199) spent $801.90 for 53 qualifying outcomes ($15.13 each); 36 of 558 = 6.45%, which meets the 10% limit.",
+     "held_fixed": [
+      "eligible randomized audience",
+      "placement",
+      "qualifying cohort",
+      "offer",
+      "destination"
+     ],
+     "status": "analyzed",
+     "varied": [
+      "played video window 00:06.3–00:11.5 versus 00:00–00:05.2"
+     ]
+    },
+    {
+     "arms": [
+      "current opening",
+      "00:03.7–00:05.2 moment shown first"
+     ],
+     "comparison_id": null,
+     "decision_rule": "Switch if the edit lowers cost per verified first published working project and post publish verification failure rate stays at or below 10% after both arms settle. Otherwise keep the current version.",
+     "held_fixed": [
+      "audience",
+      "copy",
+      "CTA",
+      "offer",
+      "placement"
+     ],
+     "status": "proposed",
+     "varied": [
+      "opening scene"
+     ]
+    }
+   ],
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_199",
+     "element": "video opening",
+     "proposed_change": "Open the video with the 00:03.7–00:05.2 moment.",
+     "reason": "That segment drew 52 CTA clicks from 8121 playbacks (0.64 per 100) versus 0.30 in the current opening.",
+     "reference": "00:03.7–00:05.2",
+     "source_id": "video-segment_548"
+    }
+   ],
+   "decision_deadline": "2026-02-09",
+   "draft_rationale_from_code": "Fund ad_199 in the Northeast with $145 ($15.13 per project, post publish verification failure rate 6.45%). The ad_199 creative that played meets the signed creative note: The group chat ('Anyone take my Thu close?', 'Running 10 late', 'Off Fri-Mon?') is shown with the caption 'Still sorting shifts in the group chat?'… at 00:00.1. ad_198 is held back because what played does not meet that note: No group-chat problem appears in any played frame; the footage shows only a shift-scheduling UI with the caption \"One schedule the whole team can… at 00:06.3. The completed test ($20.56 versus $15.13 per project) changed only the played video window (00:06.3–00:11.5 versus 00:00–00:05.2), so the difference can be credited to that change.",
+   "media": [
+    {
+     "ad_id": "ad_198",
+     "evidence": "No group-chat problem appears in any played frame; the footage shows only a shift-scheduling UI with the caption \"One schedule the whole team can see.\"",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1120",
+     "timestamp": "00:06.3",
+     "verdict": "fail"
+    },
+    {
+     "ad_id": "ad_199",
+     "evidence": "The group chat ('Anyone take my Thu close?', 'Running 10 late', 'Off Fri-Mon?') is shown with the caption 'Still sorting shifts in the group chat?' before the 'Ask Lovable...' build prompt appears.",
+     "requirement": "Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.",
+     "scope_id": "scope_1120",
+     "timestamp": "00:00.1",
+     "verdict": "pass"
+    },
+    {
+     "ad_id": "ad_199",
+     "on_screen_text": [
+      "Still sorting (00:00.1)",
+      "Still sorting shifts in the group chat? (00:00.7 onward)",
+      "Damson & Rye crew · 10 (00:00.1)",
+      "Anyone take my Thu close? / Running 10 late / Off Fri–Mon? (00:00.1)",
+      "Ask Lovable... (00:01.3)",
+      "Create a shared shift schedule with attendance and leave (00:02.5 to 00:05.1)",
+      "Damson & Rye Shifts / This week / Thu, Nov 12 to Sun, Nov 15 (00:06.3 onward)",
+      "Today 2 of 2 in / Time off: Priya Nair, Fri, Nov 13 to Mon, Nov 16 · 4 days / Approved (00:09.4 onward)",
+      "One schedule the whole team can see (00:10.1 to 00:11.9)",
+      "Off Leave (00:09.4 onward)",
+      "Build what you need with (00:13.2)",
+      "Lovable (00:13.8 to 00:14.4)"
+     ],
+     "summary": "A short vertical ad for Lovable, an AI app-building tool. It opens on a chaotic group chat about swapping shifts, then shows a user typing the prompt 'Create a shared shift schedule with attendance and leave' into Lovable. The result is a shared weekly shift dashboard that the whole team can see, with time-off approvals and check-ins. It closes on a black end card reading 'Build what you need with Lovable'. The supplied ad copy (build the assigned starter workflow, check it works, verify the URL after publishing) is not visible in the frames, and no CTA is shown on screen.",
+     "visual_details": [
+      "00:00.1: Black-to-purple gradient background; a group chat card with overlapping avatars, three chat bubbles from Maya, Sam and Priya, on a white rounded panel.",
+      "00:01.3: Dark rounded prompt box with a blinking text cursor, a plus button at lower left, a microphone icon and an up-arrow send button at lower right.",
+      "00:02.5–00:04.4: Prompt text typed character by character; the send button turns white once text is entered.",
+      "00:05.1: Cursor hovers over the send button; the prompt is complete.",
+      "00:06.3–00:08.2: Light-themed scheduling dashboard with a crew grid of names, roles and shift blocks (e.g. 6a–1p Open, 3–10p Close, Off Leave), a Today panel with check-in status and a Time off card with Approve/Decline buttons. The cursor moves across the grid and clicks Check in state.",
+      "00:09.4–00:10.7: Leave days appear as beige 'Off Leave' cells; the Time off card shows Approved; green status dots mark checked-in staff.",
+      "00:10.1 onward: Large white headline sits over the dashboard, which is framed in a white card on the gradient background.",
+      "00:11.9–00:12.x: Dashboard slides down and fades slightly as the frame transitions.",
+      "00:13.2–00:14.4: Solid black end card with white centred text and a gradient heart logo, then the Lovable wordmark."
+     ]
+    }
+   ],
+   "metrics": [
+    {
+     "ad_variant_id": "ad_199",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 15.13
+     },
+     "qualifying_outcomes": 53,
+     "scope": {
+      "scope_id": "scope_1120"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 6.45
+     },
+     "spend_usd": 801.9
+    },
+    {
+     "ad_variant_id": "ad_198",
+     "primary": {
+      "name": "cost_per_outcome",
+      "status": "confirmed",
+      "unit": "USD",
+      "value": 20.56
+     },
+     "qualifying_outcomes": 39,
+     "scope": {
+      "scope_id": "scope_1120"
+     },
+     "secondary": {
+      "limit": 10.0,
+      "meets_limit": true,
+      "name": "post_publish_verification_failure_rate",
+      "operator": "<=",
+      "status": "confirmed",
+      "unit": "percent",
+      "value": 7.35
+     },
+     "spend_usd": 801.9
+    }
+   ],
+   "objective": "cost_per_outcome",
+   "question": "The Northeast Lovable account must reserve one workspace creative. The edits came from the same master, so check the portion that actually ran and the current handoff. Explain what the readout supports and give a follow-up test for the eligible edit. Credit the first qualifying project publication after the assigned starter workflow works and the published URL is verified. Decide what can go live today and cite the specific timestamp, image detail, or line of copy. Report both completed arms and what actually changed. Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+   "secondary_limit_pct": "10",
+   "secondary_metric": "post_publish_verification_failure_rate",
+   "secondary_operator": "<=",
+   "success_event": "verified_first_published_working_project",
+   "unallocated_budget_usd": 0
+  }
+ },
+ "result": {
+  "creative": [
+   {
+    "proposed_change": "Open the ad_199 video with the 00:03.7–00:05.2 moment in the video opening.",
+    "reason": "That segment drew 52 CTA clicks from 8121 playbacks (0.64 per 100) versus 0.30 in the current opening."
+   }
+  ],
+  "rationale": "Fund ad_199 in the Northeast with $145 today. It delivered a cost per outcome of $15.13 versus $20.56 for ad_198, with a post publish verification failure rate of 6.45% against the 10% limit. ad_198 is held back because no group-chat problem appears in any played frame, failing the signed requirement at 00:06.3; its test changed only the played window, so that window explains the gap. Test the current opening against the 00:03.7–00:05.2 moment shown first, holding audience, copy, CTA, offer and placement fixed, and switch only if cost per verified first published working project falls while verification failure stays at or below 10%."
+ }
+}

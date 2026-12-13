@@ -1,0 +1,27 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\nCTA: Shop Now",
+  "media": [
+   {
+    "file": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "md5": "7c96649cfb93ddac7f23788382b8f6cd"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "Swoosh logo (white, on the left chest of the shirt; no printed words visible in the image)"
+  ],
+  "summary": "A studio product shot of a black Nike polo shirt worn by a man against a plain light backdrop. The image itself contains no ad copy or CTA. The Telugu copy and the 'Shop Now' CTA were supplied separately in the brief. The copy translates roughly to: 'New to Flipkart? Check the first-order offer in the app and choose styles delivered to your pincode.' The creative pairs a clean apparel image with a first-order offer and a delivery-to-pincode message.",
+  "visual_details": [
+   "Man with short, dark, twisted or curly hair, standing in a three-quarter pose and looking off to the side",
+   "Black short-sleeve polo shirt with a folded collar and a two-button placket",
+   "White Nike Futura-style swoosh logo embroidered on the left chest",
+   "One hand in the pocket of black shorts with a dark grid or check pattern",
+   "Plain white or light grey seamless studio backdrop",
+   "Medium, waist-up-to-knee framing with even studio lighting and no props"
+  ]
+ }
+}

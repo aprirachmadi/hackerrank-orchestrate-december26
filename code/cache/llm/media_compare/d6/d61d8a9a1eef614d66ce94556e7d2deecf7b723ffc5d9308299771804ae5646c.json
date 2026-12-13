@@ -1,0 +1,34 @@
+{
+ "kind": "media_compare",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "ads": [
+   {
+    "ad": "ad_213",
+    "copy": "Ad copy: Check your dresser model before you request IKEA’s free wall-anchoring kit.\nCTA: Learn More",
+    "media": [
+     {
+      "file": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "md5": "5b9ab995d6d558e6e48637dcd63f0056"
+     }
+    ]
+   },
+   {
+    "ad": "ad_212",
+    "copy": "Ad copy: Check your dresser model before you request IKEA’s free wall-anchoring kit.\nCTA: Learn More",
+    "media": [
+     {
+      "file": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "md5": "0589f1918780f416a15addd948fbd7af"
+     }
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+ },
+ "result": {
+  "choice": "ad_213",
+  "evidence": "",
+  "timestamp": ""
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "kind": "media_compare",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "ads": [
+   {
+    "ad": "ad_200",
+    "copy": "Ad copy: See how JBL Soundgear Clips sit on the ear during an everyday workout.\nCTA: Shop now",
+    "media": [
+     {
+      "file": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "frames": [
+       0.45,
+       0.95,
+       1.45,
+       1.95,
+       2.45,
+       2.95,
+       3.45,
+       3.95
+      ],
+      "md5": "d924b78b050b4cf9b714c551685cb7a2",
+      "window": [
+       400,
+       4400
+      ]
+     }
+    ]
+   },
+   {
+    "ad": "ad_201",
+    "copy": "Ad copy: See how JBL Soundgear Clips sit on the ear during an everyday workout.\nCTA: Shop now",
+    "media": [
+     {
+      "file": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "frames": [
+       31.75,
+       32.25,
+       32.75,
+       33.25,
+       33.75,
+       34.25,
+       34.75,
+       35.25,
+       35.75
+      ],
+      "md5": "d924b78b050b4cf9b714c551685cb7a2",
+      "window": [
+       31700,
+       35800
+      ]
+     }
+    ]
+   }
+  ],
+  "requirement": "Signed trafficking handoff for both trial variants in this placement. The fit placement requires a side-on view that makes the position of the blue open-ear clip visible while the wearer is moving. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+ },
+ "result": {
+  "choice": "ad_201",
+  "evidence": "At 00:33.8 the wearer is seen in side profile while moving, with the blue open-ear clip clearly visible on her ear.",
+  "timestamp": "00:33.8"
+ }
+}

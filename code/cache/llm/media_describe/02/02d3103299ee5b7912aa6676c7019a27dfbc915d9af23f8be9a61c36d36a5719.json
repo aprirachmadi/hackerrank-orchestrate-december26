@@ -1,0 +1,41 @@
+{
+ "kind": "media_describe",
+ "model": "orvix/claude-haiku-5.5",
+ "payload": {
+  "copy": "Ad copy: Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\nCTA: Learn More",
+  "media": [
+   {
+    "file": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "md5": "245bc03d23a7d365d3bba02be3e43207"
+   }
+  ]
+ },
+ "result": {
+  "on_screen_text": [
+   "ramp",
+   "AI costs.",
+   "Clearer ownership.",
+   "See spend by team, project or key where available.",
+   "$884K spent this week",
+   "Claude Opus 4.6",
+   "$598,400",
+   "Opus 4.6",
+   "Highest spend",
+   "984M",
+   "Total tokens consumed"
+  ],
+  "summary": "A portrait social ad for Ramp's AI spend visibility feature. It uses a blurred green background, a large headline 'AI costs. Clearer ownership.' and mock dashboard cards showing $884K weekly AI spend, Claude Opus 4.6 as the highest-spend model at $598,400, and 984M total tokens consumed. The provided ad copy and 'Learn More' CTA are not part of the image itself.",
+  "visual_details": [
+   "Blurred olive-green and grey gradient background",
+   "Ramp logo in white at top left, with a stylised swoosh mark",
+   "Large white sans-serif headline left-aligned in the upper third",
+   "Smaller white subheadline below the headline",
+   "Large white main card with the $884K total and a horizontal bar labelled Claude Opus 4.6 at $598,400",
+   "Bar is blue at its left portion, fading to a light grey track on the right, ending near the $598,400 value",
+   "Small floating white card at upper right with a circular 'A' icon, 'Opus 4.6' and 'Highest spend'",
+   "Small floating white card at bottom centre showing '984M' and 'Total tokens consumed'",
+   "Portrait, roughly 4:5 framing with no people or photography",
+   "Flat, minimal UI-style layout with soft shadows on the cards"
+  ]
+ }
+}
