@@ -1,0 +1,60 @@
+# Runs the agent with a model on three test cases only (case_71, case_61, case_68) and shows the results as
+# annotations on the run. It never runs all 500 cases. The key comes from a repository secret and is passed
+# only as an environment variable; nothing here prints it.
+name: LLM 3-case test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/campaign-agent]
+    paths: [.github/workflows/llm-3case-test.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: llm-3case-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Orvix (OpenAI-compatible gateway). The key may be saved under any of these secret names.
+      CAMPAIGN_API_KEY: ${{ secrets.ORVIX_API_KEY || secrets.CAMPAIGN_API_KEY || secrets.ANTHROPIC_API_KEY }}
+      CAMPAIGN_BASE_URL: https://api.orvix.id/v1
+      CAMPAIGN_MODEL: orvix/claude-haiku-5.5
+    steps:
+      - name: Check that the key secret is set
+        run: |
+          if [ -z "$CAMPAIGN_API_KEY" ]; then
+            echo "::error title=No key secret::No secret named ORVIX_API_KEY, CAMPAIGN_API_KEY or ANTHROPIC_API_KEY was found. Add one under Settings > Secrets and variables > Actions > New repository secret, then re-run this workflow."
+            exit 1
+          fi
+          echo "::notice title=Key secret::A key secret is set (its value is hidden)."
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg (video frames)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Run the agent on 3 cases
+        run: python3 code/main.py --cases case_71,case_61,case_68 --workers 2 2>&1 | tee run.log
+      - name: Evaluate the 3 cases
+        if: always()
+        run: python3 code/evaluation/main.py --test
+      - name: Show results
+        if: always()
+        run: python3 code/evaluation/ci_notes.py run.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: llm-3case-test
+          path: |
+            output_test.csv
+            evaluation_test.md
+            run.log
+            code/evaluation/traces_test.jsonl
+            code/cache/llm/
+          if-no-files-found: warn

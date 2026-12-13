@@ -7,9 +7,15 @@ Modes (set by code/main.py --llm, or the CAMPAIGN_LLM environment variable):
   cache  never calls the API; reuses answers already saved in code/cache/llm/. Reproduces an LLM run with no key.
   off    no model at all: the deterministic agent (the original behaviour).
 
-The key is read by the SDK from the environment only. This module never reads, prints or stores it.
+Two providers:
+  anthropic          default. Uses the `anthropic` SDK; the SDK reads the key from the environment.
+  OpenAI-compatible  used when CAMPAIGN_BASE_URL is set (for example a gateway such as https://api.orvix.id/v1).
+                     Sends POST {CAMPAIGN_BASE_URL}/chat/completions with the key from CAMPAIGN_API_KEY as a
+                     Bearer token, using only the standard library. CAMPAIGN_MODEL must name the gateway's model.
+
+The key only ever travels in the request header. This module never prints, logs or stores it.
 """
-import hashlib, json, os, threading
+import hashlib, json, os, re, threading, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.environ.get("CAMPAIGN_CACHE_DIR") or os.path.join(HERE, "..", "cache", "llm")
@@ -28,6 +34,14 @@ FALLBACK_MODELS = {"claude-fable-5-2", "claude-fable-5-1", "claude-opus-5-5", "c
 _state = {"mode": None, "client": None, "warned": False}
 _lock = threading.Lock()
 USAGE = {}  # model -> {"calls", "input", "output", "cache_read", "cache_write", "cache_hits", "failures"}
+
+
+def base_url():
+    return (os.environ.get("CAMPAIGN_BASE_URL") or "").rstrip("/")
+
+
+def provider():
+    return "openai" if base_url() else "anthropic"
 
 
 def model():
@@ -58,6 +72,13 @@ def mode():
         return "off"
     if m == "cache":
         return "cache"
+    if provider() == "openai":
+        if not os.environ.get("CAMPAIGN_API_KEY"):
+            if not _state["warned"]:
+                _state["warned"] = True
+                print("note: CAMPAIGN_BASE_URL is set but CAMPAIGN_API_KEY is empty; running without a model")
+            return "off"
+        return "api"
     has_env_key = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))
     if m == "auto" and not has_env_key:
         return "off"
@@ -112,6 +133,12 @@ def call_json(kind, payload, system, content, schema, use_model=None, max_tokens
         return rec["result"]
     if mode() != "api":
         return None
+    if provider() == "openai":
+        result, used = _openai_call(kind, md, system, content, schema, max_tokens)
+        if result is None:
+            return None
+        _save(path, kind, used, payload, result)
+        return result
     import anthropic
     args = dict(model=md, max_tokens=max_tokens, system=system,
                 messages=[{"role": "user", "content": content}],
@@ -156,13 +183,128 @@ def call_json(kind, payload, system, content, schema, use_model=None, max_tokens
     except (TypeError, ValueError):
         _count(md, failures=1)
         return None
+    _save(path, kind, getattr(resp, "model", md), payload, result)
+    return result
+
+
+def _save(path, kind, used_model, payload, result):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = path + f".{os.getpid()}.{threading.get_ident()}.tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump({"kind": kind, "model": getattr(resp, "model", md), "payload": payload, "result": result},
+        json.dump({"kind": kind, "model": used_model, "payload": payload, "result": result},
                   f, ensure_ascii=False, indent=1, sort_keys=True)
     os.replace(tmp, path)
-    return result
+
+
+def _to_openai(content):
+    """Anthropic-style content blocks -> OpenAI chat content parts (images become data URLs)."""
+    parts = []
+    for b in content:
+        if b.get("type") == "text":
+            parts.append({"type": "text", "text": b["text"]})
+        elif b.get("type") == "image":
+            src = b["source"]
+            parts.append({"type": "image_url",
+                          "image_url": {"url": f"data:{src['media_type']};base64,{src['data']}"}})
+    return parts
+
+
+def parse_json(text, schema):
+    """The first JSON object in a reply (tolerates code fences and stray words); None unless it has the
+    schema's required keys."""
+    if not text:
+        return None
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
+    obj = None
+    try:
+        obj = json.loads(t)
+    except ValueError:
+        i, j = t.find("{"), t.rfind("}")
+        if i >= 0 and j > i:
+            try:
+                obj = json.loads(t[i:j + 1])
+            except ValueError:
+                obj = None
+    if not isinstance(obj, dict):
+        return None
+    if any(k not in obj for k in schema.get("required", [])):
+        return None
+    return obj
+
+
+def _openai_call(kind, md, system, content, schema, max_tokens):
+    """One call to an OpenAI-compatible /chat/completions endpoint. Returns (result, model) or (None, None)."""
+    sys_text = (system + "\n\nReply with one JSON object and nothing else (no code fences). It must match this "
+                "JSON schema:\n" + json.dumps(schema))
+    body = {"model": md, "max_tokens": max_tokens, "temperature": 0,
+            "messages": [{"role": "system", "content": sys_text}, {"role": "user", "content": _to_openai(content)}]}
+    data = json.dumps(body).encode("utf-8")
+    url = base_url() + "/chat/completions"
+    reply = None
+    for attempt in range(6):
+        req = urllib.request.Request(url, data=data, method="POST", headers={
+            "Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("CAMPAIGN_API_KEY", "")})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                reply = json.loads(r.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as e:
+            msg = ""
+            try:
+                err = json.loads(e.read().decode("utf-8", "replace"))
+                msg = (err.get("error") or {}).get("message", "") if isinstance(err.get("error"), dict) else str(err)[:300]
+            except ValueError:
+                pass
+            if e.code in (429, 500, 502, 503, 504, 529) and attempt < 5:
+                time.sleep(min(60, 2 ** attempt * 2))
+                continue
+            if e.code in (401, 403):
+                print(f"error: the gateway refused the key (HTTP {e.code}). Check CAMPAIGN_API_KEY. {msg}")
+            elif e.code == 404:
+                print(f"error: HTTP 404 from the gateway. Check CAMPAIGN_BASE_URL and CAMPAIGN_MODEL ({md!r}). {msg}")
+            else:
+                print(f"warning: gateway error {e.code} ({kind}): {msg}")
+            _count(md, failures=1)
+            return None, None
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            if attempt < 5:
+                time.sleep(min(60, 2 ** attempt * 2))
+                continue
+            print(f"warning: network error ({kind}): {type(e).__name__}; using the code's own answer for this item")
+            _count(md, failures=1)
+            return None, None
+    u = reply.get("usage") or {}
+    _count(md, calls=1, input=u.get("prompt_tokens", 0), output=u.get("completion_tokens", 0))
+    choice = (reply.get("choices") or [{}])[0]
+    msg = choice.get("message") or {}
+    text = msg.get("content")
+    if isinstance(text, list):
+        text = "".join(p.get("text", "") for p in text if isinstance(p, dict))
+    if choice.get("finish_reason") == "length":
+        print(f"warning: the reply was cut off at max_tokens ({kind})")
+        _count(md, failures=1)
+        return None, None
+    result = parse_json(text, schema)
+    if result is None:
+        print(f"warning: the reply was not the JSON asked for ({kind}); using the code's own answer for this item")
+        _count(md, failures=1)
+        return None, None
+    return result, reply.get("model", md)
+
+
+def _price(m):
+    """$ per million tokens (input, output): CAMPAIGN_PRICE_IN / CAMPAIGN_PRICE_OUT override the table."""
+    pin, pout = PRICES.get(m, (None, None))
+    try:
+        pin = float(os.environ["CAMPAIGN_PRICE_IN"])
+        pout = float(os.environ["CAMPAIGN_PRICE_OUT"])
+    except (KeyError, ValueError):
+        pass
+    return (pin or 0.0, pout or 0.0) if pin is not None else (0.0, 0.0)
+
+
+def priced(m):
+    return m in PRICES or ("CAMPAIGN_PRICE_IN" in os.environ and "CAMPAIGN_PRICE_OUT" in os.environ)
 
 
 def usage_report(run_desc):
@@ -173,19 +315,25 @@ def usage_report(run_desc):
     total_cost = total_calls = total_in = total_out = 0
     for m in sorted(USAGE):
         u = USAGE[m]
-        pin, pout = PRICES.get(m, (0.0, 0.0))
+        pin, pout = _price(m)
         inp = u["input"] + u["cache_write"] * 1.25 + u["cache_read"] * 0.1
         cost = (inp * pin + u["output"] * pout) / 1e6
         total_cost += cost
         total_calls += u["calls"]
         total_in += u["input"] + u["cache_read"] + u["cache_write"]
         total_out += u["output"]
-        lines.append(f"| Anthropic | {m} | {u['calls']} | {u['cache_hits']} | {u['input'] + u['cache_read'] + u['cache_write']} "
+        prov = "Anthropic" if provider() == "anthropic" else "OpenAI-compatible gateway"
+        lines.append(f"| {prov} | {m} | {u['calls']} | {u['cache_hits']} | {u['input'] + u['cache_read'] + u['cache_write']} "
                      f"| {u['output']} | ${cost:.2f} |")
     if not USAGE:
         lines.append("| none | none | 0 | 0 | 0 | 0 | $0.00 |")
     lines += ["", f"- Total API calls: {total_calls}. Total tokens: {total_in + total_out}.",
               f"- Estimated cost of this run: ${total_cost:.2f} (list prices; cached answers cost nothing).", ""]
+    unpriced = [m for m in USAGE if not priced(m)]
+    if unpriced:
+        lines += [f"- No price is known for {', '.join(sorted(unpriced))}, so its cost shows as $0.00. The real charge "
+                  "is in the provider's dashboard; set CAMPAIGN_PRICE_IN and CAMPAIGN_PRICE_OUT ($ per million tokens) "
+                  "to estimate it here.", ""]
     if not USAGE:
         lines += ["This run used no model: retrieval, metrics, allocation, family rules and the written fields are all "
                   "produced by code, so the output is exactly reproducible.", ""]

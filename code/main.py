@@ -35,7 +35,7 @@ def main():
     ap.add_argument("--cases", default="", help="comma-separated case ids to run (a test run)")
     ap.add_argument("--limit", type=int, default=0, help="run only the first N cases (a test run)")
     ap.add_argument("--llm", choices=["auto", "on", "cache", "off"], default=None,
-                    help="auto (default): use Claude only if ANTHROPIC_API_KEY is set; on: also other SDK "
+                    help="auto (default): use a model only if ANTHROPIC_API_KEY (or CAMPAIGN_BASE_URL + CAMPAIGN_API_KEY) is set; on: also other SDK "
                          "credentials; cache: saved answers only; off: no model")
     ap.add_argument("--workers", type=int, default=4, help="parallel cases when a model is used")
     a = ap.parse_args()

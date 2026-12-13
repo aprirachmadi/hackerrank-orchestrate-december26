@@ -80,6 +80,9 @@ The full 500-row run takes about a second, does not crash, and passes all 9 buil
 4. ~~Writer~~ Coded Dec 13, not yet run with a real key: `campaign_agent/writer.py`, one call per case, verifier
    (numbers and IDs must come from the facts, funded ads named, no raw field names, 40–800 chars), one repair
    try, else the code's text. Modes: `--llm auto|on|cache|off`; no key = the old deterministic output, byte for byte.
+   Dec 13: `llm.py` also talks to an OpenAI-compatible gateway (CAMPAIGN_BASE_URL + CAMPAIGN_API_KEY + CAMPAIGN_MODEL;
+   the user's key is for Orvix, model orvix/claude-haiku-5.5). `.github/workflows/llm-3case-test.yml` runs the
+   3 test cases on GitHub with the key secret and posts results as annotations on the check run.
 5. ~~Upgrade the evaluator, reports, README, code.zip~~ Done Dec 13 (evaluator has ad-cap, named-delivery, family
    and rationale checks; 500/500 pass). Rebuild `code.zip` after any code change (see README). Still to do by the
    user: `chat_transcript.zip` (log.txt + agent-trace.zip, after the sessions close) and the uploads.

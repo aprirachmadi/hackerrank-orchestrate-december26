@@ -98,6 +98,25 @@ On models that support it (Claude Opus 5.5 included), a refused request is retri
 `CAMPAIGN_FALLBACKS=0` turns that off. With the default model, the media check and the writer
 together cost roughly $20–30 for all 500 cases at list prices; a cheaper model costs less.
 
+### Using an OpenAI-compatible gateway instead (for example Orvix)
+If your key is for a gateway that speaks the OpenAI chat format rather than for Anthropic directly, set three
+variables instead of `ANTHROPIC_API_KEY`. No extra package is needed for this path.
+
+```bash
+export CAMPAIGN_BASE_URL=https://api.orvix.id/v1
+export CAMPAIGN_MODEL=orvix/claude-haiku-5.5
+export CAMPAIGN_API_KEY=...        # your gateway key; never put it in a file
+python3 code/main.py --cases case_71,case_61,case_68
+```
+
+The prompts ask for one JSON object and the reply is checked against the expected fields; a reply that is not
+valid JSON, or a gateway error, falls back to the code's own answer for that item. Images and video frames are
+sent as `image_url` data URLs. The gateway's price is not known to the code, so the usage report shows tokens and
+says where to look for the real charge (`CAMPAIGN_PRICE_IN` / `CAMPAIGN_PRICE_OUT` add an estimate).
+
+On GitHub, `.github/workflows/llm-3case-test.yml` runs exactly these three cases with the key from a repository
+secret (`ORVIX_API_KEY`, `CAMPAIGN_API_KEY` or `ANTHROPIC_API_KEY`) and shows the results as notes on the run.
+
 ## Model use, cost and reproducibility
 Without a key, no model is called (0 calls, 0 tokens, $0) and the same inputs give a byte-identical
 `output.csv`. With a key, model answers can vary between runs, so `main.py` writes the calls, tokens and cost
